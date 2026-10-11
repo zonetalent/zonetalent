@@ -1,0 +1,18 @@
+# ZoneTalent
+
+> ZoneTalent.net is a premium and clean recruitment platform in France, providing candidates and recruiters with intuitive ways to discover and publish jobs, internships, work-study contracts (alternance), and freelance assignments.
+
+## Core Navigation
+
+- [Home](https://zonetalent.net/): The primary landing page featuring high-density job categories, recent job postings, and dynamic search tools.
+- [Offers List](https://zonetalent.net/offres): Comprehensive search engine for job listings. Users can filter by keyword, city, and contract types (CDI, CDD, Stage, Alternance, Freelance).
+- [Publish Offer](https://zonetalent.net/publier): Free self-service recruitment interface for companies to publish and index job openings in France.
+- [Blog / Career Advice](https://zonetalent.net/blog): Expert-written SEO-optimized guides covering CV writing, technical interviews, work-study (alternance) contracts, CPF training, and job search checklists.
+- [Contact Support](https://zonetalent.net/contact): Secure support page with contact form for candidates and employers.
+
+## Information & Legal Framework
+
+- [About Us](https://zonetalent.net/about-us): The mission, vision, core values, and transparency statement of ZoneTalent.net.
+- [Legal Notices](https://zonetalent.net/disclaimer): Legal publisher information (ZoneTalent France, Paris), hosting provider details (Google Cloud Platform/Firebase), and intellectual property statements.
+- [Privacy Policy](https://zonetalent.net/privacy-policy): GDPR compliance statement, personal data handling, and cookies management protocol.
+- [Terms of Use](https://zonetalent.net/terms-of-use): General conditions binding candidates and recruiters using the job listing engine.

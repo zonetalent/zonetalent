@@ -1,0 +1,88 @@
+{
+  "seoMetadata": {
+    "baliseTitle": "Offre d'Emploi Autour de Moi à Marseille : Trouver un Job en 2026",
+    "metaDescription": "Vous cherchez une offre d'emploi autour de vous à Marseille et en PACA ? Découvrez les secteurs porteurs, les zones de recrutement et les outils pour trouver un emploi à Marseille en 2026.",
+    "urlSlug": "offre-emploi-autour-de-moi-marseille-2026",
+    "motClePrincipal": "offre d'emploi autour de moi",
+    "motsClesSecondaires": [
+      "emploi Marseille 2026",
+      "offre d'emploi PACA proximite",
+      "job Marseille secteur",
+      "recrutement Marseille Euromediterranee",
+      "trouver travail Bouches-du-Rhone"
+    ]
+  },
+  "seoContent": {
+    "h1": "Offre d'Emploi Autour de Moi à Marseille et en PACA : Guide Complet 2026",
+    "introduction": "Marseille est la deuxième ville de France par sa population et un pôle économique méditerranéen en pleine renaissance. Marseille connaît depuis 2020 une dynamique de recrutement inédite portée par le projet Euroméditerranée, le développement de la tech et du tourisme, et l'essor de la logistique portuaire. En 2026, trouver une offre d'emploi autour de soi à Marseille est devenu bien plus facile. Voici comment en profiter pleinement.",
+    "sections": [
+      {
+        "title": "Les secteurs porteurs pour les offres d'emploi à Marseille",
+        "level": "H2",
+        "paragraphs": [
+          "Le port et la logistique : Le Grand Port Maritime de Marseille-Fos est le premier port de France et le troisième d'Europe méditerranéenne. Il génère des dizaines de milliers d'emplois directs et indirects dans la logistique, le transport maritime, la douane et la manutention. Les offres d'emploi y sont permanentes.",
+          "Le tourisme et l'hôtellerie : Marseille accueille plus de 5 millions de touristes par an. Hôtels, restaurants, activités nautiques et tourisme culturel génèrent un volume important d'offres d'emploi saisonnières et permanentes, notamment autour du Vieux-Port et dans les calanques.",
+          "La tech et les startups : La French Tech Aix-Marseille regroupe une communauté dynamique de startups. Le pôle La Belle de Mai et le Smartclub Euroméditerranée accueillent des centaines d'entreprises innovantes qui publient des offres d'emploi en développement web, data et design.",
+          "La santé : L'AP-HM (Assistance Publique des Hôpitaux de Marseille) est l'un des plus grands employeurs de la région avec plus de 14 000 agents. Des offres d'emploi paramédicales y sont publiées chaque semaine."
+        ]
+      },
+      {
+        "title": "Le projet Euroméditerranée : un moteur d'offres d'emploi",
+        "level": "H2",
+        "paragraphs": [
+          "Euroméditerranée est le plus grand projet de rénovation urbaine de France après le Grand Paris. Ce quartier en développement autour du J4 et des docks de la Joliette accueille des sièges sociaux, des hôtels, des centres commerciaux et des espaces de coworking.",
+          "Des centaines d'entreprises s'y sont installées ces dernières années, générant un volume croissant d'offres d'emploi dans la finance, le conseil, le commerce et la tech."
+        ]
+      },
+      {
+        "title": "Les options de déplacement pour accéder aux pôles d'emploi à Marseille",
+        "level": "H2",
+        "paragraphs": [
+          "Le réseau RTM (Régie des Transports Marseillais) interconnecte la ville avec 2 lignes de métro, 3 de tramway et de multiples lignes de bus.",
+          "Les zones d'activités tertiaires de Vitrolles ou Aubagne restent de gros bassins d'offres d'emploi de proximité, de préférence accessibles en transport individuel ou covoiturage solidaire."
+        ]
+      }
+    ],
+    "bonusTip": {
+      "title": "L'astuce marseillaise",
+      "content": "Pensez à mobiliser le fort tissu associatif de de Marseille (Réseau Entreprendre, Initiative Marseille) pour obtenir des sessions de mentorat privilégiées !"
+    },
+    "conclusion": "Marseille est un pôle économique dynamique doté d'immenses opportunités de carrière. Profitez des aides géociblées de la région PACA pour booster vos projets !"
+  },
+  "faq": [
+    {
+      "question": "Quels arrondissements marseillais ont le plus d'offres ?",
+      "answer": "Les 1er, 2e et 3e arrondissements (Joliette, Euroméditerranée) concentrent l'essentiel de l'activité tertiaire."
+    },
+    {
+      "question": "Le projet Euroméditerranée recrute-t-il ?",
+      "answer": "Oui, il a permis l'implantation de plus de 500 structures d'affaires, créant une multitude d'emplois dans la tech et la finance."
+    },
+    {
+      "question": "Existe-t-il des offres saisonnières à Marseille ?",
+      "answer": "Absolument, le tourisme côtier et la restauration génèrent de très nombreuses embauches d'été de mai à septembre."
+    },
+    {
+      "question": "Comment France Travail Marseille peut-il m'aider ?",
+      "answer": "Les conseillers organisent régulièrement des ateliers collectifs et des sessions d'approche directe avec les employeurs."
+    },
+    {
+      "question": "Les transports publics marseillais desservent-ils les zones d'activités ?",
+      "answer": "Le réseau de métro/tram couvre bien le centre. Pour les zones périphériques (Marignane, Vitrolles), un véhicule s'avère utile."
+    }
+  ],
+  "links": {
+    "external": [
+      { "label": "Régie des Transports Marseillais (RTM)", "url": "https://www.rtm.fr/" }
+    ],
+    "internal": []
+  },
+  "images": [
+    {
+      "placement": "Après l'introduction",
+      "description": "Port de Joliette et quartier Euroméditerranée à Marseille",
+      "filename": "guide-emploi-marseille-port.jpg",
+      "alt": "Marché d'offres d'emploi à Marseille"
+    }
+  ]
+}

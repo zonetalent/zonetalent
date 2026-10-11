@@ -1,0 +1,2014 @@
+// Auto-generated lightweight blog index for fast app routing and SEO tags without bundling full article bodies
+export interface BlogMeta {
+  id: string;
+  slug: string;
+  title: string;
+  category: "Candidat" | "Employeur" | "Réglementation" | "Freelance";
+  author: string;
+  date: string;
+  readTime: string;
+  excerpt: string;
+  seoMetadata?: {
+    baliseTitle?: string;
+    metaDescription?: string;
+    urlSlug?: string;
+  };
+}
+
+export const BLOG_METAS: BlogMeta[] = [
+  {
+    "id": "art-oct26-cv-jeune-sans-experience-guide-complet-2026",
+    "slug": "cv-jeune-sans-experience-guide-complet-2026",
+    "title": "CV Jeune Sans Expérience : Guide Complet 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-07",
+    "readTime": "8 min",
+    "excerpt": "Comment faire un CV sans expérience en 2026 ? Modèle complet, astuces, compétences à mettre en avant et exemples concrets pour décrocher votre premier stage ou emploi en France.",
+    "seoMetadata": {
+      "baliseTitle": "CV Jeune Sans Expérience : Guide Complet 2026",
+      "metaDescription": "Comment faire un CV sans expérience en 2026 ? Modèle complet, astuces, compétences à mettre en avant et exemples concrets pour décrocher votre premier stage ou emploi en France.",
+      "urlSlug": "cv-jeune-sans-experience-guide-complet-2026"
+    }
+  },
+  {
+    "id": "art-oct26-remerciements-rapport-de-stage-guide-2026",
+    "slug": "remerciements-rapport-de-stage-guide-2026",
+    "title": "Remerciements de Rapport de Stage : Guide 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-07",
+    "readTime": "8 min",
+    "excerpt": "Comment rédiger les remerciements de votre rapport de stage en 2026 ? Exemples complets, formules professionnelles et conseils pour remercier votre tuteur, équipe et jury avec élégance.",
+    "seoMetadata": {
+      "baliseTitle": "Remerciements de Rapport de Stage : Guide 2026",
+      "metaDescription": "Comment rédiger les remerciements de votre rapport de stage en 2026 ? Exemples complets, formules professionnelles et conseils pour remercier votre tuteur, équipe et jury avec élégance.",
+      "urlSlug": "remerciements-rapport-de-stage-guide-2026"
+    }
+  },
+  {
+    "id": "art-oct26-comment-rediger-un-rapport-de-stage-plan-conseils",
+    "slug": "comment-rediger-un-rapport-de-stage-plan-conseils",
+    "title": "Comment Rédiger un Rapport de Stage : Plan et Conseils (2026)",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-07",
+    "readTime": "9 min",
+    "excerpt": "Vous vous demandez comment rédiger un rapport de stage percutant ? Découvrez notre plan détaillé, nos exemples et nos meilleurs conseils pour le réussir.",
+    "seoMetadata": {
+      "baliseTitle": "Comment Rédiger un Rapport de Stage : Plan et Conseils (2026)",
+      "metaDescription": "Vous vous demandez comment rédiger un rapport de stage percutant ? Découvrez notre plan détaillé, nos exemples et nos meilleurs conseils pour le réussir.",
+      "urlSlug": "comment-rediger-un-rapport-de-stage-plan-conseils"
+    }
+  },
+  {
+    "id": "art-oct26-stage-etudiant-grande-entreprise-francaise-indemnite",
+    "slug": "stage-etudiant-grande-entreprise-francaise-indemnite",
+    "title": "Où Postuler pour un Stage Étudiant (Grande Entreprise) bien Rémunéré ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-07",
+    "readTime": "11 min",
+    "excerpt": "Vous cherchez un stage étudiant dans une grande entreprise française avec une bonne indemnité ? Découvrez les meilleurs secteurs, entreprises et nos conseils.",
+    "seoMetadata": {
+      "baliseTitle": "Où Postuler pour un Stage Étudiant (Grande Entreprise) bien Rémunéré ?",
+      "metaDescription": "Vous cherchez un stage étudiant dans une grande entreprise française avec une bonne indemnité ? Découvrez les meilleurs secteurs, entreprises et nos conseils.",
+      "urlSlug": "stage-etudiant-grande-entreprise-francaise-indemnite"
+    }
+  },
+  {
+    "id": "art-oct26-gratification-stage-2026-france",
+    "slug": "gratification-stage-2026-france",
+    "title": "Gratification de stage 2026 en France : quel est le montant minimum obligatoire ?",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-06",
+    "readTime": "6 min",
+    "excerpt": "Découvrez le montant minimum de la gratification de stage en France en 2026, les conditions de versement, le calcul horaire et les droits des stagiaires.",
+    "seoMetadata": {
+      "baliseTitle": "Gratification de stage 2026 : montant minimum en France",
+      "metaDescription": "Découvrez le montant minimum de la gratification de stage en France en 2026, les conditions de versement, le calcul horaire et les droits des stagiaires.",
+      "urlSlug": "gratification-stage-2026-france"
+    }
+  },
+  {
+    "id": "art-oct26-alternance-apprentissage-vs-professionnalisation",
+    "slug": "alternance-apprentissage-vs-professionnalisation",
+    "title": "Alternance : apprentissage ou professionnalisation, quelles différences ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-06",
+    "readTime": "7 min",
+    "excerpt": "Découvrez la différence entre contrat d'apprentissage et contrat de professionnalisation : âge, salaire, durée, formation et choix en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Alternance : apprentissage ou professionnalisation en 2026 ?",
+      "metaDescription": "Découvrez la différence entre contrat d'apprentissage et contrat de professionnalisation : âge, salaire, durée, formation et choix en 2026.",
+      "urlSlug": "alternance-apprentissage-vs-professionnalisation"
+    }
+  },
+  {
+    "id": "art-oct26-trouver-emploi-sans-inscription",
+    "slug": "trouver-emploi-sans-inscription",
+    "title": "Trouver un emploi sans inscription : comment chercher rapidement en France ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-06",
+    "readTime": "6 min",
+    "excerpt": "Découvrez comment trouver un emploi sans inscription en France, consulter des offres gratuitement et postuler directement auprès des recruteurs.",
+    "seoMetadata": {
+      "baliseTitle": "Trouver un emploi sans inscription en France : le guide",
+      "metaDescription": "Découvrez comment trouver un emploi sans inscription en France, consulter des offres gratuitement et postuler directement auprès des recruteurs.",
+      "urlSlug": "trouver-emploi-sans-inscription"
+    }
+  },
+  {
+    "id": "art-oct26-salaires-cadres-finance-paris-2026",
+    "slug": "salaires-cadres-finance-paris-2026",
+    "title": "Salaires des cadres en finance à Paris en 2026 : combien peut-on gagner ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-06",
+    "readTime": "7 min",
+    "excerpt": "Découvrez les salaires des cadres en finance à Paris en 2026, les rémunérations par métier, le salaire du contrôleur de gestion et les compétences recherchées.",
+    "seoMetadata": {
+      "baliseTitle": "Salaires cadres finance Paris 2026 : les rémunérations",
+      "metaDescription": "Découvrez les salaires des cadres en finance à Paris en 2026, les rémunérations par métier, le salaire du contrôleur de gestion et les compétences recherchées.",
+      "urlSlug": "salaires-cadres-finance-paris-2026"
+    }
+  },
+  {
+    "id": "art-oct26-meilleures-plateformes-emploi-france",
+    "slug": "meilleures-plateformes-emploi-france",
+    "title": "Meilleures plateformes d'emploi en France en 2026 : où trouver un CDI ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-06",
+    "readTime": "8 min",
+    "excerpt": "Comparez les meilleures plateformes d'emploi en France en 2026 pour trouver un CDI, un CDD, un stage ou une alternance et réussir vos candidatures.",
+    "seoMetadata": {
+      "baliseTitle": "Meilleures plateformes emploi France 2026 : trouver un CDI",
+      "metaDescription": "Comparez les meilleures plateformes d'emploi en France en 2026 pour trouver un CDI, un CDD, un stage ou une alternance et réussir vos candidatures.",
+      "urlSlug": "meilleures-plateformes-emploi-france"
+    }
+  },
+  {
+    "id": "art-comment-rediger-un-rapport-de-stage",
+    "slug": "comment-rediger-un-rapport-de-stage",
+    "title": "Comment rédiger un rapport de stage en 2026 : Le guide ultime",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-05",
+    "readTime": "12 min",
+    "excerpt": "Vous cherchez comment rédiger un rapport de stage parfait en 2026 ? Découvrez notre méthodologie pas à pas, notre plan type et nos conseils. Téléchargez notre guide !",
+    "seoMetadata": {
+      "baliseTitle": "Comment rédiger un rapport de stage en 2026 : 7 conseils",
+      "metaDescription": "Vous cherchez comment rédiger un rapport de stage parfait en 2026 ? Découvrez notre méthodologie pas à pas, notre plan type et nos conseils. Téléchargez notre guide !",
+      "urlSlug": "comment-rediger-un-rapport-de-stage"
+    }
+  },
+  {
+    "id": "art-cdi-vs-cdd-que-choisir-france-2026",
+    "slug": "cdi-vs-cdd-que-choisir-france-2026",
+    "title": "CDI vs CDD : Que Choisir en France en 2026 ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-02",
+    "readTime": "7 min",
+    "excerpt": "CDI ou CDD : quelle différence en France en 2026 ? Salaire, droits, avantages et inconvénients de chaque contrat expliqués clairement pour bien choisir votre prochain emploi.",
+    "seoMetadata": {
+      "baliseTitle": "CDI vs CDD : Que Choisir en France en 2026 ?",
+      "metaDescription": "CDI ou CDD : quelle différence en France en 2026 ? Salaire, droits, avantages et inconvénients de chaque contrat expliqués clairement pour bien choisir votre prochain emploi.",
+      "urlSlug": "cdi-vs-cdd-que-choisir-france-2026"
+    }
+  },
+  {
+    "id": "art-trouver-stage-ingenieur-france-2026",
+    "slug": "trouver-stage-ingenieur-france-2026",
+    "title": "Trouver un Stage Ingénieur en France en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-02",
+    "readTime": "7 min",
+    "excerpt": "Comment trouver votre stage ingénieur en France en 2026 ? Plateformes, calendrier, candidature et secteurs qui recrutent. Guide complet pour décrocher votre stage rapidement.",
+    "seoMetadata": {
+      "baliseTitle": "Trouver un Stage Ingénieur en France en 2026",
+      "metaDescription": "Comment trouver votre stage ingénieur en France en 2026 ? Plateformes, calendrier, candidature et secteurs qui recrutent. Guide complet pour décrocher votre stage rapidement.",
+      "urlSlug": "trouver-stage-ingenieur-france-2026"
+    }
+  },
+  {
+    "id": "art-reussir-candidature-en-ligne-france-2026",
+    "slug": "reussir-candidature-en-ligne-france-2026",
+    "title": "Réussir sa Candidature en Ligne en France 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-02",
+    "readTime": "6 min",
+    "excerpt": "Réussissez votre candidature en ligne en France en 2026. CV optimisé ATS, lettre de motivation, profil LinkedIn et astuces pour obtenir plus de réponses des recruteurs. Guide complet.",
+    "seoMetadata": {
+      "baliseTitle": "Réussir sa Candidature en Ligne en France 2026",
+      "metaDescription": "Réussissez votre candidature en ligne en France en 2026. CV optimisé ATS, lettre de motivation, profil LinkedIn et astuces pour obtenir plus de réponses des recruteurs. Guide complet.",
+      "urlSlug": "reussir-candidature-en-ligne-france-2026"
+    }
+  },
+  {
+    "id": "art-emploi-finance-banque-paris-2026",
+    "slug": "emploi-finance-banque-paris-2026",
+    "title": "Emploi Finance Banque Paris 2026 : Guide Complet",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-02",
+    "readTime": "7 min",
+    "excerpt": "Trouvez votre emploi en finance et banque à Paris en 2026. Analyste, conseiller, risk manager, DAF : offres CDI, salaires et plateformes pour décrocher votre poste rapidement.",
+    "seoMetadata": {
+      "baliseTitle": "Emploi Finance Banque Paris 2026 : Guide Complet",
+      "metaDescription": "Trouvez votre emploi en finance et banque à Paris en 2026. Analyste, conseiller, risk manager, DAF : offres CDI, salaires et plateformes pour décrocher votre poste rapidement.",
+      "urlSlug": "emploi-finance-banque-paris-2026"
+    }
+  },
+  {
+    "id": "art-alternance-ile-de-france-secteur-tech-2026",
+    "slug": "alternance-ile-de-france-secteur-tech-2026",
+    "title": "Alternance Tech Île-de-France 2026 : Trouver sa Place",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-02",
+    "readTime": "7 min",
+    "excerpt": "Trouvez votre alternance dans le secteur tech en Île-de-France en 2026. Développeur, data, cybersécurité, IA : offres, salaires et plateformes pour décrocher votre contrat rapidement.",
+    "seoMetadata": {
+      "baliseTitle": "Alternance Tech Île-de-France 2026 : Trouver sa Place",
+      "metaDescription": "Trouvez votre alternance dans le secteur tech en Île-de-France en 2026. Développeur, data, cybersécurité, IA : offres, salaires et plateformes pour décrocher votre contrat rapidement.",
+      "urlSlug": "alternance-ile-de-france-secteur-tech-2026"
+    }
+  },
+  {
+    "id": "art-gratification-stage-2026",
+    "slug": "gratification-de-stage-2026-france-calcul-regles",
+    "title": "Gratification de stage 2026 en France : montant, calcul et règles à connaître",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-26",
+    "readTime": "7 min",
+    "excerpt": "Gratification de stage 2026 en France : montant minimal fixé à 4,50 € par heure (15 % du plafond horaire Sécurité sociale), seuil de 309 h, calcul lissé et règles Urssaf.",
+    "seoMetadata": {
+      "baliseTitle": "Gratification de stage 2026 en France : calcul | ZoneTalent",
+      "metaDescription": "Gratification de stage 2026 en France : montant minimal de 4,50 €/h, calcul des 309 heures, versement lissé ou réel et règles d'exonération Urssaf.",
+      "urlSlug": "gratification-de-stage-2026-france-calcul-regles"
+    }
+  },
+  {
+    "id": "art-alternance-apprentissage-vs-professionnalisation",
+    "slug": "alternance-apprentissage-vs-professionnalisation-differences-2026",
+    "title": "Alternance : apprentissage vs professionnalisation, quelles différences en 2026 ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-26",
+    "readTime": "8 min",
+    "excerpt": "Alternance apprentissage vs professionnalisation en 2026 : comparaison détaillée des contrats, grilles de salaire Smic, âges limites, diplômes et avantages employeur.",
+    "seoMetadata": {
+      "baliseTitle": "Alternance Apprentissage vs Pro 2026 : Guide | ZoneTalent",
+      "metaDescription": "Alternance apprentissage vs professionnalisation en 2026 : tableau comparatif, grilles de salaire Smic, conditions d'âge et choix du meilleur contrat.",
+      "urlSlug": "alternance-apprentissage-vs-professionnalisation-differences-2026"
+    }
+  },
+  {
+    "id": "art-trouver-emploi-sans-inscription",
+    "slug": "trouver-un-emploi-sans-inscription-postuler-sans-compte",
+    "title": "Trouver un emploi sans inscription : comment postuler sans compte ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-26",
+    "readTime": "6 min",
+    "excerpt": "Trouver un emploi sans inscription en 2026 : comment postuler sans créer de compte, contacter directement les employeurs et éviter les arnaques au recrutement.",
+    "seoMetadata": {
+      "baliseTitle": "Trouver un emploi sans inscription en 2026 | ZoneTalent",
+      "metaDescription": "Trouver un emploi sans inscription en 2026 : comment postuler sans compte, contacter directement les employeurs et éviter les arnaques au recrutement.",
+      "urlSlug": "trouver-un-emploi-sans-inscription-postuler-sans-compte"
+    }
+  },
+  {
+    "id": "art-salaires-cadres-finance-paris-2026",
+    "slug": "salaires-cadres-finance-paris-2026-combien-gagne",
+    "title": "Salaires cadres finance Paris 2026 : combien gagne un professionnel de la finance ?",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-26",
+    "readTime": "7 min",
+    "excerpt": "Salaires cadres finance Paris 2026 : grilles Apec analyste financier (33 à 63 k€, moy. 46 k€), banquier M&A (61 k€), asset manager, part variable et négociation.",
+    "seoMetadata": {
+      "baliseTitle": "Salaires cadres finance Paris 2026 : grilles | ZoneTalent",
+      "metaDescription": "Salaires cadres finance Paris 2026 : rémunération analyste financier (33 à 63 k€), banquier M&A, asset manager, part variable et benchmarks Apec actualisés.",
+      "urlSlug": "salaires-cadres-finance-paris-2026-combien-gagne"
+    }
+  },
+  {
+    "id": "art-meilleures-plateformes-emploi-france-2026",
+    "slug": "meilleures-plateformes-emploi-france-2026",
+    "title": "Meilleures plateformes emploi France : quelles plateformes utiliser en 2026 ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-26",
+    "readTime": "8 min",
+    "excerpt": "Meilleures plateformes emploi France 2026 : comparatif France Travail (+742k offres), Apec, LinkedIn, Welcome to the Jungle, sites spécialisés et ZoneTalent.",
+    "seoMetadata": {
+      "baliseTitle": "Meilleures plateformes emploi France 2026 | ZoneTalent",
+      "metaDescription": "Meilleures plateformes emploi France en 2026 : comparatif France Travail, Apec, LinkedIn, plateformes spécialisées et conseils pour booster vos candidatures.",
+      "urlSlug": "meilleures-plateformes-emploi-france-2026"
+    }
+  },
+  {
+    "id": "art-cumul-emploi-retraite-2027",
+    "slug": "cumul-emploi-retraite-2027",
+    "title": "Cumul emploi retraite 2027 : plafond de 7000€ et nouveau décret",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-24",
+    "readTime": "8 min",
+    "excerpt": "Le cumul emploi retraite 2027 marque une rupture majeure en France : fin du cumul intégral avant 67 ans, plafond annuel de 7 000 € brut entre l'âge légal et 67 ans, et nouvelles opportunités dès 67 ans.",
+    "seoMetadata": {
+      "baliseTitle": "Cumul emploi retraite 2027 : plafond et décret | ZoneTalent",
+      "metaDescription": "Cumul emploi retraite 2027 : ce qui change pour les nouveaux retraités. Plafond de 7 000 €, cumul intégral à 67 ans, déduction avant l'âge légal et décret.",
+      "urlSlug": "cumul-emploi-retraite-2027"
+    }
+  },
+  {
+    "id": "art-offre-emploi-sans-experience",
+    "slug": "offre-emploi-sans-experience",
+    "title": "Offre d'emploi sans expérience : trouver son premier emploi en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-24",
+    "readTime": "7 min",
+    "excerpt": "Trouver une offre d'emploi sans expérience n'a rien d'impossible en 2026 : les secteurs qui recrutent, comment structurer un CV par compétences, réussir ses entretiens et décrocher son premier contrat.",
+    "seoMetadata": {
+      "baliseTitle": "Offre d'emploi sans expérience : trouver son premier emploi en 2026 | ZoneTalent",
+      "metaDescription": "Offre d'emploi sans expérience : le guide complet 2026 pour décrocher son premier emploi. Métiers débutants, CV par compétences, lettre de motivation et entretiens.",
+      "urlSlug": "offre-emploi-sans-experience"
+    }
+  },
+  {
+    "id": "art-metiers-qui-recrutent-france-2026",
+    "slug": "metiers-qui-recrutent-france-2026",
+    "title": "Métiers qui recrutent en France 2026 : secteurs et emplois recherchés",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-24",
+    "readTime": "9 min",
+    "excerpt": "Quels sont les métiers qui recrutent en France 2026 ? Selon l'enquête BMO de France Travail, 2,28 millions d'emplois sont à pourvoir. Top 5, santé, BTP, restauration et informatique.",
+    "seoMetadata": {
+      "baliseTitle": "Métiers qui recrutent en France 2026 : secteurs et emplois recherchés | ZoneTalent",
+      "metaDescription": "Quels sont les métiers qui recrutent en France en 2026 ? Enquête BMO France Travail : 2,28 millions d'embauches. Top 5, santé, restauration, BTP, tech et logistique.",
+      "urlSlug": "metiers-qui-recrutent-france-2026"
+    }
+  },
+  {
+    "id": "art-cumul-emploi-retraite-2027-nouvelles-regles-conditions",
+    "slug": "cumul-emploi-retraite-2027-nouvelles-regles-conditions",
+    "title": "Cumul emploi retraite 2027 : nouvelles règles et conditions",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-21",
+    "readTime": "8 min",
+    "excerpt": "Le cumul emploi retraite 2027 va connaître une évolution importante en France. Découvrez les nouvelles règles applicables à compter du 1er janvier 2027, les 3 tranches d'âge et les conditions.",
+    "seoMetadata": {
+      "baliseTitle": "Cumul emploi retraite 2027 : conditions et âges | ZoneTalent",
+      "metaDescription": "Cumul emploi retraite 2027 : nouvelles règles dès le 1er janvier 2027. 3 tranches d'âge, seuil de revenus, suppression du délai de 6 mois et exemples pratiques.",
+      "urlSlug": "cumul-emploi-retraite-2027-nouvelles-regles-conditions"
+    }
+  },
+  {
+    "id": "art-marche-emploi-france-2026-secteurs-recrutent",
+    "slug": "marche-emploi-france-2026-secteurs-recrutent",
+    "title": "Marché de l'emploi en France 2026 : les secteurs qui recrutent le plus",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-20",
+    "readTime": "7 min",
+    "excerpt": "Marché de l'emploi en France 2026 : découvrez les secteurs qui recrutent, les volumes de projets et les métiers recherchés selon l'enquête BMO France Travail.",
+    "seoMetadata": {
+      "baliseTitle": "Marché de l'emploi en France 2026 : secteurs qui recrutent | BMO",
+      "metaDescription": "Marché de l'emploi en France 2026 : découvrez les secteurs qui recrutent, les volumes de projets et les métiers recherchés selon France Travail.",
+      "urlSlug": "marche-emploi-france-2026-secteurs-recrutent"
+    }
+  },
+  {
+    "id": "art-alternance-france-2026-entreprises-recrutement",
+    "slug": "alternance-france-2026-entreprises-recrutement",
+    "title": "Alternance en France 2026 : pourquoi les entreprises recrutent des alternants",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-20",
+    "readTime": "8 min",
+    "excerpt": "Alternance en France 2026 : fonctionnement, avantages, secteurs qui recrutent, rémunération légale et conseils pratiques pour décrocher son contrat d'apprentissage.",
+    "seoMetadata": {
+      "baliseTitle": "Alternance en France 2026 : Pourquoi les entreprises recrutent",
+      "metaDescription": "Alternance en France 2026 : fonctionnement, avantages, secteurs qui recrutent, rémunération et conseils pour trouver un contrat.",
+      "urlSlug": "alternance-france-2026-entreprises-recrutement"
+    }
+  },
+  {
+    "id": "art-recrutement-distance-teletravail-france",
+    "slug": "recrutement-distance-teletravail-france",
+    "title": "Recrutement à distance : le télétravail transforme les offres d'emploi en France",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-20",
+    "readTime": "7 min",
+    "excerpt": "Recrutement à distance et télétravail en France : métiers concernés, travail hybride, avantages, recherche d'offres et conseils pour réussir son entretien en visio.",
+    "seoMetadata": {
+      "baliseTitle": "Recrutement à distance : le télétravail transforme l'emploi en France",
+      "metaDescription": "Recrutement à distance et télétravail en France : métiers concernés, travail hybride, avantages, recherche d'offres et conseils pour postuler.",
+      "urlSlug": "recrutement-distance-teletravail-france"
+    }
+  },
+  {
+    "id": "art-model-cv-curriculum-vitae-2026",
+    "slug": "model-cv-curriculum-vitae-exemple-gratuit-2026",
+    "title": "Model CV Curriculum Vitae : Exemple Concret et Guide de Rédaction 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-19",
+    "readTime": "7 min",
+    "excerpt": "Découvrez le model CV curriculum vitae idéal en 2026. Structure claire, exemples par métier et conseils d'experts pour réussir vos candidatures en France.",
+    "seoMetadata": {
+      "baliseTitle": "Model CV Curriculum Vitae : Guide Complet et Exemple 2026",
+      "metaDescription": "Découvrez le model CV curriculum vitae idéal en 2026. Structure claire, exemples par métier et conseils d'experts pour réussir vos candidatures. Téléchargez vite !",
+      "urlSlug": "model-cv-curriculum-vitae-exemple-gratuit-2026"
+    }
+  },
+  {
+    "id": "art-cv-curriculum-vitae-definition-2026",
+    "slug": "cv-curriculum-vitae-definition-signification-difference-2026",
+    "title": "CV Curriculum Vitae Definition : Signification, Rôle et Normes en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-19",
+    "readTime": "7 min",
+    "excerpt": "Découvrez la cv curriculum vitae definition exacte en 2026. Origine latine, rôle en recrutement et différences clés avec le résumé. Consultez notre guide complet !",
+    "seoMetadata": {
+      "baliseTitle": "CV Curriculum Vitae Definition : Tout Savoir en 2026 (Guide)",
+      "metaDescription": "Découvrez la cv curriculum vitae definition exacte en 2026. Origine latine, rôle en recrutement et différences clés avec le résumé. Consultez notre guide complet !",
+      "urlSlug": "cv-curriculum-vitae-definition-signification-difference-2026"
+    }
+  },
+  {
+    "id": "art-curriculum-vitae-cv-english-2026",
+    "slug": "curriculum-vitae-cv-english-guide-redaction-anglais-2026",
+    "title": "Curriculum Vitae CV English : Guide Rédaction Réussi 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-19",
+    "readTime": "8 min",
+    "excerpt": "Rédigez un parfait curriculum vitae CV english en 2026. Structure UK vs US, verbes d'action et traductions professionnelles. Décrochez votre job à l'international !",
+    "seoMetadata": {
+      "baliseTitle": "Curriculum Vitae CV English : Guide Rédaction Réussi 2026",
+      "metaDescription": "Rédigez un parfait curriculum vitae CV english en 2026. Structure UK vs US, verbes d'action et traductions professionnelles. Décrochez votre job à l'international !",
+      "urlSlug": "curriculum-vitae-cv-english-guide-redaction-anglais-2026"
+    }
+  },
+  {
+    "id": "art-format-of-curriculum-vitae-cv-2026",
+    "slug": "format-of-curriculum-vitae-cv-mise-en-page-ats-2026",
+    "title": "Format of Curriculum Vitae CV : Règles de Mise en Page et Compatibilité ATS en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-19",
+    "readTime": "7 min",
+    "excerpt": "Optimisez le format of curriculum vitae CV en 2026. Normes typographiques, compatibilité logicielle ATS et mise en page lisible. Améliorez votre taux de retour !",
+    "seoMetadata": {
+      "baliseTitle": "Format of Curriculum Vitae CV : Guide Pratique Réussi 2026",
+      "metaDescription": "Optimisez le format of curriculum vitae CV en 2026. Normes typographiques, compatibilité logicielle ATS et mise en page lisible. Améliorez votre taux de retour !",
+      "urlSlug": "format-of-curriculum-vitae-cv-mise-en-page-ats-2026"
+    }
+  },
+  {
+    "id": "art-cv-curriculum-vitae-sample-2026",
+    "slug": "cv-curriculum-vitae-sample-exemples-metiers-2026",
+    "title": "CV Curriculum Vitae Sample : 5 Exemples Concrets et Adaptables en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-19",
+    "readTime": "8 min",
+    "excerpt": "Consultez notre cv curriculum vitae sample par métier en 2026 : débutant, reconversion, tech et santé. Modèles concrets et conseils pour décrocher vos entretiens.",
+    "seoMetadata": {
+      "baliseTitle": "CV Curriculum Vitae Sample : 5 Exemples Réussis en 2026",
+      "metaDescription": "Consultez notre cv curriculum vitae sample par métier en 2026 : débutant, reconversion, tech et santé. Modèles concrets et conseils pour décrocher vos entretiens.",
+      "urlSlug": "cv-curriculum-vitae-sample-exemples-metiers-2026"
+    }
+  },
+  {
+    "id": "art-september-18-2026-most-searched",
+    "slug": "offres-emploi-plus-recherchees-france-18-septembre-2026",
+    "title": "20 Offres d'Emploi les Plus Recherchées en France Aujourd'hui — 18 Septembre 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-18",
+    "readTime": "9 min",
+    "excerpt": "Découvrez les 20 offres d'emploi les plus recherchées en France le 18 septembre 2026 : infirmier, développeur, chauffeur PL, aide-soignant, technicien CVC et bien d'autres postes à pourvoir immédiatement.",
+    "seoMetadata": {
+      "baliseTitle": "20 Offres d'Emploi les Plus Recherchées en France Aujourd'hui — 18 Septembre 2026",
+      "metaDescription": "Découvrez les 20 offres d'emploi les plus recherchées en France le 18 septembre 2026 : infirmier, développeur, chauffeur PL, aide-soignant, technicien CVC et bien d'autres postes à pourvoir immédiatement.",
+      "urlSlug": "offres-emploi-plus-recherchees-france-18-septembre-2026"
+    }
+  },
+  {
+    "id": "b_offre_emploi_geneve_septembre_2026",
+    "slug": "offre-emploi-geneve-septembre-2026",
+    "title": "10 offres d'emploi à Genève : les opportunités à ne pas manquer en septembre 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-13",
+    "readTime": "9 min",
+    "excerpt": "Découvrez 10 offres d'emploi récentes à Genève en septembre 2026 : horlogerie de luxe, finance, ingénierie bâtiment, IT, commerce B2B et RH. Salaires suisses, conditions de travail et guide complet pour postuler.",
+    "seoMetadata": {
+      "baliseTitle": "10 offres d'emploi à Genève : opportunités septembre 2026",
+      "metaDescription": "Découvrez 10 offres d'emploi récentes à Genève en septembre 2026 : horlogerie, ingénierie, IT, commerce et RH. Salaires suisses et guide pour postuler.",
+      "urlSlug": "offre-emploi-geneve-septembre-2026"
+    }
+  },
+  {
+    "id": "b_offre_emploi_luxembourg_2026",
+    "slug": "offre-emploi-luxembourg-2026",
+    "title": "Offre d'Emploi Luxembourg 2026 : Trouver un Job au Grand-Duché",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-13",
+    "readTime": "9 min",
+    "excerpt": "Découvrez toutes les offres d'emploi au Luxembourg en 2026. Salaires, secteurs qui recrutent, permis de travail et plateformes : le guide complet pour travailler au Grand-Duché.",
+    "seoMetadata": {
+      "baliseTitle": "Offre d'Emploi Luxembourg 2026 : Trouver un Job au Grand-Duché",
+      "metaDescription": "Découvrez toutes les offres d'emploi au Luxembourg en 2026. Salaires, secteurs qui recrutent, permis de travail et plateformes : le guide complet pour travailler au Grand-Duché.",
+      "urlSlug": "offre-emploi-luxembourg-2026"
+    }
+  },
+  {
+    "id": "b_ville_marseille_recrutement_2026",
+    "slug": "ville-marseille-recrutement-2026",
+    "title": "Ville de Marseille Recrutement 2026 : Postes, Concours et Comment Postuler",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-13",
+    "readTime": "9 min",
+    "excerpt": "La Ville de Marseille recrute en 2026. Découvrez toutes les offres d'emploi municipales, les concours de la fonction publique territoriale et comment postuler pour travailler à la mairie de Marseille.",
+    "seoMetadata": {
+      "baliseTitle": "Ville de Marseille Recrutement 2026 : Postes, Concours et Comment Postuler",
+      "metaDescription": "La Ville de Marseille recrute en 2026. Découvrez toutes les offres d'emploi municipales, les concours de la fonction publique territoriale et comment postuler pour travailler à la mairie de Marseille.",
+      "urlSlug": "ville-marseille-recrutement-2026"
+    }
+  },
+  {
+    "id": "b_test_cv_ats_gratuit_2026",
+    "slug": "test-cv-ats-gratuit-2026",
+    "title": "Test CV ATS Gratuit : Vérifiez si Votre CV Passe les Filtres en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-09-05",
+    "readTime": "8 min",
+    "excerpt": "Faites le test CV ATS gratuit et découvrez si votre CV passe les filtres des recruteurs en 2026. Analysez votre CV en quelques secondes et corrigez les erreurs qui vous font rater des entretiens.",
+    "seoMetadata": {
+      "baliseTitle": "Test CV ATS Gratuit : Vérifiez si Votre CV Passe les Filtres en 2026",
+      "metaDescription": "Faites le test CV ATS gratuit et découvrez si votre CV passe les filtres des recruteurs en 2026. Analysez votre CV en quelques secondes et corrigez les erreurs qui vous font rater des entretiens.",
+      "urlSlug": "test-cv-ats-gratuit-2026"
+    }
+  },
+  {
+    "id": "b_cv_sans_exp_2026",
+    "slug": "cv-sans-experience-comment-faire",
+    "title": "CV sans expérience : comment faire un CV quand on n’a jamais travaillé ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-07-29",
+    "readTime": "7 min",
+    "excerpt": "Vous devez créer un CV sans expérience professionnelle et vous ne savez pas quoi mettre ? Pas de panique. Un CV sans expérience peut tout à fait être convaincant, même lorsque vous n’avez jamais occupé un emploi.",
+    "seoMetadata": {
+      "baliseTitle": "CV sans expérience : comment faire un CV quand on n’a jamais travaillé ?",
+      "metaDescription": "Vous devez créer un CV sans expérience professionnelle et vous ne savez pas quoi mettre ? Guide complet et conseils d'experts pour réussir votre CV.",
+      "urlSlug": "cv-sans-experience-comment-faire"
+    }
+  },
+  {
+    "id": "b_seo6",
+    "slug": "alternance-journalisme-france-2026",
+    "title": "Alternance Journalisme en France 2026 : Offres, Salaires et Comment Postuler",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-06",
+    "readTime": "5 min",
+    "excerpt": "Trouvez votre alternance en journalisme en France en 2026. Plus de 200 offres disponibles dans la presse, l'audiovisuel et le digital. Salaires, profils recherchés et liens directs pour postuler.",
+    "seoMetadata": {
+      "baliseTitle": "Alternance Journalisme en France : Offres & Guide 2026",
+      "metaDescription": "Trouvez votre alternance en journalisme en France en 2026. Plus de 200 offres d'alternant dans la presse et le digital. Salaires, compétences et postuler.",
+      "urlSlug": "alternance-journalisme-france-2026"
+    }
+  },
+  {
+    "id": "b_seo7",
+    "slug": "courrier-international-recrutement-2026",
+    "title": "Courrier International Recrutement 2026 : Offres, Profils et Comment Postuler",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-06",
+    "readTime": "5 min",
+    "excerpt": "Courrier International recrute en 2026. Découvrez les offres disponibles au sein du groupe Le Monde, les profils recherchés et comment postuler pour rejoindre la rédaction internationale.",
+    "seoMetadata": {
+      "baliseTitle": "Courrier International Recrutement : Offres 2026",
+      "metaDescription": "Consultez les offres de recrutement Courrier International en 2026. Comment postuler au Groupe Le Monde, profils recherchés (traducteur, rédacteur) et stages.",
+      "urlSlug": "courrier-international-recrutement-2026"
+    }
+  },
+  {
+    "id": "b_seo8",
+    "slug": "alternance-machine-learning-france-2026",
+    "title": "Alternance Machine Learning en France 2026 : Offres, Entreprises et Comment Postuler",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-06",
+    "readTime": "6 min",
+    "excerpt": "Trouvez votre alternance en Machine Learning en France en 2026. Plus de 757 offres disponibles chez L'Oréal, Safran, Enedis, Framatome. Salaires et liens directs pour postuler.",
+    "seoMetadata": {
+      "baliseTitle": "Alternance Machine Learning en France : Guide Offres 2026",
+      "metaDescription": "Découvrez plus de 757 offres d'alternance Machine Learning en France chez L'Oréal, Safran, Enedis en 2026. Salaires, compétences Python/ML et liens de candidature.",
+      "urlSlug": "alternance-machine-learning-france-2026"
+    }
+  },
+  {
+    "id": "b_seo9",
+    "slug": "recrutement-journaliste-france-2026",
+    "title": "Recrutement Journaliste en France 2026 : Offres CDI, CDD et Alternance",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-06",
+    "readTime": "5 min",
+    "excerpt": "Découvrez toutes les offres de recrutement journaliste en France 2026 : CDI, CDD, alternance. France 24, RMC, groupes de presse régionaux — liens directs pour postuler dès maintenant.",
+    "seoMetadata": {
+      "baliseTitle": "Recrutement Journaliste en France : Guide Offres 2026",
+      "metaDescription": "Consultez plus de 1 421 offres d'emploi et de recrutement journaliste en France en 2026. CDI, CDD, pige ou alternance. Liens vers France 24, RMC, Canal+.",
+      "urlSlug": "recrutement-journaliste-france-2026"
+    }
+  },
+  {
+    "id": "b_seo10",
+    "slug": "le-monde-recrutement-alternance-2026",
+    "title": "Le Monde Recrutement Alternance 2026 : Offres et Comment Postuler au Groupe",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-06",
+    "readTime": "4 min",
+    "excerpt": "Le Groupe Le Monde recrute des alternants en 2026. Journalisme, communication, data, tech : découvrez toutes les offres d'alternance disponibles et comment intégrer la rédaction.",
+    "seoMetadata": {
+      "baliseTitle": "Le Monde Recrutement Alternance : Guide 2026",
+      "metaDescription": "Découvrez toutes les opportunités d'alternance au Groupe Le Monde en 2026 (journalisme, com, data, tech). Conseils RH pour postuler et réussir l'entretien.",
+      "urlSlug": "le-monde-recrutement-alternance-2026"
+    }
+  },
+  {
+    "id": "b_seo11",
+    "slug": "emploi-plombier-paris-2026",
+    "title": "Emploi Plombier Paris 2026 : 268 Offres CDI, CDD et Intérim à Pourvoir",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-06",
+    "readTime": "5 min",
+    "excerpt": "Cherchez un emploi de plombier à Paris en 2026 ? 268 offres disponibles en CDI, CDD et intérim. Salaires, entreprises qui recrutent et liens directs pour postuler immédiatement.",
+    "seoMetadata": {
+      "baliseTitle": "Emploi Plombier Paris : 268 Offres 2026",
+      "metaDescription": "Découvrez plus de 268 offres d'emploi pour plombier à Paris en CDI, CDD et intérim en 2026. Salaires, compétences, qualifications requises et postuler.",
+      "urlSlug": "emploi-plombier-paris-2026"
+    }
+  },
+  {
+    "id": "b_seo12",
+    "slug": "offre-journaliste-france-2026",
+    "title": "Offre Journaliste en France 2026 : CDI, CDD, Alternance — Toutes les Offres",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-06",
+    "readTime": "5 min",
+    "excerpt": "Découvrez toutes les offres journaliste disponibles en France en 2026 : CDI chez France 24, CDD en presse régionale, alternance dans les grands groupes médias. Postulez directement.",
+    "seoMetadata": {
+      "baliseTitle": "Offre Journaliste en France : CDI & CDD 2026",
+      "metaDescription": "Consultez les offres journaliste disponibles en France en 2026. Postes CDI/CDD chez France 24, pigistes, alternances, et conseils pour postuler.",
+      "urlSlug": "offre-journaliste-france-2026"
+    }
+  },
+  {
+    "id": "b_seo13",
+    "slug": "alternance-machine-learning-journalisme-france-2026",
+    "title": "Alternance Machine Learning vs Journalisme en France 2026 : Offres, Salaires et Débouchés Comparés",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-06",
+    "readTime": "5 min",
+    "excerpt": "Alternance Machine Learning ou journalisme en France 2026 ? Comparez les offres, salaires et débouchés de ces deux voies très demandées. Liens directs pour postuler.",
+    "seoMetadata": {
+      "baliseTitle": "Alternance Machine Learning vs Journalisme : Guide 2026",
+      "metaDescription": "Guide comparatif 2026 : Alternance Machine Learning vs Journalisme en France. Rémunérations, volumes d'offres, évolution de carrière, télétravail.",
+      "urlSlug": "alternance-machine-learning-journalisme-france-2026"
+    }
+  },
+  {
+    "id": "b_seo14",
+    "slug": "50-questions-frequentes-entretien-embauche-france-2026",
+    "title": "Les 50 Questions les Plus Fréquentes en Entretien d'Embauche (+ Réponses)",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-24",
+    "readTime": "8 min",
+    "excerpt": "Préparez votre entretien d'embauche avec les 50 questions les plus posées par les recruteurs en France en 2026. Exemples de réponses et conseils pour convaincre dès le premier entretien.",
+    "seoMetadata": {
+      "baliseTitle": "Les 50 Questions les Plus Fréquentes en Entretien d'Embauche en 2026",
+      "metaDescription": "Préparez votre entretien d'embauche avec les 50 questions les plus posées par les recruteurs en France en 2026. Exemples de réponses et conseils pour convaincre dès le premier entretien.",
+      "urlSlug": "50-questions-frequentes-entretien-embauche-france-2026"
+    }
+  },
+  {
+    "id": "b_seo15",
+    "slug": "comment-negocier-salaire-france-2026",
+    "title": "Comment Négocier son Salaire en 2026 : Guide Complet pour Obtenir Plus",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-24",
+    "readTime": "7 min",
+    "excerpt": "Apprenez à négocier votre salaire en France en 2026. Timing, arguments, fourchettes de salaire, contre-offre : toutes les techniques pour obtenir la rémunération que vous méritez.",
+    "seoMetadata": {
+      "baliseTitle": "Comment Négocier son Salaire en 2026 : Le Guide Complet",
+      "metaDescription": "Apprenez à négocier votre salaire en France en 2026. Timing, arguments, fourchettes de salaire, contre-offre : toutes les techniques pour obtenir la rémunération que vous méritez.",
+      "urlSlug": "comment-negocier-salaire-france-2026"
+    }
+  },
+  {
+    "id": "b_seo16",
+    "slug": "erreurs-qui-font-rejeter-cv-france-2026",
+    "title": "Les Erreurs qui Font Rejeter un CV en France en 2026 : Guide Complet",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-24",
+    "readTime": "7 min",
+    "excerpt": "Votre CV est ignoré par les recruteurs ? Découvrez les 25 erreurs qui font rejeter un CV en France en 2026 et comment les corriger immédiatement pour multiplier vos réponses.",
+    "seoMetadata": {
+      "baliseTitle": "Les Erreurs qui Font Rejeter un CV en France en 2026 : Guide",
+      "metaDescription": "Votre CV est ignoré par les recruteurs ? Découvrez les 25 erreurs qui font rejeter un CV en France en 2026 et comment les corriger immédiatement pour multiplier vos réponses.",
+      "urlSlug": "erreurs-qui-font-rejeter-cv-france-2026"
+    }
+  },
+  {
+    "id": "b_seo17",
+    "slug": "stage-pfa-cest-quoi-definition-2026",
+    "title": "Stage PFA : C'est Quoi ? Définition, Durée, Déroulement et Conseils 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-28",
+    "readTime": "7 min",
+    "excerpt": "Qu'est-ce qu'un stage PFA ? Découvrez la définition complète du Projet de Fin d'Année, sa durée, son déroulement, comment le trouver et la différence avec le PFE en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Stage PFA : C'est Quoi ? Définition, Durée et Conseils 2026",
+      "metaDescription": "Qu'est-ce qu'un stage PFA ? Découvrez la définition complète du Projet de Fin d'Année, sa durée, son déroulement, comment le trouver et la différence avec le PFE en 2026.",
+      "urlSlug": "stage-pfa-cest-quoi-definition-2026"
+    }
+  },
+  {
+    "id": "b_seo18",
+    "slug": "cest-quoi-pfe-pfa-definition-difference-2026",
+    "title": "C'est Quoi le PFE et le PFA ? Définitions, Différences et Guide Complet 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-28",
+    "readTime": "8 min",
+    "excerpt": "PFE ou PFA : quelle différence ? Découvrez les définitions complètes du Projet de Fin d'Études et du Projet de Fin d'Année, leur déroulement, leurs enjeux et comment les réussir en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "C'est Quoi le PFE et le PFA ? Guide et Différences 2026",
+      "metaDescription": "PFE ou PFA : quelle différence ? Découvrez les définitions complètes du Projet de Fin d'Études et du Projet de Fin d'Année, leur déroulement, leurs enjeux et comment les réussir en 2026.",
+      "urlSlug": "cest-quoi-pfe-pfa-definition-difference-2026"
+    }
+  },
+  {
+    "id": "b_seo19",
+    "slug": "ats-recrutement-definition-fonctionnement-2026",
+    "title": "ATS Recrutement : Définition, Fonctionnement et Comment Passer les Filtres en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-07-02",
+    "readTime": "8 min",
+    "excerpt": "Qu'est-ce qu'un ATS en recrutement ? Découvrez comment fonctionne ce logiciel, comment il analyse votre CV et nos conseils pour passer ses filtres. Testez votre CV gratuitement !",
+    "seoMetadata": {
+      "baliseTitle": "ATS Recrutement : Définition, Fonctionnement et Filtres 2026",
+      "metaDescription": "Qu'est-ce qu'un ATS en recrutement ? Découvrez comment fonctionne ce logiciel, comment il analyse votre CV et nos conseils pour passer ses filtres. Testez votre CV gratuitement !",
+      "urlSlug": "ats-recrutement-definition-fonctionnement-2026"
+    }
+  },
+  {
+    "id": "b_seo20",
+    "slug": "comment-trouver-alternance-ingenieur-2026",
+    "title": "Comment Trouver une Alternance Ingénieur en 2026 : Guide Complet",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-07-02",
+    "readTime": "9 min",
+    "excerpt": "Comment trouver une alternance ingénieur en 2026 ? Plateformes, calendrier, salaires, secteurs : le guide complet pour décrocher votre contrat d'apprentissage.",
+    "seoMetadata": {
+      "baliseTitle": "Comment Trouver une Alternance Ingénieur en 2026 : Guide Complet",
+      "metaDescription": "Comment trouver une alternance ingénieur en 2026 ? Plateformes, calendrier, salaires, secteurs : le guide complet pour décrocher votre contrat d'apprentissage.",
+      "urlSlug": "comment-trouver-alternance-ingenieur-2026"
+    }
+  },
+  {
+    "id": "b_seo21",
+    "slug": "technique-entretien-star-definition-exemples-2026",
+    "title": "Technique STAR : Définition, Exemples & Guide Complet 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-07-03",
+    "readTime": "10 min",
+    "excerpt": "Maîtrisez la technique STAR en 2026 : définition, questions fréquentes, exemples de réponses et conseils pour convaincre les recruteurs en entretien.",
+    "seoMetadata": {
+      "baliseTitle": "Technique STAR : Définition, Exemples & Guide Complet 2026",
+      "metaDescription": "Maîtrisez la technique STAR en 2026 : définition, questions fréquentes, exemples de réponses et conseils pour convaincre les recruteurs en entretien.",
+      "urlSlug": "technique-entretien-star-definition-exemples-2026"
+    }
+  },
+  {
+    "id": "b_seo22",
+    "slug": "meilleur-site-recrutement-rapide-france-2026",
+    "title": "Meilleur Site de Recrutement Rapide en France 2026 : Top 12 Comparatif Complet",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-07-04",
+    "readTime": "11 min",
+    "excerpt": "Quel est le meilleur site de recrutement rapide en France en 2026 ? Comparatif complet de France Travail, LinkedIn, Indeed, HelloWork, WTTJ et bien d'autres pour trouver un emploi vite.",
+    "seoMetadata": {
+      "baliseTitle": "Meilleur Site de Recrutement Rapide en France 2026 : Top 12 Comparatif Complet",
+      "metaDescription": "Quel est le meilleur site de recrutement rapide en France en 2026 ? Comparatif complet de France Travail, LinkedIn, Indeed, HelloWork, WTTJ et bien d'autres pour trouver un emploi vite.",
+      "urlSlug": "meilleur-site-recrutement-rapide-france-2026"
+    }
+  },
+  {
+    "id": "b_seo23",
+    "slug": "cv-btp-bureau-etudes-comment-rediger-2026",
+    "title": "CV BTP Bureau d'Études : Comment le Rédiger et le Réussir en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-07-13",
+    "readTime": "5 min",
+    "excerpt": "Rédigez un CV BTP ou bureau d'études percutant en 2026. Structure, compétences techniques, logiciels, certifications et exemples concrets pour décrocher votre entretien rapidement.",
+    "seoMetadata": {
+      "baliseTitle": "CV BTP Bureau d'Études : Comment le Rédiger et le Réussir en 2026",
+      "metaDescription": "Rédigez un CV BTP ou bureau d'études percutant en 2026. Structure, compétences techniques, logiciels, certifications et exemples concrets pour décrocher votre entretien rapidement.",
+      "urlSlug": "cv-btp-bureau-etudes-comment-rediger-2026"
+    }
+  },
+  {
+    "id": "b_seo24",
+    "slug": "cv-chauffeur-pl-conducteur-bus-2026",
+    "title": "CV Chauffeur PL / Conducteur de Bus : Ce qu'il Faut Mettre en Avant en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-07-13",
+    "readTime": "5 min",
+    "excerpt": "Rédigez un CV chauffeur PL ou conducteur de bus qui attire les recruteurs en 2026. Permis, habilitations, FCO, FIMO : découvrez ce qu'il faut absolument mettre en avant pour décrocher rapidement.",
+    "seoMetadata": {
+      "baliseTitle": "CV Chauffeur PL / Conducteur de Bus : Ce qu'il Faut Mettre en Avant en 2026",
+      "metaDescription": "Rédigez un CV chauffeur PL ou conducteur de bus qui attire les recruteurs en 2026. Permis, habilitations, FCO, FIMO : découvrez ce qu'il faut absolument mettre en avant pour décrocher rapidement.",
+      "urlSlug": "cv-chauffeur-pl-conducteur-bus-2026"
+    }
+  },
+  {
+    "id": "b_seo25",
+    "slug": "cv-alternance-seo-sea-marketing-digital-2026",
+    "title": "CV Alternance SEO, SEA, Marketing Digital : Comment le Rédiger en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-07-13",
+    "readTime": "6 min",
+    "excerpt": "Rédigez un CV pour une alternance en SEO, SEA ou marketing digital qui convainc les recruteurs en 2026. Compétences, outils, certifications et exemples concrets pour décrocher votre contrat.",
+    "seoMetadata": {
+      "baliseTitle": "CV Alternance SEO, SEA, Marketing Digital : Comment le Rédiger en 2026",
+      "metaDescription": "Rédigez un CV pour une alternance en SEO, SEA ou marketing digital qui convainc les recruteurs en 2026. Compétences, outils, certifications et exemples concrets pour décrocher votre contrat.",
+      "urlSlug": "cv-alternance-seo-sea-marketing-digital-2026"
+    }
+  },
+  {
+    "id": "b_notaire_debutant_2026",
+    "slug": "bourse-emploi-notaire-debutant-premier-emploi",
+    "title": "Bourse emploi notaire débutant : comment trouver son premier emploi ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-08-14",
+    "readTime": "6 min",
+    "excerpt": "Jeune diplômé en notariat (notaire assistant ou clerc) ? Découvrez notre guide complet pour valoriser votre profil et décrocher votre premier poste grâce à la bourse d'emploi.",
+    "seoMetadata": {
+      "baliseTitle": "Bourse emploi notaire débutant : comment trouver son premier emploi ?",
+      "metaDescription": "Guide jeune diplômé notariat : découvrez comment trouver votre premier emploi (notaire assistant ou clerc) grâce aux bourses d'emploi et au réseau.",
+      "urlSlug": "bourse-emploi-notaire-debutant-premier-emploi"
+    }
+  },
+  {
+    "id": "b_bourse_clerc_notaire_2026",
+    "slug": "bourse-emploi-clerc-de-notaire-ou-trouver-les-offres",
+    "title": "Bourse emploi clerc de notaire : où trouver les offres ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-08-14",
+    "readTime": "6 min",
+    "excerpt": "Vous recherchez un poste de clerc de notaire ? Retrouvez les meilleures plateformes spécialisées, sites institutionnels et astuces pour accéder aux meilleures offres d'emploi.",
+    "seoMetadata": {
+      "baliseTitle": "Bourse emploi clerc de notaire : où trouver les offres ?",
+      "metaDescription": "Guide pratique : découvrez les meilleures bourses d'emploi et plateformes pour trouver rapidement des offres de clerc de notaire en CDI ou CDD.",
+      "urlSlug": "bourse-emploi-clerc-de-notaire-ou-trouver-les-offres"
+    }
+  },
+  {
+    "id": "b_metiers_notariat_recrutent_2026",
+    "slug": "emploi-notaire-les-metiers-qui-recrutent-dans-le-notariat",
+    "title": "Emploi notaire : les métiers qui recrutent dans le notariat",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-08-14",
+    "readTime": "7 min",
+    "excerpt": "Quels sont les métiers les plus recherchés dans le notariat en France ? Découvrez les postes clés, compétences exigées, salaires et opportunités de recrutement.",
+    "seoMetadata": {
+      "baliseTitle": "Emploi notaire : les métiers qui recrutent dans le notariat",
+      "metaDescription": "Quels métiers recrutent dans le notariat ? Découvrez les postes clés (clerc, formaliste, comptable, notaire), salaires et formations requises.",
+      "urlSlug": "emploi-notaire-les-metiers-qui-recrutent-dans-le-notariat"
+    }
+  },
+  {
+    "id": "b1",
+    "slug": "recrutement-aide-soignant-bloc-operatoire-chu-bordeaux",
+    "title": "Comment postuler en tant qu'Aide-Soignant au Bloc Opératoire du CHU de Bordeaux",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-03",
+    "readTime": "4 min",
+    "excerpt": "Découvrez les secrets pour rejoindre le bloc opératoire du CHU de Bordeaux. Une opportunité unique en CDI pour les aides-soignants motivés.",
+    "seoMetadata": {
+      "baliseTitle": "Aide-Soignant Bloc Opératoire CHU de Bordeaux | Recrutement",
+      "metaDescription": "Rejoignez le bloc opératoire du CHU de Bordeaux en tant qu'aide-soignant en CDI. Profil recherché, compétences clés et lien direct pour postuler.",
+      "urlSlug": "recrutement-aide-soignant-bloc-operatoire-chu-bordeaux"
+    }
+  },
+  {
+    "id": "b2",
+    "slug": "devenir-assistant-regulation-medicale-samu-33-bordeaux",
+    "title": "Devenir Assistant de Régulation Médicale (ARM) au SAMU 33 de Bordeaux",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-03",
+    "readTime": "5 min",
+    "excerpt": "Découvrez le métier passionnant d'assistant de régalution au SAMU 33 à Pellegrin. Des postes en CDI de jour comme de nuit.",
+    "seoMetadata": {
+      "baliseTitle": "Assistant de Régulation Médicale SAMU 33 | CHU Bordeaux",
+      "metaDescription": "Rejoignez le SAMU 33 (CHU de Bordeaux) en tant qu'ARM de jour ou de nuit en CDI. Découvrez le profil et postulez en ligne aux offres d'emploi.",
+      "urlSlug": "devenir-assistant-regulation-medicale-samu-33-bordeaux"
+    }
+  },
+  {
+    "id": "b3",
+    "slug": "carrieres-infirmieres-specialisees-dialyse-pedopsychiatrie-bordeaux",
+    "title": "Métier Infirmier : Dialyse et Pédopsychiatrie au CHU de Bordeaux",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-03",
+    "readTime": "4 min",
+    "excerpt": "Le CHU de Bordeaux recrute des infirmiers et puéricultrices spécialisés. Découvrez les postes à pourvoir en dylise et pédopsychiatrie.",
+    "seoMetadata": {
+      "baliseTitle": "Infirmier Pédopsychiatrie & Dialyse | CHU Bordeaux",
+      "metaDescription": "Rejoignez les équipes de soins spécialisés du CHU de Bordeaux en néphrologie, dialyse ou pédopsychiatrie. CDI/CDD disponibles dès maintenant.",
+      "urlSlug": "carrieres-infirmieres-specialisees-dialyse-pedopsychiatrie-bordeaux"
+    }
+  },
+  {
+    "id": "b4",
+    "slug": "recrutement-services-techniques-medicaux-chu-bordeaux",
+    "title": "Emplois Techniques et Logistiques : Intégrer le CHU de Bordeaux",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-03",
+    "readTime": "5 min",
+    "excerpt": "Le CHU de Bordeaux recrute également des profils non-médicaux. Découvrez les postes d'électricien de maintenance et de responsable de restauration.",
+    "seoMetadata": {
+      "baliseTitle": "Recrutement Technique et Logistique | CHU Bordeaux",
+      "metaDescription": "Le CHU de Bordeaux propose des postes en électricité de maintenance, gestion de restauration et médecine spécialisée. CDI à pourvoir.",
+      "urlSlug": "recrutement-services-techniques-medicaux-chu-bordeaux"
+    }
+  },
+  {
+    "id": "1",
+    "slug": "rediger-cv-impact-marche-francais",
+    "title": "Comment rédiger un CV d'impact pour le marché français",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-28",
+    "readTime": "5 min",
+    "excerpt": "Découvrez les règles d'or et les meilleures pratiques pour structurer un curriculum vitae performant, moderne et parfaitement adapté aux exigences des recruteurs et aux logiciels de tri ATS en France."
+  },
+  {
+    "id": "2",
+    "slug": "reussir-entretien-technique-methode-star",
+    "title": "Réussir son entretien d'embauche technique : la méthode STAR",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-27",
+    "readTime": "5 min",
+    "excerpt": "Apprenez à structurer vos réponses de manière claire, concise et mémorable lors de vos entretiens d'évaluation grâce à la méthodologie reconnue STAR."
+  },
+  {
+    "id": "3",
+    "slug": "alternance-france-apprentissage-professionnalisation",
+    "title": "Le guide complet de l'alternance : Apprentissage vs Professionnalisation",
+    "category": "Réglementation",
+    "author": "Karine Blanc, Consultante Droit du Travail",
+    "date": "2026-05-26",
+    "readTime": "6 min",
+    "excerpt": "Parcourez les divergences et les spécificités juridiques, salariales et d'intégration entre le contrat d'apprentissage et le contrat de professionnalisation en France."
+  },
+  {
+    "id": "4",
+    "slug": "comprendre-negocier-tjm-freelance",
+    "title": "Comprendre et négocier son Taux Journalier Moyen (TJM) en Freelance",
+    "category": "Freelance",
+    "author": "Sébastien Colin, Expert de l'Indépendance",
+    "date": "2026-05-25",
+    "readTime": "5 min",
+    "excerpt": "Comment estimer, modéliser financièrement et défendre brillamment son Taux Journalier Moyen (TJM) devant les clients finaux ou intermédiaires d'affaires."
+  },
+  {
+    "id": "5",
+    "slug": "obtenir-stage-gratifie-conditions-reglementaire",
+    "title": "Le guide ultime pour décrocher un stage gratifié en France",
+    "category": "Réglementation",
+    "author": "Patricia Legrand, Formatrice RH",
+    "date": "2026-05-24",
+    "readTime": "5 min",
+    "excerpt": "Consultez les obligations légales en matière de gratification de stage étudiant en France et apprenez à décrocher les meilleures opportunités."
+  },
+  {
+    "id": "6",
+    "slug": "intelligence-artificielle-transformation-recrutement",
+    "title": "Comment l’IA transforme le recrutement d'ingénieurs et techniciens",
+    "category": "Employeur",
+    "author": "Alexandre Dupuis, Directeur de l'Innovation RH",
+    "date": "2026-05-23",
+    "readTime": "5 min",
+    "excerpt": "L'émergence de l'intelligence artificielle au cœur des outils de tri de CV et de sourcing d'annonces : opportunité ou barrière pour les candidats techniques ?"
+  },
+  {
+    "id": "7",
+    "slug": "lettre-de-motivation-captivante-structure",
+    "title": "Comment structurer une lettre de motivation captivante",
+    "category": "Candidat",
+    "author": "Elise Roussel, Coach en Transition",
+    "date": "2026-05-22",
+    "readTime": "5 min",
+    "excerpt": "Rédigez une lettre d'accompagnement percutante et brisez les codes des formulations d'introduction génériques en adoptant la structure moderne 'Vous-Moi-Nous'."
+  },
+  {
+    "id": "8",
+    "slug": "secteurs-recrutement-cadres-france",
+    "title": "Les secteurs qui recrutent le plus de cadres en France en 2026",
+    "category": "Freelance",
+    "author": "Damien Laurent, Analyste du Marché de l'Emploi",
+    "date": "2026-05-21",
+    "readTime": "5 min",
+    "excerpt": "Cartographie complète des pôles d'activités, des compétences d'ingénierie critiques et des secteurs géographiques affichant une forte demande de cadres."
+  },
+  {
+    "id": "9",
+    "slug": "reconversion-professionnelle-secteur-numerique",
+    "title": "Comment se reconvertir professionnellement dans le numérique",
+    "category": "Candidat",
+    "author": "Nathalie Morin, Conseillère Reconversion",
+    "date": "2026-05-20",
+    "readTime": "5 min",
+    "excerpt": "Un plan d'action méthodique en five étapes pour opérer une transition professionnelle réussie vers les métiers porteurs du digital et de la tech en France."
+  },
+  {
+    "id": "10",
+    "slug": "teletravail-france-droits-obligations-salarie",
+    "title": "Télétravail en France : Vos droits et obligations en tant que salarié",
+    "category": "Réglementation",
+    "author": "Maitre Olivier Dubois, Avocat en Droit Social",
+    "date": "2026-05-19",
+    "readTime": "5 min",
+    "excerpt": "Faites le point complet sur le cadre réglementaire fixé par le Code du travail régissant la mise en place et l'organisation du télétravail hybride ou complet en entreprise."
+  },
+  {
+    "id": "11",
+    "slug": "developper-soft-skills-demarquer-candidats",
+    "title": "Développer ses soft skills pour se démarquer des autres candidats",
+    "category": "Candidat",
+    "author": "Véronique Petit, Directrice des Talents",
+    "date": "2026-05-18",
+    "readTime": "5 min",
+    "excerpt": "Pourquoi les qualités humaines, d'empathie et d'écoute active font désormais la différence face aux compétences purement techniques des profils d'excellence."
+  },
+  {
+    "id": "12",
+    "slug": "aborder-negociation-salariale-premier-entretien",
+    "title": "Comment aborder la négociation salariale dès le premier entretien",
+    "category": "Freelance",
+    "author": "Richard Martin, Négociateur Carrière",
+    "date": "2026-05-17",
+    "readTime": "5 min",
+    "excerpt": "Maîtrisez les techniques de négociation avancées pour estimer votre juste valeur financière de marché et défendre avec assurance vos prétentions de salaire brut annuel."
+  },
+  {
+    "id": "13",
+    "slug": "importance-profil-linkedin-recherche-emploi",
+    "title": "L’importance du profil LinkedIn pour booster sa recherche d'emploi",
+    "category": "Candidat",
+    "author": "Amandine Leroy, Consultante Personal Branding",
+    "date": "2026-05-16",
+    "readTime": "5 min",
+    "excerpt": "Comment optimiser chaque section de son profil LinkedIn pour retenir l'attention des chasseurs de têtes et recevoir des sollicitations d'opportunités d'emploi qualifiées."
+  },
+  {
+    "id": "14",
+    "slug": "management-de-transition-opportunite-excellence-cadres",
+    "title": "Le management de transition : Une opportunité d'excellence",
+    "category": "Employeur",
+    "author": "Gérard Dubois, Manager de Transition Senior",
+    "date": "2026-05-15",
+    "readTime": "5 min",
+    "excerpt": "Analyse d'un mode d'intervention professionnel agile en forte croissance pour résoudre des situations critiques de restructurations d'entreprises en France."
+  },
+  {
+    "id": "15",
+    "slug": "reussir-sa-periode-essai-nouvelle-entreprise",
+    "title": "Comment réussir sa période d'essai dans une nouvelle entreprise",
+    "category": "Réglementation",
+    "author": "Julien Mercier, Directeur RH France",
+    "date": "2026-05-14",
+    "readTime": "5 min",
+    "excerpt": "Les clés comportementales, organisationnelles et réglementaires pour valider sereinement votre période d'essai dans votre nouveau poste."
+  },
+  {
+    "id": "16",
+    "slug": "optimiser-sourcing-offres-emploi-web",
+    "title": "Sourcing d'emploi : Comment cibler les meilleures offres de recrutement en ligne",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Optimisez votre veille professionnelle quotidienne en tirant parti des filtres intelligents, des flux RSS automatiques et de la réactivité pour décrocher l'emploi de vos rêves."
+  },
+  {
+    "id": "17",
+    "slug": "comment-trouver-une-alternance-en-france-en-2026-guide-complet",
+    "title": "Comment trouver une alternance en France en 2026",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-30",
+    "readTime": "8 min",
+    "excerpt": "Comment trouver une alternance en France en 2026 ? Découvrez notre guide complet d'expert pour décrocher votre contrat d'apprentissage dès maintenant.",
+    "seoMetadata": {
+      "baliseTitle": "Trouver une alternance en France en 2026 | Le guide SEO",
+      "metaDescription": "Comment trouver une alternance en France en 2026 ? Découvrez notre guide complet d'expert pour décrocher votre contrat d'apprentissage dès maintenant.",
+      "urlSlug": "trouver-alternance-france-2026"
+    }
+  },
+  {
+    "id": "18",
+    "slug": "pfe-pfa-stage-differences-et-comment-bien-choisir",
+    "title": "PFE, PFA, stage : quelles différences et comment bien choisir ?",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-30",
+    "readTime": "4 min",
+    "excerpt": "Beaucoup d'étudiants en France confondent le PFE, le PFA et le stage classique. Pourtant, ces trois dispositifs répondent à des logiques très différentes."
+  },
+  {
+    "id": "19",
+    "slug": "tout-savoir-sur-le-cpf-en-2026-comment-utiliser-votre-compte-formation",
+    "title": "Tout savoir sur le CPF en 2026 : comment utiliser votre compte formation",
+    "category": "Réglementation",
+    "author": "Karine Blanc, Consultante Droit du Travail",
+    "date": "2026-05-30",
+    "readTime": "4 min",
+    "excerpt": "Le Compte Personnel de Formation (CPF) est l'un des dispositifs les plus puissants pour les jeunes actifs en France. Apprenez à l'utiliser dès votre premier emploi."
+  },
+  {
+    "id": "20",
+    "slug": "meilleures-ecoles-ingenieurs-france-2026-classement-conseils",
+    "title": "Les meilleures écoles d'ingénieurs en France en 2026 : classement et conseils",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Panorama des grandes écoles d'ingénieurs françaises post-bac ou post-prépa. Nos conseils pour choisir et intégrer la formation la plus adaptée."
+  },
+  {
+    "id": "21",
+    "slug": "comment-rediger-une-lettre-de-motivation-percutante-en-france-en-2026",
+    "title": "Comment rédiger une lettre de motivation percutante en France en 2026",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-30",
+    "readTime": "4 min",
+    "excerpt": "La lettre de motivation reste incontournable en France. Apprenez à sortir du lot en structurant votre argumentaire de manière personnalisée et moderne."
+  },
+  {
+    "id": "22",
+    "slug": "licence-master-doctorat-comment-fonctionne-le-systeme-universitaire-francais",
+    "title": "Licence, Master, Doctorat : comment fonctionne le système universitaire français ?",
+    "category": "Réglementation",
+    "author": "Karine Blanc, Consultante Droit du Travail",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Naviguez facilement au sein de l'enseignement supérieur en France grâce à ce guide complet sur le système LMD, les BUT et les parcours sélectifs."
+  },
+  {
+    "id": "23",
+    "slug": "reussir-ses-examens-a-l-universite-10-methodes-qui-fonctionnent-vraiment",
+    "title": "Réussir ses examens à l'université : 10 méthodes qui fonctionnent vraiment",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-30",
+    "readTime": "6 min",
+    "excerpt": "Optimisez vos révisions universitaires et boostez vos chances de réussite aux partiels grâce à 10 techniques validées par les sciences cognitives."
+  },
+  {
+    "id": "24",
+    "slug": "premier-emploi-en-france-tout-ce-que-vous-devez-savoir-avant-de-signer-votre-contrat",
+    "title": "Premier emploi en France : tout ce que vous devez savoir avant de signer votre contrat",
+    "category": "Réglementation",
+    "author": "Karine Blanc, Consultante Droit du Travail",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Vous venez de décrocher votre premier emploi ? Découvrez les points clés à vérifier avant de signer (salaire net, période d'essai, congés payés)."
+  },
+  {
+    "id": "25",
+    "slug": "parcoursup-2026-tout-comprendre-pour-maximiser-ses-chances-d-admission",
+    "title": "Parcoursup 2026 : tout comprendre pour maximiser ses chances d'admission",
+    "category": "Réglementation",
+    "author": "Patricia Legrand, Formatrice RH",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Calendrier, formulation des vœux, projets motivés et stratégies d'admission : notre guide pratique pour briller sur la plateforme universitaire en 2026."
+  },
+  {
+    "id": "26",
+    "slug": "les-metiers-d-avenir-en-france-quelles-formations-choisir-en-2026",
+    "title": "Les métiers d'avenir en France : quelles formations choisir en 2026 ?",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Quels sont les secteurs d'emploi qui recrutent le plus en France ? Découvrez les métiers porteurs en 2026 dans la transition écologique, le numérique et la santé."
+  },
+  {
+    "id": "27",
+    "slug": "comment-preparer-un-entretien-d-embauche-en-france-les-techniques-qui-fonctionnent",
+    "title": "Comment préparer un entretien d'embauche en France : les techniques qui fonctionnent",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Domptez le stress de l'entretien de recrutement en maîtrisant les méthodes de préparation professionnelle (recherche entreprise, pitch de présentation, questions clés)."
+  },
+  {
+    "id": "28",
+    "slug": "etudiant-en-france-toutes-les-aides-financieres-auxquelles-vous-avez-droit-en-2026",
+    "title": "Étudiant(e) en France : toutes les aides financières auxquelles vous avez droit en 2026",
+    "category": "Réglementation",
+    "author": "Karine Blanc, Consultante Droit du Travail",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "CROUS, APL, Complémentaire santé solidaire, repas à 1 € : optimisez votre budget d'études en réclant vos droits et allocations de l'État."
+  },
+  {
+    "id": "29",
+    "slug": "reseauter-efficacement-quand-on-est-jeune-diplome-en-france-les-bonnes-pratiques",
+    "title": "Réseauter efficacement quand on est jeune diplomé en France : les bonnes pratiques",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Comment activer vos cercles d'alumni, optimiser vos rencontres en salons et utiliser LinkedIn pour percer le marché visible et invisible de l'emploi."
+  },
+  {
+    "id": "30",
+    "slug": "cdi-cdd-interim-freelance-quel-statut-professionnel-choisir-en-france-en-2026",
+    "title": "CDI, CDD, intérim, freelance : quel statut professionnel choisir en France en 2026 ?",
+    "category": "Freelance",
+    "author": "Sébastien Colin, Expert de l'Indépendance",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Avantages, risques juridiques et financiers, protection sociale : comparez les différents statuts et contrats pour concevoir votre équilibre idéal."
+  },
+  {
+    "id": "31",
+    "slug": "comment-decrocher-un-emploi-dans-la-fonction-publique-en-france-concours-et-conseils",
+    "title": "Comment décrocher un emploi dans la fonction publique en France : concours et conseils",
+    "category": "Réglementation",
+    "author": "Karine Blanc, Consultante Droit du Travail",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Plongez dans les rouages des trois fonctions publiques françaises (État, Territoriale, Hospitalière), des concours et du recrutement par voie contractuelle."
+  },
+  {
+    "id": "32",
+    "slug": "creer-sa-micro-entreprise-quand-on-est-etudiant-en-france-mode-d-emploi-2026",
+    "title": "Créer sa micro-entreprise quand on est étudiant en France : mode d'emploi 2026",
+    "category": "Freelance",
+    "author": "Sébastien Colin, Expert de l'Indépendance",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Lancer un projet indépendant ou une activité freelance pendant ses études : découvrez les démarches d'immatriculation ultra-simples et le régime social."
+  },
+  {
+    "id": "33",
+    "slug": "mobilite-internationale-comment-partir-etudier-ou-travailler-en-europe-avec-erasmus",
+    "title": "Mobilité internationale : comment partir étudier ou travailler en Europe avec Erasmus+",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Découvrez comment solliciter une bourse Erasmus+, intégrer un cursus universitaire européen ou décrocher un stage conventionné à l'étranger."
+  },
+  {
+    "id": "34",
+    "slug": "les-certifications-professionnelles-qui-boostent-un-cv-en-france-en-2026",
+    "title": "Les certifications professionnelles qui boostent un CV en France en 2026",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Complétez votre diplôme universitaire par des certifications techniques reconnues (AWS, Scrum, Google GA4, TOEIC) pour maximiser votre salaire de sortie."
+  },
+  {
+    "id": "35",
+    "slug": "teletravail-et-emploi-hybride-ce-que-les-jeunes-diplomes-doivent-savoir-en-france",
+    "title": "Télétravail et emploi hybride : ce que les jeunes diplômés doivent savoir en France",
+    "category": "Réglementation",
+    "author": "Richard Martin, Négociateur Carrière",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Remboursements de frais, droit à la déconnexion, charte d'entreprise et productivité : notre guide pour réussir votre transition vers le travail hybride."
+  },
+  {
+    "id": "36",
+    "slug": "apres-le-bac-que-choisir-grande-ecole-universite-ou-bts-but",
+    "title": "Après le bac, que choisir : grande école, université ou BTS/BUT ?",
+    "category": "Candidat",
+    "author": "Patricia Legrand, Formatrice RH",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Lycéens, comparez objectivement les cursus de l'enseignement supérieur français pour vous orienter vers la filière la plus en phase avec vos ambitions d'études."
+  },
+  {
+    "id": "37",
+    "slug": "offre-emploi-france-2026",
+    "title": "Offre d'Emploi en France 2026 : Trouvez le Poste Idéal",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-30",
+    "readTime": "7 min",
+    "excerpt": "Découvrez les meilleures offres d'emploi en France en 2026. CDI, CDD, alternance, stage : nos conseils pour trouver et décrocher le poste qui vous correspond."
+  },
+  {
+    "id": "38",
+    "slug": "offre-emploi-cdi-france-2026",
+    "title": "Offre d'Emploi CDI en France 2026 : Comment Décrocher le Vôtre",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-30",
+    "readTime": "6 min",
+    "excerpt": "Cherchez-vous une offre d'emploi en CDI en France ? Découvrez les secteurs qui recrutent, les salaires pratiqués et les stratégies pour décrocher votre contrat à durée indéterminée en 2026."
+  },
+  {
+    "id": "39",
+    "slug": "offre-emploi-sans-experience-france-2026",
+    "title": "Offre d'Emploi Sans Expérience en France : Guide 2026",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-30",
+    "readTime": "6 min",
+    "excerpt": "Vous cherchez une offre d'emploi sans expérience en France ? Découvrez les secteurs qui recrutent les débutants, les astuces pour convaincre les recruteurs et les postes accessibles dès maintenant."
+  },
+  {
+    "id": "40",
+    "slug": "offre-emploi-alternance-france-2026",
+    "title": "Offre d'Emploi en Alternance France 2026 : Tout Savoir",
+    "category": "Réglementation",
+    "author": "Karine Blanc, Consultante Droit du Travail",
+    "date": "2026-05-30",
+    "readTime": "6 min",
+    "excerpt": "Trouvez une offre d'emploi en alternance en France en 2026. Salaires, secteurs porteurs, plateformes de recherche et conseils pour décrocher votre contrat d'apprentissage."
+  },
+  {
+    "id": "41",
+    "slug": "offre-emploi-secteur-public-france-2026",
+    "title": "Offre d'Emploi dans le Secteur Public en France 2026",
+    "category": "Réglementation",
+    "author": "Patricia Legrand, Formatrice RH",
+    "date": "2026-05-30",
+    "readTime": "6 min",
+    "excerpt": "Découvrez les offres d'emploi dans la fonction publique française en 2026. Concours, postes sans concours, salaires et avantages : le guide complet pour intégrer le secteur public."
+  },
+  {
+    "id": "42",
+    "slug": "offre-emploi-autour-de-moi-france-2026",
+    "title": "Offre d'Emploi Autour de Moi : Trouver un Job Près de Chez Soi",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Cherchez-vous une offre d'emploi autour de vous en France ? Découvrez les meilleures méthodes et plateformes pour trouver un emploi près de chez vous rapidement en 2026."
+  },
+  {
+    "id": "43",
+    "slug": "offre-emploi-autour-de-moi-paris-ile-de-france-2026",
+    "title": "Offre d'Emploi Autour de Moi à Paris et Île-de-France 2026",
+    "category": "Candidat",
+    "author": "Richard Martin, Négociateur Carrière",
+    "date": "2026-05-30",
+    "readTime": "7 min",
+    "excerpt": "Vous cherchez une offre d'emploi autour de vous à Paris et en Île-de-France ? Découvrez les secteurs qui recrutent, les zones d'emploi et les meilleures méthodes pour trouver un poste rapidement."
+  },
+  {
+    "id": "44",
+    "slug": "offre-emploi-autour-de-moi-lyon-2026",
+    "title": "Offre d'Emploi Autour de Moi à Lyon : Trouver un Job en 2026",
+    "category": "Freelance",
+    "author": "Sébastien Colin, Expert de l'Indépendance",
+    "date": "2026-05-30",
+    "readTime": "6 min",
+    "excerpt": "Trouvez une offre d'emploi autour de vous à Lyon et en Auvergne-Rhône-Alpes en 2026. Secteurs porteurs, salaires et outils pour trouver un job près de chez vous à Lyon."
+  },
+  {
+    "id": "45",
+    "slug": "offre-emploi-autour-de-moi-marseille-2026",
+    "title": "Offre d'Emploi Autour de Moi à Marseille et PACA 2026",
+    "category": "Candidat",
+    "author": "Patricia Legrand, Formatrice RH",
+    "date": "2026-05-30",
+    "readTime": "6 min",
+    "excerpt": "Vous cherchez une offre d'emploi autour de vous à Marseille et en PACA ? Découvrez les secteurs porteurs, les zones de recrutement et les outils pour trouver un emploi à Marseille en 2026."
+  },
+  {
+    "id": "46",
+    "slug": "offre-emploi-autour-de-moi-zone-rurale-france-2026",
+    "title": "Offre d'Emploi Autour de Moi en Zone Rurale : Guide 2026",
+    "category": "Candidat",
+    "author": "Richard Martin, Négociateur Carrière",
+    "date": "2026-05-30",
+    "readTime": "6 min",
+    "excerpt": "Vous vivez en zone rurale en France et cherchez une offre d'emploi autour de vous ? Découvrez les secteurs qui recrutent à la campagne, les aides à la mobilité et les astuces pour trouver un emploi près de chez vous."
+  },
+  {
+    "id": "47",
+    "slug": "le-portage-salarial-en-france-definition-avantages-guide-complet",
+    "title": "Le Portage Salarial en France : Définition, Fonctionnement et Avantages",
+    "category": "Freelance",
+    "author": "Sébastien Alain, Expert Portage",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Tout savoir sur le portage salarial en France : définition, fonctionnement, calcul du salaire net, choix de l'entreprise de portage et avantages en 2026."
+  },
+  {
+    "id": "48",
+    "slug": "onboarding-reussir-integration-nouveau-collaborateur",
+    "title": "Réussir l'Onboarding : Guide Complet pour Intégrer un Nouveau Collaborateur",
+    "category": "Employeur",
+    "author": "Patricia Legrand, Formatrice RH",
+    "date": "2026-05-30",
+    "readTime": "6 min",
+    "excerpt": "L'onboarding est une étape cruciale du recrutement. Découvrez notre guide pratique pour structurer et réussir le parcours d'intégration de vos salariés."
+  },
+  {
+    "id": "49",
+    "slug": "rupture-conventionnelle-procedure-indemnites-2026",
+    "title": "Rupture Conventionnelle en 2026 : Procédure, Calcul et Indemnités",
+    "category": "Réglementation",
+    "author": "Karine Blanc, Consultante Droit du Travail",
+    "date": "2026-05-30",
+    "readTime": "6 min",
+    "excerpt": "Comment fonctionne la rupture conventionnelle en France ? Découvrez la procédure légale pas à pas, le calcul des indemnités et vos droits au chômage en 2026."
+  },
+  {
+    "id": "50",
+    "slug": "comment-reussir-un-entretien-d-embauche-en-anglais",
+    "title": "Comment Réussir un Entretien d'Embauche en Anglais : Conseils et Vocabulaire",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Passer un entretien d'embauche en anglais peut être stressant. Préparez vos réponses, apprenez le vocabulaire professionnel clé et formulez des scénarios concrets."
+  },
+  {
+    "id": "51",
+    "slug": "creer-portfolio-developpeur-web-react-typescript",
+    "title": "Comment Créer un Portfolio Développeur Web Impactant en 2026",
+    "category": "Candidat",
+    "author": "Alexandre Dev, Lead Developer",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Démarquez-vous des autres candidats en créant un portfolio de développeur moderne avec React, TypeScript et Tailwind CSS. Présentez vos vrais projets."
+  },
+  {
+    "id": "52",
+    "slug": "cumul-emploi-retraite-france-regles-2026",
+    "title": "Le Cumul Emploi-Retraite en France : Règles et Plafonds en 2026",
+    "category": "Réglementation",
+    "author": "Karine Blanc, Consultante Droit du Travail",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Peut-on travailler tout en touchant sa retraite ? Tout comprendre sur le cumul emploi-retraite total ou partiel, les plafonds de revenus et les démarches."
+  },
+  {
+    "id": "53",
+    "slug": "comment-evaluer-competences-techniques-recrutement-it",
+    "title": "Comment Évaluer les Compétences Techniques lors d'un Recrutement IT",
+    "category": "Employeur",
+    "author": "Alexandre Dev, Lead Developer",
+    "date": "2026-05-30",
+    "readTime": "6 min",
+    "excerpt": "Recruteurs, découvrez les meilleures méthodes pour tester les compétences techniques de vos candidats IT : tests de code, hackathons et entretiens de pair-programming."
+  },
+  {
+    "id": "54",
+    "slug": "reussir-sa-reconversion-professionnelle-apres-40-ans",
+    "title": "Réussir sa Reconversion Professionnelle après 40 ans : Étapes Clés",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-30",
+    "readTime": "6 min",
+    "excerpt": "Changer de métier à 40 ans ou plus est une formidable opportunité. Découvrez les étapes clés, les financements disponibles et comment valoriser vos compétences transférables."
+  },
+  {
+    "id": "55",
+    "slug": "les-avantages-sociaux-entreprise-preferes-des-salaries",
+    "title": "Les Avantages Sociaux en Entreprise Préférés des Salariés en France",
+    "category": "Employeur",
+    "author": "Patricia Legrand, Formatrice RH",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Tickets restaurant, mutuelle haut de gamme, intéressement, télétravail : découvrez les principaux avantages à proposer pour attirer et fidéliser les meilleurs talents."
+  },
+  {
+    "id": "56",
+    "slug": "micro-entreprise-vs-portage-entrepreneurial-lequel-choisir",
+    "title": "Micro-Entreprise vs Portage Entrepreneurial en 2026 : Le Comparatif",
+    "category": "Freelance",
+    "author": "Sébastien Alain, Expert de l'Indépendance",
+    "date": "2026-05-30",
+    "readTime": "5 min",
+    "excerpt": "Quel statut choisir entre l'auto-entreprise et le portage entrepreneurial en France ? Avantages fiscaux, gestion administrative, sécurité sociale, découvrez notre comparatif."
+  },
+  {
+    "id": "57",
+    "slug": "recherche-emploi-france-2026",
+    "title": "Recherche Emploi en France 2026 : Guide Complet pour Réussir",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-31",
+    "readTime": "7 min",
+    "excerpt": "Lancez votre recherche emploi en France avec les meilleures méthodes 2026. Plateformes, CV, entretien et secteurs qui recrutent. Trouvez votre poste rapidement."
+  },
+  {
+    "id": "58",
+    "slug": "recherche-emploi-erreurs-candidature-france",
+    "title": "Recherche Emploi : Les 10 Erreurs qui Font Rater sa Candidature",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-31",
+    "readTime": "6 min",
+    "excerpt": "Votre recherche emploi n'avance pas ? Découvrez les 10 erreurs les plus fréquentes des candidats français en 2026 et comment les éviter pour décrocher un entretien rapidement."
+  },
+  {
+    "id": "59",
+    "slug": "recherche-emploi-methodes-plateformes-france-2026",
+    "title": "Recherche d'Emploi en France 2026 : Méthodes et Plateformes",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-31",
+    "readTime": "6 min",
+    "excerpt": "Optimisez votre recherche d'emploi en France en 2026. Découvrez les meilleures plateformes, les techniques de candidature et les secteurs qui recrutent le plus rapidement."
+  },
+  {
+    "id": "60",
+    "slug": "recherche-emploi-apres-45-ans-france-2026",
+    "title": "Recherche d'Emploi Après 45 Ans en France : Conseils 2026",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-31",
+    "readTime": "7 min",
+    "excerpt": "La recherche d'emploi après 45 ans en France est un défi spécifique. Découvrez les stratégies, les dispositifs d'aide et les secteurs qui valorisent les profils seniors en 2026."
+  },
+  {
+    "id": "61",
+    "slug": "recherche-d-emploi-guide-france-2026",
+    "title": "Recherche d Emploi en France : Tout Savoir pour Trouver un Poste",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-31",
+    "readTime": "6 min",
+    "excerpt": "Vous êtes en recherche d emploi en France ? Découvrez les meilleures stratégies, outils et conseils pour trouver rapidement un poste en 2026. Guide complet et pratique."
+  },
+  {
+    "id": "62",
+    "slug": "recherche-d-emploi-linkedin-france-2026",
+    "title": "Recherche d Emploi : Comment Utiliser LinkedIn Efficacement en 2026",
+    "category": "Candidat",
+    "author": "Amandine Leroy, Consultante Personal Branding",
+    "date": "2026-05-31",
+    "readTime": "6 min",
+    "excerpt": "LinkedIn est l outil clé de toute recherche d emploi en France en 2026. Découvrez comment optimiser votre profil, contacter les recruteurs et décrocher des entretiens rapidement."
+  },
+  {
+    "id": "63",
+    "slug": "recherche-emploi-autour-de-moi-france-2026",
+    "title": "Recherche Emploi Autour de Moi : Trouver un Job Près de Chez Soi",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-31",
+    "readTime": "5 min",
+    "excerpt": "Lancez votre recherche emploi autour de vous en France en 2026. Outils géolocalisés, secteurs locaux et astuces pour trouver rapidement un emploi près de chez vous."
+  },
+  {
+    "id": "64",
+    "slug": "recherche-emploi-autour-moi-sans-voiture-france-2026",
+    "title": "Recherche Emploi Autour de Moi Sans Voiture : Solutions France 2026",
+    "category": "Candidat",
+    "author": "Patricia Legrand, Formatrice RH",
+    "date": "2026-05-31",
+    "readTime": "6 min",
+    "excerpt": "Vous faites une recherche emploi autour de vous sans voiture en France ? Découvrez toutes les solutions de mobilité et les offres accessibles en transports en commun ou à vélo en 2026."
+  },
+  {
+    "id": "65",
+    "slug": "meilleur-site-recherche-emploi-france-2026",
+    "title": "Meilleur Site Recherche Emploi en France 2026 : Comparatif Complet",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-31",
+    "readTime": "6 min",
+    "excerpt": "Quel est le meilleur site de recherche emploi en France en 2026 ? Comparatif complet de France Travail, LinkedIn, Indeed, Welcome to the Jungle et Apec pour trouver votre poste."
+  },
+  {
+    "id": "66",
+    "slug": "site-recherche-emploi-arnaques-france-2026",
+    "title": "Site Recherche Emploi : Comment Éviter les Arnaques en France 2026",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-31",
+    "readTime": "6 min",
+    "excerpt": "Certaines offres sur les sites d'emploi cachent des arnaques. Apprenez à repérer les fausses opportunités d'emploi, les recruteurs fictifs et protégez vos données."
+  },
+  {
+    "id": "67",
+    "slug": "meilleur-site-de-recherche-emploi-france-top10-2026",
+    "title": "Meilleur Site de Recherche d'Emploi en France 2026 : Top 10",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-31",
+    "readTime": "7 min",
+    "excerpt": "Découvrez le top 10 des meilleurs sites de recherche d emploi en France en 2026. Comparatif complet pour trouver la plateforme adaptée à votre profil et décrocher un poste rapidement."
+  },
+  {
+    "id": "68",
+    "slug": "site-recherche-emploi-alternance-france-2026",
+    "title": "Site de Recherche d'Emploi pour Alternance en France 2026",
+    "category": "Réglementation",
+    "author": "Karine Blanc, Consultante Droit du Travail",
+    "date": "2026-05-31",
+    "readTime": "6 min",
+    "excerpt": "Trouvez le meilleur site de recherche d emploi en alternance en France en 2026. Plateformes officielles, conseils de candidature et secteurs qui recrutent des alternants."
+  },
+  {
+    "id": "69",
+    "slug": "recherche-employes-recrutement-france-2026",
+    "title": "Recherche d'Employés en France 2026 : Guide pour Recruteurs",
+    "category": "Employeur",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-31",
+    "readTime": "7 min",
+    "excerpt": "Vous êtes employeur en France et lancez une recherche d employés ? Découvrez les meilleures méthodes, plateformes et stratégies pour recruter rapidement les bons profils en 2026."
+  },
+  {
+    "id": "70",
+    "slug": "recherche-employes-rediger-offre-emploi-parfaite-france",
+    "title": "Recherche d'Employés : Comment Rédiger une Offre d'Emploi Parfaite",
+    "category": "Employeur",
+    "author": "Patricia Legrand, Formatrice RH",
+    "date": "2026-05-31",
+    "readTime": "6 min",
+    "excerpt": "Votre recherche d employés passe par une offre d emploi bien rédigée. Découvrez les éléments indispensables, les erreurs à éviter et les formules qui attirent les meilleurs candidats en France."
+  },
+  {
+    "id": "71",
+    "slug": "france-travail-recherche-emploi-guide-2026",
+    "title": "France Travail Recherche Emploi : Guide Complet 2026",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-31",
+    "readTime": "7 min",
+    "excerpt": "Utilisez France Travail pour votre recherche emploi en 2026. Inscription, alertes, conseillers, formations et allocations : tout ce qu il faut savoir sur la plateforme officielle française."
+  },
+  {
+    "id": "72",
+    "slug": "france-travail-recherche-emploi-services-meconnus-2026",
+    "title": "France Travail Recherche Emploi : Les Services Méconnus en 2026",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-31",
+    "readTime": "6 min",
+    "excerpt": "France Travail offre bien plus que des offres emploi. Découvrez les services méconnus de France Travail pour booster votre recherche emploi : coaching, aides mobilité et formations gratuites."
+  },
+  {
+    "id": "73",
+    "slug": "site-de-recherche-d-emploi-gratuit-france-2026",
+    "title": "Site de Recherche d Emploi Gratuit en France : Top 8 en 2026",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-31",
+    "readTime": "6 min",
+    "excerpt": "Quels sont les meilleurs sites de recherche d emploi gratuits en France en 2026 ? Notre sélection des 8 plateformes gratuites pour trouver rapidement un poste dans tous les secteurs."
+  },
+  {
+    "id": "74",
+    "slug": "site-recherche-emploi-secteur-france-2026",
+    "title": "Site de Recherche d Emploi par Secteur en France : Guide 2026",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-31",
+    "readTime": "6 min",
+    "excerpt": "Trouvez le meilleur site de recherche d emploi selon votre secteur en France. Santé, BTP, tech, finance, hôtellerie : les plateformes spécialisées pour chaque métier en 2026."
+  },
+  {
+    "id": "75",
+    "slug": "recherche-emploi-cles-reussir-france-2026",
+    "title": "Recherche d'Emploi en France 2026 : Les Clés pour Réussir",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-05-31",
+    "readTime": "6 min",
+    "excerpt": "Réussissez votre recherche d emploi en France en 2026. CV parfait, LinkedIn optimisé, secteurs porteurs et méthodes de candidature : le guide complet pour trouver rapidement."
+  },
+  {
+    "id": "76",
+    "slug": "recherche-emploi-rapide-30-jours-france-2026",
+    "title": "Recherche d'Emploi Rapide en France : Décrocher un Poste en 30 Jours",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-05-31",
+    "readTime": "7 min",
+    "excerpt": "Vous voulez accélérer votre recherche de travail en France ? Découvrez le plan d action sur 30 jours pour décrocher rapidement un entretien et signer votre contrat d'embauche."
+  },
+  {
+    "id": "77",
+    "slug": "france-travail-offre-emploi-guide-2026",
+    "title": "France Travail Offre d'Emploi : Comment Trouver et Postuler en 2026",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-06-02",
+    "readTime": "8 min",
+    "excerpt": "Découvrez comment utiliser France Travail pour trouver une offre d'emploi en 2026. Recherche, alertes, candidature en ligne : le guide complet pour décrocher votre prochain poste.",
+    "seoMetadata": {
+      "baliseTitle": "France Travail Offre d'Emploi : Comment Trouver et Postuler en 2026",
+      "metaDescription": "Découvrez comment utiliser France Travail pour trouver une offre d'emploi en 2026. Recherche, alertes, candidature en ligne : le guide complet pour décrocher votre prochain poste.",
+      "urlSlug": "france-travail-offre-emploi-guide-2026"
+    }
+  },
+  {
+    "id": "78",
+    "slug": "france-travail-offre-emploi-secteurs-recrutent-2026",
+    "title": "France Travail Offre d'Emploi : Les Secteurs qui Recrutent le Plus en 2026",
+    "category": "Candidat",
+    "author": "Marc Moreau, Conseiller Carrière",
+    "date": "2026-06-02",
+    "readTime": "7 min",
+    "excerpt": "Selon l'enquête BMO 2026 de France Travail, 2,28 millions d'offres d'emploi sont à pourvoir. Découvrez quels secteurs recrutent le plus et comment cibler les opportunités près de chez vous.",
+    "seoMetadata": {
+      "baliseTitle": "France Travail Offre d'Emploi : Les Secteurs qui Recrutent le Plus en 2026",
+      "metaDescription": "Selon l'enquête BMO 2026 de France Travail, 2,28 millions d'offres d'emploi sont à pourvoir. Découvrez quels secteurs recrutent le plus et comment cibler les opportunités près de chez vous.",
+      "urlSlug": "france-travail-offre-emploi-secteurs-recrutent-2026"
+    }
+  },
+  {
+    "id": "79",
+    "slug": "france-travail-offre-emploi-optimiser-candidature-2026",
+    "title": "France Travail Offre d'Emploi : Comment Optimiser sa Candidature en 2026",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-06-02",
+    "readTime": "8 min",
+    "excerpt": "Postulez efficacement aux offres d'emploi France Travail en 2026. CV optimisé, lettre de motivation, profil de compétences et suivi de candidature : tous nos conseils pratiques.",
+    "seoMetadata": {
+      "baliseTitle": "France Travail Offre d'Emploi : Comment Optimiser sa Candidature en 2026",
+      "metaDescription": "Postulez efficacement aux offres d'emploi France Travail en 2026. CV optimisé, lettre de motivation, profil de compétences et suivi de candidature : tous nos conseils pratiques.",
+      "urlSlug": "france-travail-offre-emploi-optimiser-candidature-2026"
+    }
+  },
+  {
+    "id": "80",
+    "slug": "france-travail-offre-emploi-region-france-2026",
+    "title": "France Travail Offre d'Emploi par Région : Trouver les Meilleurs Postes en 2026",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-06-02",
+    "readTime": "7 min",
+    "excerpt": "Cherchez une offre d'emploi France Travail près de chez vous en 2026. Paris, Lyon, Marseille, Bordeaux : découvrez les régions françaises avec le plus d'opportunités d'emploi.",
+    "seoMetadata": {
+      "baliseTitle": "France Travail Offre d'Emploi par Région : Trouver les Meilleurs Postes en 2026",
+      "metaDescription": "Cherchez une offre d'emploi France Travail près de chez vous en 2026. Paris, Lyon, Marseille, Bordeaux : découvrez les régions françaises avec le plus d'opportunités d'emploi.",
+      "urlSlug": "france-travail-offre-emploi-region-france-2026"
+    }
+  },
+  {
+    "id": "81",
+    "slug": "france-travail-offre-emploi-fonctionnalites-avancees-2026",
+    "title": "France Travail Offre d'Emploi : Les Fonctionnalités Avancées pour Trouver Plus Vite en 2026",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-06-02",
+    "readTime": "8 min",
+    "excerpt": "Maîtrisez toutes les fonctionnalités avancées de France Travail pour trouver une offre d'emploi plus rapidement en 2026. Alertes, CVthèque, espace employeur et outils numériques expliqués.",
+    "seoMetadata": {
+      "baliseTitle": "France Travail Offre d'Emploi : Les Fonctionnalités Avancées pour Trouver Plus Vite en 2026",
+      "metaDescription": "Maîtrisez toutes les fonctionnalités avancées de France Travail pour trouver une offre d'emploi plus rapidement en 2026. Alertes, CVthèque, espace employeur et outils numériques expliqués.",
+      "urlSlug": "france-travail-offre-emploi-fonctionnalites-avancees-2026"
+    }
+  },
+  {
+    "id": "82",
+    "slug": "offre-emploi-chu-bordeaux-2026",
+    "title": "Offre d'Emploi CHU Bordeaux 2026 : Postes Disponibles et Comment Postuler",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-06-03",
+    "readTime": "8 min",
+    "excerpt": "Découvrez toutes les offres d'emploi du CHU de Bordeaux en 2026 : infirmiers, aides-soignants, médecins, administratifs et techniques. 173 postes disponibles. Postulez directement en ligne.",
+    "seoMetadata": {
+      "baliseTitle": "Offre d'Emploi CHU Bordeaux 2026 : Postes Disponibles et Comment Postuler",
+      "metaDescription": "Découvrez toutes les offres d'emploi du CHU de Bordeaux en 2026 : infirmiers, aides-soignants, médecins, administratifs et techniques. 173 postes disponibles. Postulez directement en ligne.",
+      "urlSlug": "offre-emploi-chu-bordeaux-2026"
+    }
+  },
+  {
+    "id": "83",
+    "slug": "chu-bordeaux-offre-emploi-recrutement-2026",
+    "title": "CHU Bordeaux Offre d'Emploi : Infirmiers, Médecins, Administratifs — Recrutement 2026",
+    "category": "Candidat",
+    "author": "Sophie Duval, Experte Recrutement",
+    "date": "2026-06-03",
+    "readTime": "7 min",
+    "excerpt": "Le CHU de Bordeaux recrute en 2026. Infirmiers, aides-soignants, médecins, administratifs et techniciens : découvrez toutes les offres d'emploi disponibles et comment rejoindre l'équipe.",
+    "seoMetadata": {
+      "baliseTitle": "CHU Bordeaux Offre d'Emploi : Infirmiers, Médecins, Administratifs — Recrutement 2026",
+      "metaDescription": "Le CHU de Bordeaux recrute en 2026. Infirmiers, aides-soignants, médecins, administratifs et techniciens : découvrez toutes les offres d'emploi disponibles et comment rejoindre l'équipe.",
+      "urlSlug": "chu-bordeaux-offre-emploi-recrutement-2026"
+    }
+  },
+  {
+    "id": "b_ai1",
+    "slug": "comment-acquerir-competences-ia-2025-formations-certifications",
+    "title": "Comment acquérir les compétences IA en 2025 ? Formations, certifications et méthodes",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-03",
+    "readTime": "5 min",
+    "excerpt": "Formations en ligne, bootcamps, certifications : trouvez la meilleure voie pour acquérir les compétences nécessaires pour travailler avec l'IA.",
+    "seoMetadata": {
+      "baliseTitle": "Comment acquérir les compétences IA en 2025 ? Formations, certifications et méthodes",
+      "metaDescription": "Formations en ligne, bootcamps, certifications : trouvez la meilleure voie pour acquérir les compétences nécessaires pour travailler avec l'IA.",
+      "urlSlug": "comment-acquerir-competences-ia-2025-formations-certifications"
+    }
+  },
+  {
+    "id": "b_ai2",
+    "slug": "avenir-du-travail-et-ia-competences-resistance-automatisation",
+    "title": "Avenir du travail et IA : les compétences qui résisteront à l'automatisation",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-03",
+    "readTime": "5 min",
+    "excerpt": "Dans 10 ans, quelles compétences humaines l'IA ne pourra toujours pas remplacer ? Analyse prospective pour préparer votre carrière intelligemment.",
+    "seoMetadata": {
+      "baliseTitle": "Avenir du travail et IA : les compétences qui résisteront à l'automatisation",
+      "metaDescription": "Dans 10 ans, quelles compétences humaines l'IA ne pourra toujours pas remplacer ? Analyse prospective pour préparer votre carrière intelligemment.",
+      "urlSlug": "avenir-du-travail-et-ia-competences-resistance-automatisation"
+    }
+  },
+  {
+    "id": "b_ai3",
+    "slug": "8-competences-ia-recherchees-recruteurs-2025",
+    "title": "8 compétences IA que les recruteurs cherchent vraiment en 2025",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-03",
+    "readTime": "4 min",
+    "excerpt": "Quelles compétences IA valoriser sur votre CV pour séduire les recruteurs ? Découvrez les 8 profils et skills les plus demandés en entreprise.",
+    "seoMetadata": {
+      "baliseTitle": "8 compétences IA que les recruteurs cherchent vraiment en 2025",
+      "metaDescription": "Quelles compétences IA valoriser sur votre CV pour séduire les recruteurs ? Découvrez les 8 profils et skills les plus demandés en entreprise.",
+      "urlSlug": "8-competences-ia-recherchees-recruteurs-2025"
+    }
+  },
+  {
+    "id": "b_ai4",
+    "slug": "prompt-engineering-competence-ia-numero-un-entreprise",
+    "title": "Prompt engineering : pourquoi c'est la compétence IA n°1 en entreprise",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-03",
+    "readTime": "4 min",
+    "excerpt": "Qu'est-ce que le prompt engineering et pourquoi est-ce la compétence la plus demandée pour travailler avec l'IA ? Exemples et méthodes concrets.",
+    "seoMetadata": {
+      "baliseTitle": "Prompt engineering : pourquoi c'est la compétence IA n°1 en entreprise",
+      "metaDescription": "Qu'est-ce que le prompt engineering et pourquoi est-ce la compétence la plus demandée pour travailler avec l'IA ? Exemples et méthodes concrets.",
+      "urlSlug": "prompt-engineering-competence-ia-numero-un-entreprise"
+    }
+  },
+  {
+    "id": "b_ai5",
+    "slug": "competences-ia-2025-guide-complet",
+    "title": "Compétences nécessaires pour travailler avec l'IA en 2025 – Guide complet",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-03",
+    "readTime": "6 min",
+    "excerpt": "Découvrez les compétences indispensables pour travailler avec l'IA : techniques, humaines et éthiques. Guide complet pour 2025.",
+    "seoMetadata": {
+      "baliseTitle": "Compétences nécessaires pour travailler avec l'IA en 2025 – Guide complet",
+      "metaDescription": "Découvrez les compétences indispensables pour travailler avec l'IA : techniques, humaines et éthiques. Guide complet pour 2025.",
+      "urlSlug": "competences-ia-2025-guide-complet"
+    }
+  },
+  {
+    "id": "b_seo1",
+    "slug": "cumul-emploi-retraite-2027-nouvelles-regles",
+    "title": "Cumul Emploi Retraite 2027 : Nouvelles Règles et Conditions à Connaître",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-04",
+    "readTime": "5 min",
+    "excerpt": "Quelles sont les nouvelles règles du cumul emploi retraite en 2027 ? Explications simples des conditions, plafonds et changements de la réforme pour concilier activité professionnelle et retraite sereinement.",
+    "seoMetadata": {
+      "baliseTitle": "Cumul Emploi Retraite 2027 : Nouvelles Règles et Conditions",
+      "metaDescription": "Optimisez votre cumul emploi retraite en 2027. Découvrez les nouvelles règles issues de la réforme : conditions, plafonds de revenus, démarches et conseils.",
+      "urlSlug": "cumul-emploi-retraite-2027-nouvelles-regles"
+    }
+  },
+  {
+    "id": "b_seo2",
+    "slug": "beton-pret-a-l-emploi-definition-prix-2026",
+    "title": "Béton Prêt à l'Emploi (BPE) : Définition, Utilisation et Tarifs 2026",
+    "category": "Freelance",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-04",
+    "readTime": "6 min",
+    "excerpt": "Qu'est-ce que le béton prêt à l'emploi (BPE) ? Composition, avantages logistiques, utilisations types sur grands chantiers et grille tarifaire moyenne en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Béton Prêt à l'Emploi (BPE) : Guide & Tarifs 2026",
+      "metaDescription": "Définition complète du Béton Prêt à l'Emploi (BPE). Découvrez sa composition idéale, ses usages réglementaires sur vos chantiers et les tarifs moyens livrés en 2026.",
+      "urlSlug": "beton-pret-a-l-emploi-definition-prix-2026"
+    }
+  },
+  {
+    "id": "b_seo3",
+    "slug": "emploi-luxembourg-guide-2026",
+    "title": "Emploi au Luxembourg : Comment Trouver un Travail Facilement en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-04",
+    "readTime": "5 min",
+    "excerpt": "Comment s'installer ou devenir frontalier au Luxembourg en 2026 ? Retrouvez les secteurs clés, les grilles salariales minimales et les meilleurs canaux de recrutement.",
+    "seoMetadata": {
+      "baliseTitle": "Emploi au Luxembourg en 2026 : Guide de Recrutement",
+      "metaDescription": "Trouvez facilement un emploi au Luxembourg en 2026. Découvrez les secteurs qui recrutent massivement, les salaires pratiqués et notre plan pour frontaliers.",
+      "urlSlug": "emploi-luxembourg-guide-2026"
+    }
+  },
+  {
+    "id": "b_seo4",
+    "slug": "emploi-territorial-france-2026",
+    "title": "Emploi Territorial en France : Concours, Métiers et Recrutement 2026",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-04",
+    "readTime": "4 min",
+    "excerpt": "Guide complet de la fonction publique territoriale : comment passer les concours, les métiers administratifs et techniques et les opportunités de recrutement locales d'avenir.",
+    "seoMetadata": {
+      "baliseTitle": "Emploi Territorial en France : Guide Métiers & Concours 2026",
+      "metaDescription": "Découvrez l'essentiel sur l'emploi territorial en France : concours d'accès, types de collectivités métropolitaines et territoriales, et conseils de recrutement.",
+      "urlSlug": "emploi-territorial-france-2026"
+    }
+  },
+  {
+    "id": "b_seo5",
+    "slug": "emploi-public-france-guide-2026",
+    "title": "Emploi Public en France : Guide Complet des Métiers et Concours 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-06-04",
+    "readTime": "5 min",
+    "excerpt": "Découvrez comment accéder à un emploi public stable en France. Concours d'admission, les trois grands versants administratifs et nos plans de recrutement 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Emploi Public en France : Métiers & Concours 2026",
+      "metaDescription": "Comment accéder à un emploi public stable en France ? Explorez les concours nationaux d'admission, les trois grands versants administratifs et nos plans de recrutement 2026.",
+      "urlSlug": "emploi-public-france-guide-2026"
+    }
+  }
+];

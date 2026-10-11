@@ -1,0 +1,6 @@
+{
+  "name": "ZoneTalent.net",
+  "description": "Plateforme de recrutement en France dédiée aux offres d’emploi, stages, alternances, PFE et PFA dans plusieurs secteurs comme l’informatique, le marketing, la finance et les ressources humaines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

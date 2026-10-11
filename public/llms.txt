@@ -1,0 +1,28 @@
+# ZoneTalent
+
+> Portail d'offres d'emploi, de recrutement et de ressources professionnelles en France.
+
+## Informations Générales
+- **Nom du site** : ZoneTalent
+- **URL officielle** : https://zonetalent.net/
+- **Description** : Plateforme de recrutement en France regroupant des centaines d'offres d'emploi vérifiées en CDI, CDD, Stage et Alternance, avec des outils d'aide à la candidature gratuits et des guides de droit du travail.
+
+## Rubriques Principales
+- **Offres d'emploi** : https://zonetalent.net/offres/
+- **Offres en CDI** : https://zonetalent.net/offres/cdi/
+- **Offres en CDD** : https://zonetalent.net/offres/cdd/
+- **Offres en Stage** : https://zonetalent.net/offres/stage/
+- **Offres en Alternance** : https://zonetalent.net/offres/alternance/
+- **Blog & Conseils Carrière** : https://zonetalent.net/blog/
+
+## Outils Gratuits pour Candidats
+- **Testeur de CV ATS Gratuit** : https://zonetalent.net/verificateur-cv-ats-gratuit/
+- **Calculateur de Salaire Brut en Net** : https://zonetalent.net/simulateur-salaire/
+- **Générateur de Lettre de Motivation** : https://zonetalent.net/generateur-lettre-motivation/
+- **Simulateur d'Entretien d'Embauche** : https://zonetalent.net/simulateur-entretien/
+
+## Mentions Légales & Contact
+- **À Propos** : https://zonetalent.net/a-propos/
+- **Contact & Support** : https://zonetalent.net/contact/
+- **Mentions Légales** : https://zonetalent.net/mentions-legales/
+- **Politique de Confidentialité** : https://zonetalent.net/politique-de-confidentialite/

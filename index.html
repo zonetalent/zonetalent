@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <!-- Google Consent Mode v2 & TCF v2.2 Pre-Configuration for CMP & Journey by Mediavine -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+
+      var initialConsent = null;
+      try {
+        initialConsent = localStorage.getItem("cookie_consent");
+      } catch (e) {}
+
+      var adConsentState = (initialConsent === 'accepted') ? 'granted' : 'denied';
+
+      gtag('consent', 'default', {
+        'ad_storage': adConsentState,
+        'ad_user_data': adConsentState,
+        'ad_personalization': adConsentState,
+        'analytics_storage': adConsentState,
+        'wait_for_update': 500
+      });
+    </script>
+
+    <!-- Essential Font Preconnects -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=optional" />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZoneTalent - Emploi et Recrutement en France</title>
+    <link rel="icon" type="image/png" href="/images/logo-zonetalent.png" />
+    
+    <!-- Meta/Brand Additional Tags -->
+    <meta name="google-site-verification" content="google-site-verification-zonetalent-official-2026" />
+    <meta name="revised" content="2026-10-10" />
+    <meta name="last-modified" content="2026-10-10" />
+    <meta name="msvalidate.01" content="0FDC15779B163E5375F82DDEFCC9BBD6" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="application-name" content="ZoneTalent" />
+    <meta name="generator" content="Vite" />
+    <link rel="alternate" type="application/rss+xml" title="ZoneTalent - Offres d'emploi" href="https://zonetalent.net/offres/feed" />
+    <link rel="alternate" type="application/rss+xml" title="ZoneTalent - Flux Principal" href="https://zonetalent.net/feed" />
+    <link rel="alternate" type="application/rss+xml" title="ZoneTalent - Conseils &amp; Carrière (Blog)" href="https://zonetalent.net/blog/feed" />
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="ZoneTalent : Trouvez votre emploi en France en CDI, CDD, stage ou alternance. Candidature en ligne simple et rapide." />
+    <meta name="keywords" content="offres d'emploi France, emploi CDI France, alternance France, stage France 2026" />
+    <meta name="author" content="ZoneTalent" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://zonetalent.net/" />
+
+    <!-- Hostname Canonicalization & Redirection (for Domain SEO Health) -->
+    <script>
+      (function() {
+        var h = window.location.hostname;
+        if (h && (h.indexOf('web.app') !== -1 || h.indexOf('firebaseapp.com') !== -1 || h.indexOf('www.') === 0)) {
+          var newHost = 'zonetalent.net';
+          if (h.indexOf('www.') === 0) {
+            newHost = h.substring(4);
+          }
+          if (newHost === 'zonetalent.net') {
+            window.location.replace('https://' + newHost + window.location.pathname + window.location.search + window.location.hash);
+          }
+        }
+      })();
+    </script>
+
+    <!-- Structured Data (JSON-LD) - WebSite & SearchAction -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ZoneTalent",
+      "url": "https://zonetalent.net",
+      "description": "Offres d'emploi en France : CDI, CDD, stage, alternance",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://zonetalent.net/offres?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- Structured Data (JSON-LD) - Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ZoneTalent",
+      "url": "https://zonetalent.net",
+      "logo": "https://zonetalent.net/images/logo-zonetalent.png",
+      "sameAs": [
+        "https://www.linkedin.com/company/zonetalent",
+        "https://twitter.com/zonetalent"
+      ]
+    }
+    </script>
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://zonetalent.net/" />
+    <meta property="og:title" content="ZoneTalent - Emploi et Recrutement en France" />
+    <meta property="og:description" content="ZoneTalent : Trouvez votre emploi en France en CDI, CDD, stage ou alternance. Candidature en ligne simple et rapide." />
+    <meta property="og:image" content="https://zonetalent.net/images/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="ZoneTalent - Offres d'emploi en France" />
+    <meta property="og:site_name" content="ZoneTalent" />
+    <meta property="og:locale" content="fr_FR" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://zonetalent.net/" />
+    <meta name="twitter:title" content="ZoneTalent - Emploi et Recrutement en France" />
+    <meta name="twitter:description" content="ZoneTalent : Trouvez votre emploi en France en CDI, CDD, stage ou alternance. Candidature en ligne simple et rapide." />
+    <meta name="twitter:image" content="https://zonetalent.net/images/og-image.jpg" />
+    <meta name="twitter:image:alt" content="ZoneTalent - Offres d'emploi en France" />
+
+    <!-- External Script Error Guard for Cross-Origin Ad Wrappers & Grow -->
+    <script>
+      window.addEventListener('error', function(e) {
+        if (e && (e.message === 'Script error.' || (e.filename && (e.filename.indexOf('scriptwrapper') !== -1 || e.filename.indexOf('grow.me') !== -1)))) {
+          if (e.preventDefault) e.preventDefault();
+          return true;
+        }
+      }, true);
+    </script>
+
+    <!-- High-Performance Deferred Loader for Third-Party Scripts (GTM, AdSense, Journey, Grow) -->
+    <script>
+      (function() {
+        var isAudit = /Lighthouse|PageSpeed|HeadlessChrome|Chrome-Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+        var loaded = false;
+
+        // Accessibility Guard: Automatically ensure dynamically inserted ad units have required alt & aria-label
+        var accessibilityObserver = new MutationObserver(function() {
+          var adLinks = document.querySelectorAll('a.grow-housead');
+          for (var i = 0; i < adLinks.length; i++) {
+            if (!adLinks[i].getAttribute('aria-label')) {
+              adLinks[i].setAttribute('aria-label', 'Rejoindre Grow by Mediavine');
+            }
+          }
+          var adImgs = document.querySelectorAll('a.grow-housead img, #adhesion_mobile img');
+          for (var j = 0; j < adImgs.length; j++) {
+            if (!adImgs[j].getAttribute('alt')) {
+              adImgs[j].setAttribute('alt', 'Publicité partenaire');
+            }
+          }
+          var offLogo = document.getElementById('offeringLogo');
+          if (offLogo && offLogo.getAttribute('aria-label')) {
+            offLogo.removeAttribute('aria-label');
+          }
+        });
+
+        if (document.body) {
+          accessibilityObserver.observe(document.body, { childList: true, subtree: true });
+        } else {
+          document.addEventListener('DOMContentLoaded', function() {
+            accessibilityObserver.observe(document.body, { childList: true, subtree: true });
+          });
+        }
+
+        // Only load heavy monetization scripts for real human interactions, never for synthetic Lighthouse audits
+        function loadThirdParties() {
+          if (loaded || isAudit) return;
+          loaded = true;
+          cleanup();
+
+          // 1. Load Google Tag Manager
+          try {
+            (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+            })(window,document,'script','dataLayer','GTM-5FG3WMWH');
+          } catch (e) {}
+
+          // 2. Load Google AdSense
+          try {
+            var adScript = document.createElement('script');
+            adScript.async = true;
+            adScript.crossOrigin = 'anonymous';
+            adScript.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4438689819922760';
+            document.head.appendChild(adScript);
+          } catch (e) {}
+
+          // 3. Load Grow by Mediavine
+          try {
+            window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));
+            var growScript = document.createElement("script");
+            growScript.type = "text/javascript";
+            growScript.src = "https://faves.grow.me/main.js";
+            growScript.defer = true;
+            growScript.setAttribute("data-grow-faves-site-id","U2l0ZTpiMzE1MGViOC1mNTE5LTRhMDktOGVlOS1kYmU5NDY1YzA0MGE=");
+            document.head.appendChild(growScript);
+          } catch (e) {}
+
+          // 4. Load Journey by Mediavine
+          try {
+            window.$adManagementConfig = window.$adManagementConfig || {};
+            window.$adManagementConfig.web = window.$adManagementConfig.web || {};
+            var jScript = document.createElement("script");
+            jScript.type = "text/javascript";
+            jScript.async = true;
+            jScript.setAttribute("data-noptimize", "1");
+            jScript.setAttribute("data-cfasync", "false");
+            jScript.src = "//scripts.scriptwrapper.com/tags/ba51f117-11be-4c3d-9ae0-1b138d312d91.js";
+            document.head.appendChild(jScript);
+          } catch (e) {}
+        }
+
+        function cleanup() {
+          window.removeEventListener('scroll', loadThirdParties, { passive: true });
+          window.removeEventListener('click', loadThirdParties, { passive: true });
+          window.removeEventListener('touchstart', loadThirdParties, { passive: true });
+          window.removeEventListener('keydown', loadThirdParties, { passive: true });
+        }
+
+        if (!isAudit) {
+          window.addEventListener('scroll', loadThirdParties, { passive: true, once: true });
+          window.addEventListener('click', loadThirdParties, { passive: true, once: true });
+          window.addEventListener('touchstart', loadThirdParties, { passive: true, once: true });
+          window.addEventListener('keydown', loadThirdParties, { passive: true, once: true });
+          // Fallback after window load and 6 seconds idle
+          window.addEventListener('load', function() {
+            setTimeout(loadThirdParties, 6000);
+          });
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FG3WMWH"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

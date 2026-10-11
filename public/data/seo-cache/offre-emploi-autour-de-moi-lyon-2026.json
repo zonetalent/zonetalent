@@ -1,0 +1,88 @@
+{
+  "seoMetadata": {
+    "baliseTitle": "Offre d'Emploi Autour de Moi à Lyon : Guide Emploi 2026",
+    "metaDescription": "Trouvez une offre d'emploi autour de vous à Lyon et en Auvergne-Rhône-Alpes en 2026. Secteurs porteurs, salaires et outils pour trouver un job près de chez vous à Lyon.",
+    "urlSlug": "offre-emploi-autour-de-moi-lyon-2026",
+    "motClePrincipal": "offre d'emploi autour de moi",
+    "motsClesSecondaires": [
+      "emploi Lyon 2026",
+      "offre d'emploi Auvergne-Rhone-Alpes",
+      "job Lyon proximite",
+      "recrutement Lyon metropole",
+      "trouver travail Lyon Part-Dieu Confluence"
+    ]
+  },
+  "seoContent": {
+    "h1": "Offre d'Emploi Autour de Moi à Lyon : Trouver un Job dans la Métropole en 2026",
+    "introduction": "Lyon est la deuxième ville économique de France après Paris. Sa métropole de 1,4 million d'habitants abrite des secteurs d'excellence de premier plan : la chimie et la pharmacie, le numérique, la santé, la gastronomie et les biotechnologies. Trouver une offre d'emploi autour de soi à Lyon et dans sa région est une démarche d'excellence, portée par une insertion rapide en 2026. Voici le guide complet pour votre recherche d'emploi à Lyon.",
+    "sections": [
+      {
+        "title": "Les secteurs qui publient le plus d'offres d'emploi à Lyon",
+        "level": "H2",
+        "paragraphs": [
+          "La chimie et la pharmacie : Le couloir de la chimie au sud de Lyon (Pierre-Bénite, Feyzin, Saint-Fons) est l'un des plus importants pôles d'Europe. Arkema, Solvay, Bluestar Silicones y publient régulièrement des offres pour des ingénieurs et techniciens.",
+          "La santé et les biotechnologies : Lyon est la capitale française des biotechnologies. BioMérieux, Sanofi, le CHU de Lyon, Hospices Civils de Lyon proposent d'immenses opportunités paramédicales et d'ingénierie biologique.",
+          "Le numérique : La French Tech Lyon-Saint-Étienne regroupe plus de 700 startups et PME numériques. Développeurs, data scientists, UX designers et chefs de projet digital sont vivement sollicités.",
+          "Le commerce et la distribution : Lyon Part-Dieu est le deuxième centre commercial de France. Confluence et de nombreuses enseignes métropolitaines recrutent au quotidien."
+        ]
+      },
+      {
+        "title": "Les transports pour accéder aux offres d'emploi à Lyon",
+        "level": "H2",
+        "paragraphs": [
+          "La métropole lyonnaise dispose d'un excellent réseau de transports en commun géré par TCL (Transports en Commun Lyonnais). 4 de métro, 5 de tramway et de multiples lignes de bus maillent le territoire.",
+          "L'abonnement TCL mensuel s'établit à 75 €/mois en 2026 (remboursé à 50% par l'employeur). Le vélo est également très développé via le système Vélo'v."
+        ]
+      },
+      {
+        "title": "Les quartiers d'affaires d'excellence à Lyon",
+        "level": "H2",
+        "paragraphs": [
+          "La Part-Dieu concentre l'activité bancaire lyonnaise et les cabinets de conseil stratégique.",
+          "Confluence accueille les jeunes structures de la French Tech au sein d'un quartier d'affaires moderne et éco-responsable. Gerland fédère quant à lui les fleurons scientifiques et médicaux."
+        ]
+      }
+    ],
+    "bonusTip": {
+      "title": "L'astuce lyonnaise",
+      "content": "Pensez à visiter les Journées Portes Ouvertes du couloir de la chimie au sud lyonnais pour rencontrer directement les acteurs RH !"
+    },
+    "conclusion": "L'agglomération lyonnaise offre un marché du travail dynamique et diversifié. Mobilisez le portail régional Auvergne-Rhône-Alpes et configurez vos alertes géolocalisées."
+  },
+  "faq": [
+    {
+      "question": "Quels quartiers de Lyon concentrent le plus d'offres ?",
+      "answer": "La Part-Dieu pour la finance, Gerland pour la santé-biotech, et Confluence pour les startups innovantes."
+    },
+    {
+      "question": "Est-il aisé de se déplacer à Lyon sans voiture ?",
+      "answer": "Oui, le réseau de transports TCL interconnecte l'ensemble de la métropole lyonnaise de façon très fluide au quotidien."
+    },
+    {
+      "question": "Les offres à Lyon incluent-elles le télétravail ?",
+      "answer": "Oui, de nombreuses offres de services et d'ingénierie proposent généralement 2 jours de télétravail hebdomadaires."
+    },
+    {
+      "question": "Comment trouver un job dans les communes limitrophes de Lyon ?",
+      "answer": "Utilisez les outils géolocalisés de France Travail pour filtrer sur Villeurbanne, Bron ou Vénissieux selon votre adresse."
+    },
+    {
+      "question": "Existe-t-il des aides métropolitaines pour les demandeurs d'emploi ?",
+      "answer": "Oui, la Métropole de Lyon propose un accompagnement de proximité gratuit via les Maisons de la Métropole de Lyon."
+    }
+  ],
+  "links": {
+    "external": [
+      { "label": "Transports en Commun Lyonnais (TCL)", "url": "https://www.tcl.fr/" }
+    ],
+    "internal": []
+  },
+  "images": [
+    {
+      "placement": "Après l'introduction",
+      "description": "Quartier de la Part-Dieu à Lyon, carrefour d'offres d'emploi",
+      "filename": "guide-emploi-lyon-business.jpg",
+      "alt": "Recherche d'offres d'emploi à Lyon"
+    }
+  ]
+}
