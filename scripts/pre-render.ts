@@ -1585,6 +1585,105 @@ try {
               Consultez des milliers d'<strong>offres d'emploi en France</strong> en CDI, CDD, stage et alternance. Postulez facilement, rapidement et 100% gratuitement auprès des entreprises qui recrutent en 2026.
             </p>
           </div>
+
+          <!-- DYNAMIC SEARCH BAR -->
+          <div class="max-w-4xl mx-auto bg-slate-900/90 border border-slate-800 p-3 sm:p-4 rounded-2xl sm:rounded-3xl shadow-2xl backdrop-blur-md">
+            <form action="/offres" method="GET" class="flex flex-col lg:flex-row gap-3">
+              <div class="flex-1 relative flex items-center">
+                <label for="hero-search-keywords" class="sr-only">Rechercher par métier, mots-clés ou entreprise</label>
+                <input
+                  type="text"
+                  name="q"
+                  placeholder="Métier, mots-clés ou entreprise..."
+                  class="w-full bg-slate-800/60 border border-slate-700/50 rounded-xl py-3.5 pl-4 pr-4 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-orange-500 text-sm transition-all"
+                  id="hero-search-keywords"
+                />
+              </div>
+
+              <div class="w-full lg:w-56 relative flex items-center">
+                <label for="hero-search-city" class="sr-only">Filtrer par ville</label>
+                <select
+                  name="ville"
+                  class="w-full bg-slate-800/60 border border-slate-700/50 rounded-xl py-3.5 pl-4 pr-4 text-white appearance-none focus:outline-none focus:ring-2 focus:ring-orange-500 text-sm transition-all cursor-pointer"
+                  id="hero-search-city"
+                >
+                  <option value="" class="bg-slate-900">Toute la France</option>
+                  <option value="Paris" class="bg-slate-900">Paris</option>
+                  <option value="Lyon" class="bg-slate-900">Lyon</option>
+                  <option value="Marseille" class="bg-slate-900">Marseille</option>
+                  <option value="Toulouse" class="bg-slate-900">Toulouse</option>
+                  <option value="Bordeaux" class="bg-slate-900">Bordeaux</option>
+                  <option value="Nantes" class="bg-slate-900">Nantes</option>
+                  <option value="Lille" class="bg-slate-900">Lille</option>
+                </select>
+                <div class="absolute right-4 text-slate-400 pointer-events-none">▼</div>
+              </div>
+
+              <div class="w-full lg:w-56 relative flex items-center">
+                <label for="hero-search-contract" class="sr-only">Filtrer par type de contrat</label>
+                <select
+                  name="typeContrat"
+                  class="w-full bg-slate-800/60 border border-slate-700/50 rounded-xl py-3.5 pl-4 pr-4 text-white appearance-none focus:outline-none focus:ring-2 focus:ring-orange-500 text-sm transition-all cursor-pointer"
+                  id="hero-search-contract"
+                >
+                  <option value="" class="bg-slate-900">Tous types de contrat</option>
+                  <option value="CDI" class="bg-slate-900">CDI</option>
+                  <option value="CDD" class="bg-slate-900">CDD</option>
+                  <option value="Stage" class="bg-slate-900">Stage</option>
+                  <option value="Alternance" class="bg-slate-900">Alternance</option>
+                </select>
+                <div class="absolute right-4 text-slate-400 pointer-events-none">▼</div>
+              </div>
+
+              <button
+                type="submit"
+                id="hero-search-submit-btn"
+                class="w-full lg:w-auto bg-orange-700 hover:bg-orange-800 active:bg-orange-900 text-white py-3.5 px-8 rounded-xl font-bold text-sm transition-all duration-200 hover:shadow-xl hover:shadow-orange-700/20 flex items-center justify-center space-x-2 shrink-0 cursor-pointer"
+              >
+                <span>Rechercher</span>
+              </button>
+            </form>
+          </div>
+
+          <div class="flex flex-wrap justify-center items-center gap-y-2 gap-x-6 text-xs text-slate-400 pt-2 font-mono" id="hero-quick-suggest">
+            <span>Suggestions populaires :</span>
+            <a href="/offres?q=React" class="text-orange-400 hover:underline">Développeur React</a>
+            <span>•</span>
+            <a href="/offres/alternance/" class="text-orange-400 hover:underline">Alternance Marketing</a>
+            <span>•</span>
+            <a href="/offres?ville=Paris" class="text-orange-400 hover:underline">Paris</a>
+          </div>
+
+          <div class="max-w-4xl mx-auto mt-12 p-6 sm:p-8 rounded-2xl bg-slate-900/40 border border-slate-800 text-left space-y-4" id="platform-intent-box">
+            <h2 class="text-xs sm:text-sm font-extrabold text-orange-500 uppercase tracking-widest font-mono">
+              Plateforme d'Emploi ZoneTalent : Notre Mission de Recrutement en France
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">
+              <strong>ZoneTalent.net</strong> est un portail numérique d'emploi et de recrutement indépendant, conçu pour faciliter la mise en relation directe des candidats qualifiés avec les recruteurs régionaux et les entreprises majeures situées en France. Notre vocation est d'offrir une diffusion transparente, réactive et totalement gratuite de nos annonces de postes en CDI, CDD, Alternance et Stages de fin d'études.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- STATISTIQUES SECTION -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-12" id="stats-section">
+        <div class="bg-white rounded-3xl border border-slate-100 p-8 sm:p-10 shadow-xl grid grid-cols-2 lg:grid-cols-4 gap-8 md:gap-10">
+          <div class="text-center space-y-2 relative group">
+            <div class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-display">1 200+</div>
+            <div class="text-xs sm:text-sm text-slate-500 font-medium">Offres d'emploi actives</div>
+          </div>
+          <div class="text-center space-y-2 relative group">
+            <div class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-display">98%</div>
+            <div class="text-xs sm:text-sm text-slate-500 font-medium">Candidatures transmises directes</div>
+          </div>
+          <div class="text-center space-y-2 relative group">
+            <div class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-display">48h</div>
+            <div class="text-xs sm:text-sm text-slate-500 font-medium">Délai moyen de réponse</div>
+          </div>
+          <div class="text-center space-y-2 relative group">
+            <div class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-display">100%</div>
+            <div class="text-xs sm:text-sm text-slate-500 font-medium">Gratuit pour les candidats</div>
+          </div>
         </div>
       </section>
 

@@ -109,16 +109,31 @@ function getInitialRouteState() {
       offerId: null as number | null,
       articleSlug: null as string | null,
       legalTab: "about" as const,
-      initialContract: ""
+      initialContract: "",
+      initialVille: "",
+      initialRecherche: ""
     };
   }
 
   let path = window.location.pathname;
+  let searchStr = window.location.search || "";
   if (path.startsWith("http://") || path.startsWith("https://")) {
     try {
-      path = new URL(path, window.location.origin).pathname;
+      const parsedUrl = new URL(path, window.location.origin);
+      path = parsedUrl.pathname;
+      if (!searchStr) searchStr = parsedUrl.search;
     } catch {}
   }
+
+  let initialVille = "";
+  let initialRecherche = "";
+  let initialContractParam = "";
+  try {
+    const sp = new URLSearchParams(searchStr);
+    initialVille = sp.get("ville") || "";
+    initialRecherche = sp.get("recherche") || sp.get("q") || "";
+    initialContractParam = sp.get("contrat") || "";
+  } catch {}
 
   let normPath = path;
   if (normPath.includes("?")) {
@@ -141,12 +156,24 @@ function getInitialRouteState() {
       offerId: null as number | null,
       articleSlug: null as string | null,
       legalTab: "about" as const,
-      initialContract: ""
+      initialContract: initialContractParam,
+      initialVille,
+      initialRecherche
     };
   }
 
-  if (normPath === "/offre" || normPath === "/offres" || normPath.startsWith("/offres/") || normPath.startsWith("/offre/")) {
-    const sub = normPath.replace(/^\/offres?\//, "").replace(/\/+$/, "").toLowerCase();
+  if (
+    normPath === "/offre" ||
+    normPath === "/offres" ||
+    normPath.startsWith("/offres/") ||
+    normPath.startsWith("/offre/") ||
+    normPath === "/emplois" ||
+    normPath.startsWith("/emplois/")
+  ) {
+    const sub = normPath
+      .replace(/^\/(?:offres?|emplois)\/?/, "")
+      .replace(/\/+$/, "")
+      .toLowerCase();
     
     // Check if sub is a contract type
     const contractMap: Record<string, string> = {
@@ -162,12 +189,14 @@ function getInitialRouteState() {
         offerId: null as number | null,
         articleSlug: null as string | null,
         legalTab: "about" as const,
-        initialContract: contractMap[sub] || ""
+        initialContract: contractMap[sub] || initialContractParam || "",
+        initialVille,
+        initialRecherche
       };
     }
 
     // Check if sub is an offer slug under /offres/<slug> or /offre/<slug>
-    if (sub && sub !== "offres" && sub !== "offre") {
+    if (sub && sub !== "offres" && sub !== "offre" && sub !== "emplois") {
       const foundInOffres = findOfferInPool(sub, ALL_DEFAULT_OFFRES);
       if (foundInOffres) {
         if (typeof window !== "undefined") {
@@ -178,7 +207,9 @@ function getInitialRouteState() {
           offerId: foundInOffres.id,
           articleSlug: null as string | null,
           legalTab: "about" as const,
-          initialContract: ""
+          initialContract: "",
+          initialVille,
+          initialRecherche
         };
       }
     }
@@ -188,7 +219,9 @@ function getInitialRouteState() {
       offerId: null as number | null,
       articleSlug: null as string | null,
       legalTab: "about" as const,
-      initialContract: ""
+      initialContract: initialContractParam || "",
+      initialVille,
+      initialRecherche
     };
   } else if (normPath === "/publier") {
     return {
@@ -366,8 +399,8 @@ export default function App() {
 
   // Advanced Preset states for search query carrying between pages
   const [searchPreset, setSearchPreset] = useState({
-    recherche: "",
-    ville: "",
+    recherche: initialRoute.initialRecherche || "",
+    ville: initialRoute.initialVille || "",
     contrat: initialRoute.initialContract || "",
   });
 
@@ -418,6 +451,18 @@ export default function App() {
       } catch {}
     }
 
+    let queryVille = "";
+    let queryRecherche = "";
+    let queryContrat = "";
+    if (rawPath.includes("?")) {
+      try {
+        const sp = new URLSearchParams(rawPath.split("?")[1]);
+        queryVille = sp.get("ville") || "";
+        queryRecherche = sp.get("recherche") || sp.get("q") || "";
+        queryContrat = sp.get("contrat") || "";
+      } catch {}
+    }
+
     // Normalize pathname by stripping index.html, trailing slashes, and double slashes
     let normPath = rawPath;
     if (normPath.includes("?")) {
@@ -434,8 +479,15 @@ export default function App() {
       normPath = normPath.slice(0, -1);
     }
 
-    if (normPath === "/offre" || normPath === "/offres" || normPath.startsWith("/offres/") || normPath.startsWith("/offre/")) {
-      const sub = normPath.replace(/^\/offres?\//, "").replace(/\/+$/, "").toLowerCase();
+    if (
+      normPath === "/offre" ||
+      normPath === "/offres" ||
+      normPath.startsWith("/offres/") ||
+      normPath.startsWith("/offre/") ||
+      normPath === "/emplois" ||
+      normPath.startsWith("/emplois/")
+    ) {
+      const sub = normPath.replace(/^\/(?:offres?|emplois)\/?/, "").replace(/\/+$/, "").toLowerCase();
       const contractMap: Record<string, string> = {
         cdi: "CDI",
         cdd: "CDD",
@@ -446,13 +498,18 @@ export default function App() {
       if (contractMap[sub]) {
         setCurrentView("offers");
         setSelectedOfferId(null);
-        setSearchPreset(prev => ({ ...prev, contrat: contractMap[sub] }));
+        setSearchPreset(prev => ({
+          ...prev,
+          contrat: contractMap[sub] || queryContrat,
+          ville: queryVille !== "" ? queryVille : prev.ville,
+          recherche: queryRecherche !== "" ? queryRecherche : prev.recherche,
+        }));
         window.scrollTo(0, 0);
         return;
       }
 
       // Check if it's an offer slug under /offres/<slug> or /offre/<slug>
-      if (sub && sub !== "offres" && sub !== "offre") {
+      if (sub && sub !== "offres" && sub !== "offre" && sub !== "emplois") {
         const foundOffer = findOfferInPool(sub, offres) || findOfferInPool(sub, ALL_DEFAULT_OFFRES);
         if (foundOffer) {
           window.history.replaceState(null, "", "/" + getOfferSlug(foundOffer));
@@ -466,7 +523,12 @@ export default function App() {
 
       setCurrentView("offers");
       setSelectedOfferId(null);
-      setSearchPreset(prev => ({ ...prev, contrat: "" }));
+      setSelectedArticleSlug(null);
+      setSearchPreset(prev => ({
+        contrat: queryContrat !== "" ? queryContrat : (queryVille !== "" ? "" : prev.contrat),
+        ville: queryVille !== "" ? queryVille : (normPath === "/offres" && !rawPath.includes("?") ? "" : prev.ville),
+        recherche: queryRecherche !== "" ? queryRecherche : (queryVille !== "" ? "" : prev.recherche),
+      }));
       window.scrollTo(0, 0);
       return;
     } else if (normPath === "/publier") {

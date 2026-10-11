@@ -17,6 +17,171 @@ export interface BlogMeta {
 
 export const BLOG_METAS: BlogMeta[] = [
   {
+    "id": "art-offre-d-emploi-luxembourg-guide-salaires-2026",
+    "slug": "offre-d-emploi-luxembourg",
+    "title": "Trouver une Offre d'Emploi au Luxembourg (2026) : Guide et Salaires",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-11",
+    "readTime": "10 min",
+    "excerpt": "À la recherche d'une offre d'emploi luxembourg ? Découvrez les secteurs qui recrutent, les salaires, le statut frontalier et nos conseils pour postuler.",
+    "seoMetadata": {
+      "baliseTitle": "Trouver une Offre d'Emploi au Luxembourg (2026) : Guide et Salaires",
+      "metaDescription": "À la recherche d'une offre d'emploi luxembourg ? Découvrez les secteurs qui recrutent, les salaires, le statut frontalier et nos conseils pour postuler.",
+      "urlSlug": "offre-d-emploi-luxembourg"
+    }
+  },
+  {
+    "id": "art-offre-d-emploi-geneve-salaires-frontaliers-2026",
+    "slug": "offre-d-emploi-geneve",
+    "title": "Trouver une Offre d'Emploi à Genève (2026) : Guide, Salaires et Frontaliers",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-11",
+    "readTime": "10 min",
+    "excerpt": "Découvrez chaque offre d'emploi geneve en 2026. Guide des salaires en CHF, statut de frontalier, secteurs qui recrutent et conseils pour postuler.",
+    "seoMetadata": {
+      "baliseTitle": "Trouver une Offre d'Emploi à Genève (2026) : Guide, Salaires et Frontaliers",
+      "metaDescription": "Découvrez chaque offre d'emploi geneve en 2026. Guide des salaires en CHF, statut de frontalier, secteurs qui recrutent et conseils pour postuler.",
+      "urlSlug": "offre-d-emploi-geneve"
+    }
+  },
+  {
+    "id": "art-travailler-en-suisse-guide-recrutement-salaires-2026",
+    "slug": "offre-d-emploi-suisse",
+    "title": "Travailler en Suisse en 2026 : Guide Complet du Recrutement, Salaires et Permis",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-11",
+    "readTime": "11 min",
+    "excerpt": "Vous souhaitez travailler en suisse en 2026 ? Retrouvez notre guide exhaustif : salaires moyens en CHF, permis G et B, CV suisse et astuces pour postuler.",
+    "seoMetadata": {
+      "baliseTitle": "Travailler en Suisse en 2026 : Guide Complet du Recrutement, Salaires et Permis",
+      "metaDescription": "Vous souhaitez travailler en suisse en 2026 ? Retrouvez notre guide exhaustif : salaires moyens en CHF, permis G et B, CV suisse et astuces pour postuler.",
+      "urlSlug": "offre-d-emploi-suisse"
+    }
+  },
+  {
+    "id": "art-offre-d-emploi-lyon-guide-metropole-2026",
+    "slug": "offre-d-emploi-lyon",
+    "title": "Trouver une Offre d'Emploi à Lyon (2026) : Guide Métropole, Secteurs et Salaires",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-11",
+    "readTime": "9 min",
+    "excerpt": "À la recherche d'une offre d'emploi lyon ? Découvrez les secteurs qui recrutent, la Part-Dieu, la Vallée de la Chimie, les salaires et nos conseils.",
+    "seoMetadata": {
+      "baliseTitle": "Trouver une Offre d'Emploi à Lyon (2026) : Guide Métropole, Secteurs et Salaires",
+      "metaDescription": "À la recherche d'une offre d'emploi lyon ? Découvrez les secteurs qui recrutent, la Part-Dieu, la Vallée de la Chimie, les salaires et nos conseils.",
+      "urlSlug": "offre-d-emploi-lyon"
+    }
+  },
+  {
+    "id": "art-offre-d-emploi-marseille-secteurs-salaires-2026",
+    "slug": "offre-d-emploi-marseille",
+    "title": "Offre d'Emploi à Marseille (2026) : Secteurs Porteurs, Salaires et Recrutement",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-11",
+    "readTime": "9 min",
+    "excerpt": "Trouvez votre prochaine offre d'emploi marseille en 2026. Euroméditerranée, Grand Port, tech, santé, salaires moyens et astuces pour réussir votre candidature.",
+    "seoMetadata": {
+      "baliseTitle": "Offre d'Emploi à Marseille (2026) : Secteurs Porteurs, Salaires et Recrutement",
+      "metaDescription": "Trouvez votre prochaine offre d'emploi marseille en 2026. Euroméditerranée, Grand Port, tech, santé, salaires moyens et astuces pour réussir votre candidature.",
+      "urlSlug": "offre-d-emploi-marseille"
+    }
+  },
+  {
+    "id": "art-offre-d-emploi-montpellier-medtech-frenchtech-2026",
+    "slug": "offre-d-emploi-montpellier",
+    "title": "Offre d'Emploi à Montpellier (2026) : Secteurs qui Recrutent, Salaires et Métropole",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-11",
+    "readTime": "9 min",
+    "excerpt": "Consultez chaque offre d'emploi montpellier en 2026. MedTech, French Tech, énergies renouvelables, salaires et conseils pour réussir vos candidatures.",
+    "seoMetadata": {
+      "baliseTitle": "Offre d'Emploi à Montpellier (2026) : Secteurs qui Recrutent, Salaires et Métropole",
+      "metaDescription": "Consultez chaque offre d'emploi montpellier en 2026. MedTech, French Tech, énergies renouvelables, salaires et conseils pour réussir vos candidatures.",
+      "urlSlug": "offre-d-emploi-montpellier"
+    }
+  },
+  {
+    "id": "art-teletravail-france-2026-reglementation-droits",
+    "slug": "teletravail-france-2026-reglementation-droits",
+    "title": "Télétravail France 2026 Réglementation : Vos Droits",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-02",
+    "readTime": "6 min",
+    "excerpt": "Découvrez le télétravail france 2026 réglementation en détail. Explorez chaque télétravail droits salarié 2026 pour optimiser votre mode de travail hybride.",
+    "seoMetadata": {
+      "baliseTitle": "Télétravail France 2026 Réglementation : Vos Droits",
+      "metaDescription": "Découvrez le télétravail france 2026 réglementation en détail. Explorez chaque télétravail droits salarié 2026 pour optimiser votre mode de travail hybride.",
+      "urlSlug": "teletravail-france-2026-reglementation-droits"
+    }
+  },
+  {
+    "id": "art-reconversion-professionnelle-2026-france-financement",
+    "slug": "reconversion-professionnelle-2026-france-financement",
+    "title": "Reconversion Professionnelle 2026 France : Le Guide",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-02",
+    "readTime": "7 min",
+    "excerpt": "Envisagez une reconversion professionnelle 2026 france. Obtenez le meilleur financement reconversion professionnelle grâce au CPF ou au PTP dès cette année.",
+    "seoMetadata": {
+      "baliseTitle": "Reconversion Professionnelle 2026 France : Le Guide",
+      "metaDescription": "Envisagez une reconversion professionnelle 2026 france. Obtenez le meilleur financement reconversion professionnelle grâce au CPF ou au PTP dès cette année.",
+      "urlSlug": "reconversion-professionnelle-2026-france-financement"
+    }
+  },
+  {
+    "id": "art-entretien-embauche-distance-conseils-preparation-visio",
+    "slug": "entretien-embauche-distance-conseils-preparation-visio",
+    "title": "Entretien d'Embauche à Distance Conseils & Visio",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-02",
+    "readTime": "6 min",
+    "excerpt": "Cherchez-vous un entretien d'embauche à distance conseils pratiques ? Une bonne entretien visio préparation garantit votre succès face à tous les recruteurs.",
+    "seoMetadata": {
+      "baliseTitle": "Entretien d'Embauche à Distance Conseils & Visio",
+      "metaDescription": "Cherchez-vous un entretien d'embauche à distance conseils pratiques ? Une bonne entretien visio préparation garantit votre succès face à tous les recruteurs.",
+      "urlSlug": "entretien-embauche-distance-conseils-preparation-visio"
+    }
+  },
+  {
+    "id": "art-assurance-chomage-droits-2026-allocation-montant",
+    "slug": "assurance-chomage-droits-2026-allocation-montant",
+    "title": "Assurance Chômage Droits 2026 : Nouveau Calcul",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-02",
+    "readTime": "7 min",
+    "excerpt": "Comprenez la nouvelle assurance chômage droits 2026. Estimez votre allocation chômage montant 2026 selon la réforme contracyclique pour vous protéger au mieux.",
+    "seoMetadata": {
+      "baliseTitle": "Assurance Chômage Droits 2026 : Nouveau Calcul",
+      "metaDescription": "Comprenez la nouvelle assurance chômage droits 2026. Estimez votre allocation chômage montant 2026 selon la réforme contracyclique pour vous protéger au mieux.",
+      "urlSlug": "assurance-chomage-droits-2026-allocation-montant"
+    }
+  },
+  {
+    "id": "art-rh-recrutement-digital-tendances-2026-ia",
+    "slug": "rh-recrutement-digital-tendances-2026-ia",
+    "title": "RH Recrutement Digital Tendances 2026 et IA",
+    "category": "Employeur",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-02",
+    "readTime": "7 min",
+    "excerpt": "Adoptez les rh recrutement digital tendances 2026. L'intelligence artificielle recrutement 2026 révolutionne le sourcing et l'expérience de chaque candidat.",
+    "seoMetadata": {
+      "baliseTitle": "RH Recrutement Digital Tendances 2026 et IA",
+      "metaDescription": "Adoptez les rh recrutement digital tendances 2026. L'intelligence artificielle recrutement 2026 révolutionne le sourcing et l'expérience de chaque candidat.",
+      "urlSlug": "rh-recrutement-digital-tendances-2026-ia"
+    }
+  },
+  {
     "id": "art-oct26-cv-jeune-sans-experience-guide-complet-2026",
     "slug": "cv-jeune-sans-experience-guide-complet-2026",
     "title": "CV Jeune Sans Expérience : Guide Complet 2026",

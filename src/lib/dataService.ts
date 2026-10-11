@@ -1,4 +1,6 @@
 import { Offre } from '../types';
+import { NEW_FORTY_CITY_OFFRES } from './newFortyCityOffers';
+import { LUXEMBOURG_OFFRES, MONTPELLIER_OFFRES } from './luxembourgOffers';
 import { OCTOBER_TOP_SEARCHED_20_OFFRES } from './octoberTopSearched20Offers';
 import { OCTOBER_FOOD_MEDIA_OFFRES } from './octoberFoodMediaOffers';
 import { OCTOBER_TOP_20_OFFRES } from './octoberTop20Offers';
@@ -467,10 +469,10 @@ const NOUVELLE_OFFRE_YALINK: Offre = {
   teletravail: false
 };
 
-// Combine all job offer arrays including the latest October offers, September offers, PFE/PFA offers, Geneva offers and technician offers
-export const ALL_DEFAULT_OFFRES: Offre[] = [...OCTOBER_TOP_SEARCHED_20_OFFRES, ...OCTOBER_FOOD_MEDIA_OFFRES, ...OCTOBER_TOP_20_OFFRES, ...OCTOBER_20_OFFRES, ...OCTOBER_OFFRES_SET_2, ...OCTOBER_NEW_OFFRES, ...OCTOBER_OFFRES, ...SEPTEMBER_26_OFFRES, ...SEPTEMBER_24_OFFRES, ...SEPTEMBER_21_FINANCE_OFFRES, ...SEPTEMBER_20_OFFRES, ...SEPTEMBER_18_OFFRES, ...MOST_SEARCHED_OFFRES, ...SEPTEMBER_PFE_OFFRES, ...GENEVE_OFFRES, ...TECHNICIEN_TENSION_OFFRES, ...TECHNICIEN_SEPTEMBER_OFFRES, ...FLUIDES_OFFRES, ...AUGUST_OFFRES, ...NOTARY_OFFRES, NOUVELLE_OFFRE_YALINK, ...SAINT_ETIENNE_OFFRES, ...JULY_OFFRES, ...JUNE_OFFRES, ...BORDEAUX_OFFRES, ...NEW_TEN_OFFRES, ...DEFAULT_OFFRES, ...ADDITIONAL_OFFRES, ...HUNDRED_OFFRES, ...TWENTY_OFFRES];
+// Combine all job offer arrays including the latest 40 city offers, Luxembourg, Montpellier, Geneva, October and September offers
+export const ALL_DEFAULT_OFFRES: Offre[] = [...NEW_FORTY_CITY_OFFRES, ...LUXEMBOURG_OFFRES, ...MONTPELLIER_OFFRES, ...OCTOBER_TOP_SEARCHED_20_OFFRES, ...OCTOBER_FOOD_MEDIA_OFFRES, ...OCTOBER_TOP_20_OFFRES, ...OCTOBER_20_OFFRES, ...OCTOBER_OFFRES_SET_2, ...OCTOBER_NEW_OFFRES, ...OCTOBER_OFFRES, ...SEPTEMBER_26_OFFRES, ...SEPTEMBER_24_OFFRES, ...SEPTEMBER_21_FINANCE_OFFRES, ...SEPTEMBER_20_OFFRES, ...SEPTEMBER_18_OFFRES, ...MOST_SEARCHED_OFFRES, ...SEPTEMBER_PFE_OFFRES, ...GENEVE_OFFRES, ...TECHNICIEN_TENSION_OFFRES, ...TECHNICIEN_SEPTEMBER_OFFRES, ...FLUIDES_OFFRES, ...AUGUST_OFFRES, ...NOTARY_OFFRES, NOUVELLE_OFFRE_YALINK, ...SAINT_ETIENNE_OFFRES, ...JULY_OFFRES, ...JUNE_OFFRES, ...BORDEAUX_OFFRES, ...NEW_TEN_OFFRES, ...DEFAULT_OFFRES, ...ADDITIONAL_OFFRES, ...HUNDRED_OFFRES, ...TWENTY_OFFRES];
 
-const LOCAL_STORAGE_KEY = 'zonetalent_jobs_v33';
+const LOCAL_STORAGE_KEY = 'zonetalent_jobs_v35';
 
 export function obtenirOffres(): Offre[] {
   let list: Offre[] = [];
@@ -486,7 +488,7 @@ export function obtenirOffres(): Offre[] {
           modified = true;
         } else {
           // Keep default system offers up-to-date with our file data changes
-          if (defaultOffre.id <= 7040 && JSON.stringify(list[index]) !== JSON.stringify(defaultOffre)) {
+          if (defaultOffre.id <= 8000 && JSON.stringify(list[index]) !== JSON.stringify(defaultOffre)) {
             list[index] = defaultOffre;
             modified = true;
           }
@@ -616,6 +618,7 @@ export const LISTE_VILLES = [
   "Flins-sur-Seine",
   "Fréjus",
   "Gellainville",
+  "Genève",
   "Grenoble",
   "Guyancourt",
   "Ivry-sur-Seine",
@@ -624,6 +627,7 @@ export const LISTE_VILLES = [
   "Laval",
   "Lille",
   "Lunel",
+  "Luxembourg",
   "Lyon",
   "Malakoff",
   "Marignier",
@@ -671,6 +675,7 @@ export const LISTE_VILLES = [
   "Sedan",
   "Sophia Antipolis",
   "Strasbourg",
+  "Suisse",
   "Télétravail",
   "Toulouse",
   "Tours",

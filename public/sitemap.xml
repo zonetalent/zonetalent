@@ -127,6 +127,48 @@
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
+  <!-- Guide Conseils : Trouver une Offre d'Emploi au Luxembourg (2026) : Guide et Salaires -->
+  <url>
+    <loc>https://zonetalent.net/offre-d-emploi-luxembourg/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Trouver une Offre d'Emploi à Genève (2026) : Guide, Salaires et Frontaliers -->
+  <url>
+    <loc>https://zonetalent.net/offre-d-emploi-geneve/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Travailler en Suisse en 2026 : Guide Complet du Recrutement, Salaires et Permis -->
+  <url>
+    <loc>https://zonetalent.net/offre-d-emploi-suisse/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Trouver une Offre d'Emploi à Lyon (2026) : Guide Métropole, Secteurs et Salaires -->
+  <url>
+    <loc>https://zonetalent.net/offre-d-emploi-lyon/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Offre d'Emploi à Marseille (2026) : Secteurs Porteurs, Salaires et Recrutement -->
+  <url>
+    <loc>https://zonetalent.net/offre-d-emploi-marseille/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Offre d'Emploi à Montpellier (2026) : Secteurs qui Recrutent, Salaires et Métropole -->
+  <url>
+    <loc>https://zonetalent.net/offre-d-emploi-montpellier/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <!-- Guide Conseils : CV Jeune Sans Expérience : Guide Complet 2026 -->
   <url>
     <loc>https://zonetalent.net/cv-jeune-sans-experience-guide-complet-2026/</loc>
@@ -194,6 +236,41 @@
   <url>
     <loc>https://zonetalent.net/comment-rediger-un-rapport-de-stage/</loc>
     <lastmod>2026-10-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Télétravail France 2026 Réglementation : Vos Droits -->
+  <url>
+    <loc>https://zonetalent.net/teletravail-france-2026-reglementation-droits/</loc>
+    <lastmod>2026-10-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Reconversion Professionnelle 2026 France : Le Guide -->
+  <url>
+    <loc>https://zonetalent.net/reconversion-professionnelle-2026-france-financement/</loc>
+    <lastmod>2026-10-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Entretien d'Embauche à Distance Conseils & Visio -->
+  <url>
+    <loc>https://zonetalent.net/entretien-embauche-distance-conseils-preparation-visio/</loc>
+    <lastmod>2026-10-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Assurance Chômage Droits 2026 : Nouveau Calcul -->
+  <url>
+    <loc>https://zonetalent.net/assurance-chomage-droits-2026-allocation-montant/</loc>
+    <lastmod>2026-10-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : RH Recrutement Digital Tendances 2026 et IA -->
+  <url>
+    <loc>https://zonetalent.net/rh-recrutement-digital-tendances-2026-ia/</loc>
+    <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1233,6 +1310,153 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- Offre d'emploi : Auditeur Financier Senior / Fonds d'Investissement — CDI -->
+  <url>
+    <loc>https://zonetalent.net/auditeur-financier-senior-fonds-d-investissement-cdi-pwc-luxembourg/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur DevOps & SRE Cloud (H/F) — CDI -->
+  <url>
+    <loc>https://zonetalent.net/ingenieur-devops-sre-cloud-h-f-cdi-ses-satellites-luxembourg/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Développeur Full Stack TypeScript / React / Node.js — CDI -->
+  <url>
+    <loc>https://zonetalent.net/developpeur-full-stack-typescript-react-node-js-cdi-rolex-geneve/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Banquier Privé Senior Wealth Management — CDI -->
+  <url>
+    <loc>https://zonetalent.net/banquier-prive-senior-wealth-management-cdi-banque-pictet-cie-geneve/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur R&D Biomédical & Diagnostic In Vitro — CDI -->
+  <url>
+    <loc>https://zonetalent.net/ingenieur-r-d-biomedical-diagnostic-in-vitro-cdi-biomerieux-lyon/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Lead Développeur Python / Data & IA — CDI -->
+  <url>
+    <loc>https://zonetalent.net/lead-developpeur-python-data-ia-cdi-sanofi-pasteur-lyon/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur Cybersécurité & Cloud SecOps — CDI -->
+  <url>
+    <loc>https://zonetalent.net/ingenieur-cybersecurite-cloud-secops-cdi-cma-cgm-marseille-euromediterranee/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Directeur de Travaux Maritimes & Portuaires — CDI -->
+  <url>
+    <loc>https://zonetalent.net/directeur-de-travaux-maritimes-portuaires-cdi-grand-port-maritime-de-marseille-gpmm/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Data Scientist Santé & IA Médicale — CDI -->
+  <url>
+    <loc>https://zonetalent.net/data-scientist-sante-ia-medicale-cdi-medvallee-montpellier/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Développeur Back-End Rust / Go & Microservices — CDI -->
+  <url>
+    <loc>https://zonetalent.net/developpeur-back-end-rust-go-microservices-cdi-teads-montpellier/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Juriste Fonds d'Investissement (AIFMD / UCITS) — CDI -->
+  <url>
+    <loc>https://zonetalent.net/juriste-fonds-d-investissement-aifmd-ucits-cdi-arendt-medernach-luxembourg/</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Conducteur de Travaux BTP & Génie Civil — CDI -->
+  <url>
+    <loc>https://zonetalent.net/conducteur-de-travaux-btp-genie-civil-cdi-felix-giorgetti-luxembourg/</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur Qualité Horlogère & Mécanique de Précision — CDI -->
+  <url>
+    <loc>https://zonetalent.net/ingenieur-qualite-horlogere-mecanique-de-precision-cdi-patek-philippe-geneve/</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef de Projet R&D Biotechnologies & Immunologie — CDI -->
+  <url>
+    <loc>https://zonetalent.net/chef-de-projet-r-d-biotechnologies-immunologie-cdi-campus-biotech-geneve/</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef de Projet Énergie Solaire & Décarbonation — CDI -->
+  <url>
+    <loc>https://zonetalent.net/chef-de-projet-energie-solaire-decarbonation-cdi-cnr-compagnie-nationale-du-rhone-lyon/</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Responsable Logistique Urbaine & Supply Chain — CDI -->
+  <url>
+    <loc>https://zonetalent.net/responsable-logistique-urbaine-supply-chain-cdi-renault-trucks-lyon/</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Cadre de Santé / Infirmier Coordinateur — CDI -->
+  <url>
+    <loc>https://zonetalent.net/cadre-de-sante-infirmier-coordinateur-cdi-ap-hm-hopital-de-la-timone-marseille/</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Affréteur Maritime International & Logistique Conteneurs — CDI -->
+  <url>
+    <loc>https://zonetalent.net/affreteur-maritime-international-logistique-conteneurs-cdi-marfret-marseille/</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef de Projet Mobilités Durables & Smart City — CDI -->
+  <url>
+    <loc>https://zonetalent.net/chef-de-projet-mobilites-durables-smart-city-cdi-montpellier-mediterranee-metropole/</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur Agronome & Biotechnologies Végétales — CDI -->
+  <url>
+    <loc>https://zonetalent.net/ingenieur-agronome-biotechnologies-vegetales-cdi-inrae-cirad-montpellier/</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Auditeur Financier Senior / Compliance Officer — CDI -->
+  <url>
+    <loc>https://zonetalent.net/auditeur-financier-senior-compliance-officer-cdi-deloitte-luxembourg/</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
   <!-- Offre d'emploi : Technicien(ne) Froid et Climatisation CDI -->
   <url>
     <loc>https://zonetalent.net/offre-emploi-technicien-froid-climatisation-cdi-france-octobre-2026/</loc>
@@ -1541,6 +1765,181 @@
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
+  <!-- Offre d'emploi : Data Engineer Snowflake / Python / AWS — CDI -->
+  <url>
+    <loc>https://zonetalent.net/data-engineer-snowflake-python-aws-cdi-banque-internationale-a-luxembourg-bil/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Gestionnaire Ressources Humaines & Mobilité Frontalière — CDI -->
+  <url>
+    <loc>https://zonetalent.net/gestionnaire-ressources-humaines-mobilite-frontaliere-cdi-ferrero-international-luxembourg/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Gestionnaire Middle-Office Trading Matières Premières — CDI -->
+  <url>
+    <loc>https://zonetalent.net/gestionnaire-middle-office-trading-matieres-premieres-cdi-trafigura-geneve/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Infirmier / Infirmière de Bloc Opératoire (IBODE) — CDI -->
+  <url>
+    <loc>https://zonetalent.net/infirmier-infirmiere-de-bloc-operatoire-ibode-cdi-hug-hopitaux-universitaires-de-geneve/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Juriste Propriété Intellectuelle & Contrats Pharma — CDI -->
+  <url>
+    <loc>https://zonetalent.net/juriste-propriete-intellectuelle-contrats-pharma-cdi-bioaster-lyon/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Consultant Senior Transformation Digitale & SAP S/4HANA — CDI -->
+  <url>
+    <loc>https://zonetalent.net/consultant-senior-transformation-digitale-sap-s-4hana-cdi-capgemini-lyon-part-dieu/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Développeur React Native / Full Stack Mobile — CDI -->
+  <url>
+    <loc>https://zonetalent.net/developpeur-react-native-full-stack-mobile-cdi-french-tech-aix-marseille-thecamp/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef de Projet Hydrogène & Décarbonation Portuaire — CDI -->
+  <url>
+    <loc>https://zonetalent.net/chef-de-projet-hydrogene-decarbonation-portuaire-cdi-cma-cgm-energy-marseille/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Growth Marketing Manager SaaS B2B — CDI -->
+  <url>
+    <loc>https://zonetalent.net/growth-marketing-manager-saas-b2b-cdi-french-tech-mediterranee-montpellier/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Technicien de Maintenance Parcs Éoliens & Solaires — CDI -->
+  <url>
+    <loc>https://zonetalent.net/technicien-de-maintenance-parcs-eoliens-solaires-cdi-vestas-engie-green-montpellier/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur Cloud & DevOps AWS/Azure (H/F) — CDI -->
+  <url>
+    <loc>https://zonetalent.net/ingenieur-cloud-devops-aws-azure-h-f-cdi-amazon-web-services-aws-luxembourg/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Développeur C++ / Moteur de Jeu Vidéo (H/F) — CDI -->
+  <url>
+    <loc>https://zonetalent.net/developpeur-c-moteur-de-jeu-video-h-f-cdi-ubisoft-montpellier/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Risk Manager & Analyste Risques Financiers ALM — CDI -->
+  <url>
+    <loc>https://zonetalent.net/risk-manager-analyste-risques-financiers-alm-cdi-societe-generale-luxembourg/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Infirmier Anesthésiste Diplômé (IADE) — CDI -->
+  <url>
+    <loc>https://zonetalent.net/infirmier-anesthesiste-diplome-iade-cdi-hopitaux-robert-schuman-luxembourg/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Architecte Solutions Cloud AWS & Microservices — CDI -->
+  <url>
+    <loc>https://zonetalent.net/architecte-solutions-cloud-aws-microservices-cdi-nestle-nespresso-suisse-geneve/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Expert-Comptable / Spécialiste Fiscalité Suisse & Frontalière — CDI -->
+  <url>
+    <loc>https://zonetalent.net/expert-comptable-specialiste-fiscalite-suisse-frontaliere-cdi-mazars-geneve/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Électromécanicien Maintenance Industrielle (H/F) — CDI -->
+  <url>
+    <loc>https://zonetalent.net/electromecanicien-maintenance-industrielle-h-f-cdi-arkema-lyon-pierre-benite/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Talent Acquisition Partner & Marque Employeur — CDI -->
+  <url>
+    <loc>https://zonetalent.net/talent-acquisition-partner-marque-employeur-cdi-sopra-steria-lyon/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Juriste Droit Maritime & Assurances Transport — CDI -->
+  <url>
+    <loc>https://zonetalent.net/juriste-droit-maritime-assurances-transport-cdi-helvetia-assurances-marseille/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef Comptable PME / Industrie Méditerranéenne — CDI -->
+  <url>
+    <loc>https://zonetalent.net/chef-comptable-pme-industrie-mediterraneenne-cdi-groupe-pellenc-marseille/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chargé d'Affaires Entreprises & Financement PME — CDI -->
+  <url>
+    <loc>https://zonetalent.net/charge-d-affaires-entreprises-financement-pme-cdi-credit-agricole-du-languedoc-montpellier/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Pharmacien Responsable Assurance Qualité & BPF — CDI -->
+  <url>
+    <loc>https://zonetalent.net/pharmacien-responsable-assurance-qualite-bpf-cdi-sanofi-montpellier/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Infirmier / Infirmière Diplômé(e) d'État (IDE) — CDI -->
+  <url>
+    <loc>https://zonetalent.net/infirmier-infirmiere-diplome-e-d-etat-ide-cdi-centre-hospitalier-de-luxembourg-chl/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Gestionnaire de Portefeuille / Private Banker — CDI -->
+  <url>
+    <loc>https://zonetalent.net/gestionnaire-de-portefeuille-private-banker-cdi-bgl-bnp-paribas-luxembourg/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef de Projet Énergies Renouvelables (Éolien & Solaire) — CDI -->
+  <url>
+    <loc>https://zonetalent.net/chef-de-projet-energies-renouvelables-eolien-solaire-cdi-engie-green-montpellier/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
   <!-- Offre d'emploi : Stage en Qualité H/F — Bons-en-Chablais -->
   <url>
     <loc>https://zonetalent.net/stage-qualite-agroalimentaire-bons-en-chablais-savencia/</loc>
@@ -1562,10 +1961,31 @@
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
+  <!-- Offre d'emploi : Conducteur de Travaux / Ingénieur BTP — CDI -->
+  <url>
+    <loc>https://zonetalent.net/conducteur-de-travaux-ingenieur-btp-cdi-felix-giorgetti-luxembourg/</loc>
+    <lastmod>2026-10-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Infirmier / Infirmière en Soins Intensifs (IDE) — CDI -->
+  <url>
+    <loc>https://zonetalent.net/infirmier-infirmiere-en-soins-intensifs-ide-cdi-chu-de-montpellier-hopital-lapeyronie/</loc>
+    <lastmod>2026-10-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
   <!-- Offre d'emploi : Alternance Rédacteur Communication Éditoriale H/F -->
   <url>
     <loc>https://zonetalent.net/alternance-redacteur-communication-editoriale-infotel/</loc>
     <lastmod>2026-10-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Développeur Full-Stack React & Node.js (H/F) — CDI -->
+  <url>
+    <loc>https://zonetalent.net/developpeur-full-stack-react-node-js-h-f-cdi-rtl-group-luxembourg/</loc>
+    <lastmod>2026-10-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -1713,6 +2133,13 @@
   <url>
     <loc>https://zonetalent.net/alternance-journalisme-reseaux-sociaux-lille/</loc>
     <lastmod>2026-10-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Responsable Supply Chain & Logistique Européenne — CDI -->
+  <url>
+    <loc>https://zonetalent.net/responsable-supply-chain-logistique-europeenne-cdi-ferrero-international-luxembourg/</loc>
+    <lastmod>2026-10-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>

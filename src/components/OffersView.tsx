@@ -47,7 +47,15 @@ export default function OffersView({
   // Sync inputs if parent preset filters shifts
   useEffect(() => {
     setRecherche(presetRecherche);
-    setVille(presetVille);
+    if (presetVille) {
+      const normPreset = presetVille.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+      const matchedCity = LISTE_VILLES.find(
+        (lv) => lv.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim() === normPreset
+      );
+      setVille(matchedCity || presetVille);
+    } else {
+      setVille("");
+    }
     if (presetContrat) {
       setSelectedContrats([presetContrat]);
     } else {
@@ -102,9 +110,14 @@ export default function OffersView({
         }
       }
 
-      // 2. City Filter
-      if (ville !== "" && item.ville !== ville) {
-        return false;
+      // 2. City Filter (Case-insensitive, accent-tolerant and partial match e.g. "Genève" in "Plan-les-Ouates, Genève")
+      if (ville !== "") {
+        const normFilter = ville.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+        const normItemVille = (item.ville || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+        const isMatch = normItemVille === normFilter || normItemVille.includes(normFilter) || normFilter.includes(normItemVille);
+        if (!isMatch) {
+          return false;
+        }
       }
 
       // 3. Sector Filter
@@ -196,12 +209,18 @@ export default function OffersView({
         <div className="space-y-2 relative z-10">
           <h1 className="text-2xl sm:text-3xl font-extrabold font-display leading-tight flex items-center gap-2">
             <SlidersHorizontal className="w-6.5 h-6.5 text-orange-500 shrink-0" />
-            {currentCategoryData ? currentCategoryData.h1 : "Offres d'Emploi en France : Recrutement CDI, CDD, Stage & Alternance 2026"}
+            {ville
+              ? `Offres d'Emploi à ${ville} (2026)`
+              : (currentCategoryData
+                ? currentCategoryData.h1
+                : "Offres d'Emploi en France : Recrutement CDI, CDD, Stage & Alternance 2026")}
           </h1>
           <p className="text-xs sm:text-sm text-slate-300 font-sans max-w-2xl">
-            {currentCategoryData
-              ? currentCategoryData.intro
-              : `Consultez les opportunités professionnelles vérifiées en France. ${filteredOffers.length} ${filteredOffers.length > 1 ? 'offres disponibles' : 'offre disponible'} actuellement selon vos critères.`}
+            {ville
+              ? `Consultez les opportunités professionnelles vérifiées à ${ville}. ${filteredOffers.length} ${filteredOffers.length > 1 ? 'offres disponibles' : 'offre disponible'} actuellement selon vos critères.`
+              : (currentCategoryData
+                ? currentCategoryData.intro
+                : `Consultez les opportunités professionnelles vérifiées en France. ${filteredOffers.length} ${filteredOffers.length > 1 ? 'offres disponibles' : 'offre disponible'} actuellement selon vos critères.`)}
           </p>
         </div>
 
@@ -387,15 +406,32 @@ export default function OffersView({
               {filteredOffers.length} {filteredOffers.length > 1 ? "annonces correspondent" : "annonce correspond"}
             </div>
             
-            {/* Show active categories bubble if filter active */}
-            {selectedContrats.length > 0 && (
-              <div className="flex items-center gap-1 flex-wrap">
+            {/* Show active categories bubble or city badge if filter active */}
+            {(selectedContrats.length > 0 || ville || recherche) && (
+              <div className="flex items-center gap-1.5 flex-wrap">
                 <span className="text-[10px] text-slate-400 font-bold uppercase tracking-wide">Filtres : </span>
+                {ville && (
+                  <span className="inline-flex items-center gap-1 bg-orange-100 text-orange-800 border border-orange-200 text-xs px-2.5 py-0.5 rounded-full font-sans font-bold shadow-xs">
+                    <span>📍 Ville : {ville}</span>
+                    <button
+                      onClick={() => { setVille(""); setCurrentPage(1); }}
+                      className="hover:text-orange-950 font-black ml-1 cursor-pointer text-xs leading-none"
+                      title="Effacer le filtre ville"
+                    >
+                      ×
+                    </button>
+                  </span>
+                )}
                 {selectedContrats.map(sc => (
                   <span key={sc} className="bg-orange-50 text-orange-600 border border-orange-100 text-[10px] px-2 py-0.5 rounded font-mono font-semibold">
                     {sc}
                   </span>
                 ))}
+                {recherche && (
+                  <span className="bg-slate-100 text-slate-700 border border-slate-200 text-[10px] px-2 py-0.5 rounded font-mono">
+                    "{recherche}"
+                  </span>
+                )}
               </div>
             )}
           </div>

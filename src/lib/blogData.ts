@@ -10,6 +10,8 @@ import { LUXEMBOURG_MARSEILLE_ARTICLES } from './luxembourgMarseilleArticles';
 import { GENEVE_ARTICLE } from './geneveArticle';
 import { SEPTEMBER_18_ARTICLE } from './september18Article';
 import { CV_SERIES_ARTICLES } from './cvSeriesArticles';
+import { RANK_MATH_SIX_CITY_ARTICLES } from './rankMathSixCityArticles';
+import { RANK_MATH_ARTICLES } from './rankMathArticles';
 
 export interface SeoMetadata {
   baliseTitle: string;
@@ -73,6 +75,8 @@ export interface BlogArticle {
 }
 
 export const BLOG_ARTICLES: BlogArticle[] = [
+  ...RANK_MATH_SIX_CITY_ARTICLES,
+  ...RANK_MATH_ARTICLES,
   ...OCTOBER_7_ARTICLES,
   ...OCTOBER_ARTICLES_SET_2,
   ...OCTOBER_ARTICLES,

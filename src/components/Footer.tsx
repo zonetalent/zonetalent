@@ -277,10 +277,10 @@ export default function Footer() {
               </a>
             </div>
 
-            <div className="inline-flex items-center space-x-2 text-slate-300 text-[11px] bg-slate-800/60 px-3 py-1 rounded-full border border-slate-700/50">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-              <span>Dernière mise à jour du site :</span>
-              <time dateTime="2026-10-10" className="text-white font-mono font-medium">10 octobre 2026</time>
+            <div className="inline-flex items-center space-x-2 text-slate-200 text-xs bg-slate-800/90 px-3.5 py-1.5 rounded-full border border-slate-700 shadow-sm" aria-label="Dernière mise à jour du site le 11 octobre 2026">
+              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse inline-block" aria-hidden="true"></span>
+              <span className="font-medium text-slate-200">Dernière mise à jour du site :</span>
+              <time dateTime="2026-10-11" className="text-white font-mono font-semibold">11 octobre 2026</time>
             </div>
           </div>
 

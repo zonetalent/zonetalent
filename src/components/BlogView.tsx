@@ -108,6 +108,31 @@ const renderTextWithLinks = (text: string) => {
     if (match) {
       const [, label, url] = match;
       const isInternal = url.startsWith('/');
+      const isOfferLink = url.includes('/offres') || url.includes('/emplois');
+
+      if (isOfferLink) {
+        return (
+          <a
+            key={index}
+            href={url}
+            onClick={(e) => {
+              if (isInternal) {
+                e.preventDefault();
+                window.history.pushState(null, "", url);
+                window.scrollTo({ top: 0, behavior: "smooth" });
+              }
+            }}
+            target={isInternal ? undefined : "_blank"}
+            rel={isInternal ? undefined : "noopener noreferrer"}
+            className="inline-flex items-center gap-2 px-4 py-2 sm:px-5 sm:py-2.5 my-2 mx-1 bg-gradient-to-r from-orange-500 via-amber-500 to-orange-600 hover:from-orange-600 hover:to-amber-600 text-white font-bold text-xs sm:text-sm rounded-xl shadow-md hover:shadow-lg shadow-orange-500/25 transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0 border border-orange-400/30 no-underline cursor-pointer group select-none align-middle"
+          >
+            <Briefcase className="w-4 h-4 text-white/95 group-hover:scale-110 transition-transform flex-shrink-0" />
+            <span className="font-bold tracking-wide">{renderBoldText(label)}</span>
+            <ArrowRight className="w-4 h-4 text-white/95 group-hover:translate-x-1 transition-transform flex-shrink-0" />
+          </a>
+        );
+      }
+
       return (
         <a
           key={index}
@@ -234,6 +259,21 @@ const renderBulletedListTable = (text: string) => {
 };
 
 const renderParagraphContent = (para: string, pIdx: number, styleClear?: boolean) => {
+  if (para.includes("Action Immédiate") || para.startsWith("👉 Action")) {
+    return (
+      <div key={pIdx} className="my-6 p-5 sm:p-6 bg-gradient-to-r from-orange-500/10 via-amber-500/10 to-orange-500/5 border-2 border-orange-400/30 rounded-2xl flex flex-col md:flex-row items-center justify-between gap-4 shadow-sm hover:shadow-md transition-shadow animate-fade-in" style={styleClear ? { clear: "both" } : undefined}>
+        <div className="flex items-start gap-3 w-full">
+          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-orange-500 to-amber-500 flex items-center justify-center text-white flex-shrink-0 shadow-sm mt-0.5">
+            <Briefcase className="w-5 h-5" />
+          </div>
+          <div className="space-y-2 text-slate-800 text-xs sm:text-sm leading-relaxed flex-1">
+            {renderTextWithLinks(para)}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   if (para.includes("verificateur-cv-ats-gratuit")) {
     return (
       <div key={pIdx} className="my-6 p-6 bg-gradient-to-br from-orange-500/10 to-amber-500/5 border border-orange-200/60 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm animate-fade-in" style={{ clear: "both" }}>
@@ -356,7 +396,19 @@ const renderParagraphContent = (para: string, pIdx: number, styleClear?: boolean
     return <div key={pIdx} className="space-y-3">{elements}</div>;
   }
 
-  return <p key={pIdx} className="leading-relaxed">{renderTextWithLinks(para)}</p>;
+  const isOfferActionPara = para.includes("/offres") || para.includes("/emplois");
+  return (
+    <p
+      key={pIdx}
+      className={
+        isOfferActionPara
+          ? "leading-relaxed p-4 sm:p-5 bg-gradient-to-r from-orange-50/90 via-amber-50/60 to-orange-50/40 border-2 border-orange-300/80 rounded-2xl my-3.5 shadow-sm text-slate-800 font-sans"
+          : "leading-relaxed"
+      }
+    >
+      {renderTextWithLinks(para)}
+    </p>
+  );
 };
 
 
@@ -1333,6 +1385,12 @@ export default function BlogView({ initialArticleSlug, onSelectArticle }: BlogVi
                                 <li key={lIdx}>
                                   <button
                                     onClick={() => {
+                                      const isOfferUrl = intLink.url.includes("/offres") || intLink.url.includes("/emplois");
+                                      if (isOfferUrl) {
+                                        window.history.pushState(null, "", intLink.url);
+                                        window.scrollTo(0, 0);
+                                        return;
+                                      }
                                       if (foundArt) {
                                         handleReadArticle(foundArt);
                                       } else {
@@ -1344,8 +1402,13 @@ export default function BlogView({ initialArticleSlug, onSelectArticle }: BlogVi
                                     }}
                                     className="w-full text-left p-3.5 rounded-xl border border-orange-100 hover:border-orange-200 bg-orange-50/10 hover:bg-orange-50/30 text-xs sm:text-sm font-semibold text-slate-800 hover:text-orange-600 transition-all font-sans cursor-pointer flex items-center justify-between group"
                                   >
-                                    <span>{intLink.label}</span>
-                                    <ArrowLeft className="w-4 h-4 text-orange-400 group-hover:translate-x-1 rotate-180 transition-transform" />
+                                    <div className="flex items-center gap-2">
+                                      {(intLink.url.includes("/offres") || intLink.url.includes("/emplois")) && (
+                                        <Briefcase className="w-4 h-4 text-orange-500 flex-shrink-0" />
+                                      )}
+                                      <span>{intLink.label}</span>
+                                    </div>
+                                    <ArrowLeft className="w-4 h-4 text-orange-400 group-hover:translate-x-1 rotate-180 transition-transform flex-shrink-0" />
                                   </button>
                                 </li>
                               );

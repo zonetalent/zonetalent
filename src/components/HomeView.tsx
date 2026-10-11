@@ -106,19 +106,19 @@ export default function HomeView({
     onSearchSubmit(recherche, ville, typeContrat);
   };
 
-  // Get 6 newest offers (sort by date_publication descending, with ID descending as tie-breaker)
+  // Get 9 newest offers (sort by date_publication descending, with ID descending as tie-breaker)
   const sortedOffers = [...offres]
     .sort((a, b) => {
       const dateComp = b.date_publication.localeCompare(a.date_publication);
       if (dateComp !== 0) return dateComp;
       return b.id - a.id;
     })
-    .slice(0, 6);
+    .slice(0, 9);
 
-  // Get 3 newest blog articles (sort by date descending)
+  // Get 9 newest blog articles (sort by date descending)
   const latestArticles = [...BLOG_METAS]
     .sort((a, b) => b.date.localeCompare(a.date))
-    .slice(0, 3);
+    .slice(0, 9);
 
   // Stats setup
   const stats = [
@@ -349,7 +349,7 @@ export default function HomeView({
           </a>
         </div>
 
-        {/* Dynamic Job grid list (6 items) */}
+        {/* Dynamic Job grid list (9 items) */}
         {sortedOffers.length === 0 ? (
           <div className="bg-slate-50 border border-dashed border-slate-200 rounded-2xl py-12 text-center text-slate-400">
             Aucune offre disponible pour le moment.
