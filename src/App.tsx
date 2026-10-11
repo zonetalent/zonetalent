@@ -729,13 +729,22 @@ export default function App() {
       }
     };
 
+    const handleOffersNavigate = (e: Event) => {
+      const customEvent = e as CustomEvent<{ url: string }>;
+      if (customEvent.detail?.url) {
+        lastLocationChange.current(customEvent.detail.url);
+      }
+    };
+
     window.addEventListener("popstate", handlePopState);
+    window.addEventListener("app-navigate-offers", handleOffersNavigate);
     document.addEventListener("click", handleGlobalClick);
     
     lastLocationChange.current(); // Execute initially on mount
 
     return () => {
       window.removeEventListener("popstate", handlePopState);
+      window.removeEventListener("app-navigate-offers", handleOffersNavigate);
       document.removeEventListener("click", handleGlobalClick);
     };
   }, []);
@@ -1570,6 +1579,19 @@ export default function App() {
                   } else {
                     navigateTo(`/blog`);
                   }
+                }}
+                onNavigateToOffers={(city) => {
+                  setSearchPreset({
+                    contrat: "",
+                    ville: city || "",
+                    recherche: "",
+                  });
+                  setSelectedArticleSlug(null);
+                  setSelectedOfferId(null);
+                  setCurrentView("offers");
+                  const targetUrl = city ? `/offres/?ville=${encodeURIComponent(city.toLowerCase())}` : "/offres";
+                  window.history.pushState(null, "", targetUrl);
+                  window.scrollTo(0, 0);
                 }}
               />
             )}

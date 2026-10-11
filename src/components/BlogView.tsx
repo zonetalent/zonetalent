@@ -14,6 +14,7 @@ import AdSlot from "./AdSlot";
 interface BlogViewProps {
   initialArticleSlug?: string | null;
   onSelectArticle?: (slug: string | null) => void;
+  onNavigateToOffers?: (city?: string) => void;
 }
 
 const getArticleImageSrc = (index: number, category: string, alt: string) => {
@@ -100,7 +101,18 @@ const renderBoldText = (text: string) => {
   });
 };
 
-const renderTextWithLinks = (text: string) => {
+const extractCityFromOfferUrl = (url: string): string => {
+  try {
+    const qIndex = url.indexOf("?");
+    if (qIndex !== -1) {
+      const sp = new URLSearchParams(url.substring(qIndex + 1));
+      return sp.get("ville") || "";
+    }
+  } catch {}
+  return "";
+};
+
+const renderTextWithLinks = (text: string, onNavigateToOffers?: (city?: string) => void) => {
   if (!text) return null;
   const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
   return parts.map((part, index) => {
@@ -118,17 +130,24 @@ const renderTextWithLinks = (text: string) => {
             onClick={(e) => {
               if (isInternal) {
                 e.preventDefault();
-                window.history.pushState(null, "", url);
+                const city = extractCityFromOfferUrl(url);
+                if (onNavigateToOffers) {
+                  onNavigateToOffers(city);
+                } else {
+                  window.history.pushState(null, "", url);
+                  window.dispatchEvent(new CustomEvent("app-navigate-offers", { detail: { url } }));
+                  window.dispatchEvent(new PopStateEvent("popstate"));
+                }
                 window.scrollTo({ top: 0, behavior: "smooth" });
               }
             }}
             target={isInternal ? undefined : "_blank"}
             rel={isInternal ? undefined : "noopener noreferrer"}
-            className="inline-flex items-center gap-2 px-4 py-2 sm:px-5 sm:py-2.5 my-2 mx-1 bg-gradient-to-r from-orange-500 via-amber-500 to-orange-600 hover:from-orange-600 hover:to-amber-600 text-white font-bold text-xs sm:text-sm rounded-xl shadow-md hover:shadow-lg shadow-orange-500/25 transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0 border border-orange-400/30 no-underline cursor-pointer group select-none align-middle"
+            className="inline-flex items-center justify-center gap-2.5 px-6 py-3 sm:px-7 sm:py-3.5 my-2.5 bg-gradient-to-r from-orange-600 via-orange-500 to-amber-500 hover:from-orange-700 hover:via-orange-600 hover:to-amber-600 text-white font-extrabold text-sm sm:text-base rounded-2xl shadow-lg shadow-orange-500/25 hover:shadow-xl hover:shadow-orange-500/40 transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0 border-2 border-orange-300/40 ring-4 ring-orange-500/10 hover:ring-orange-500/25 cursor-pointer no-underline select-none group align-middle"
           >
-            <Briefcase className="w-4 h-4 text-white/95 group-hover:scale-110 transition-transform flex-shrink-0" />
-            <span className="font-bold tracking-wide">{renderBoldText(label)}</span>
-            <ArrowRight className="w-4 h-4 text-white/95 group-hover:translate-x-1 transition-transform flex-shrink-0" />
+            <Briefcase className="w-5 h-5 text-white/95 group-hover:scale-110 transition-transform flex-shrink-0" />
+            <span className="font-extrabold tracking-wide text-white">{renderBoldText(label)}</span>
+            <ArrowRight className="w-4.5 h-4.5 text-white/95 group-hover:translate-x-1.5 transition-transform flex-shrink-0" />
           </a>
         );
       }
@@ -258,7 +277,7 @@ const renderBulletedListTable = (text: string) => {
   );
 };
 
-const renderParagraphContent = (para: string, pIdx: number, styleClear?: boolean) => {
+const renderParagraphContent = (para: string, pIdx: number, styleClear?: boolean, onNavigateToOffers?: (city?: string) => void) => {
   if (para.includes("Action Immédiate") || para.startsWith("👉 Action")) {
     return (
       <div key={pIdx} className="my-6 p-5 sm:p-6 bg-gradient-to-r from-orange-500/10 via-amber-500/10 to-orange-500/5 border-2 border-orange-400/30 rounded-2xl flex flex-col md:flex-row items-center justify-between gap-4 shadow-sm hover:shadow-md transition-shadow animate-fade-in" style={styleClear ? { clear: "both" } : undefined}>
@@ -267,7 +286,7 @@ const renderParagraphContent = (para: string, pIdx: number, styleClear?: boolean
             <Briefcase className="w-5 h-5" />
           </div>
           <div className="space-y-2 text-slate-800 text-xs sm:text-sm leading-relaxed flex-1">
-            {renderTextWithLinks(para)}
+            {renderTextWithLinks(para, onNavigateToOffers)}
           </div>
         </div>
       </div>
@@ -384,7 +403,7 @@ const renderParagraphContent = (para: string, pIdx: number, styleClear?: boolean
         flushNumberedList();
         elements.push(
           <p key={`p-${i}`} className="leading-relaxed">
-            {renderTextWithLinks(line)}
+            {renderTextWithLinks(line, onNavigateToOffers)}
           </p>
         );
       }
@@ -402,11 +421,11 @@ const renderParagraphContent = (para: string, pIdx: number, styleClear?: boolean
       key={pIdx}
       className={
         isOfferActionPara
-          ? "leading-relaxed p-4 sm:p-5 bg-gradient-to-r from-orange-50/90 via-amber-50/60 to-orange-50/40 border-2 border-orange-300/80 rounded-2xl my-3.5 shadow-sm text-slate-800 font-sans"
+          ? "leading-relaxed p-5 sm:p-6 bg-gradient-to-r from-orange-50/95 via-amber-50/70 to-orange-50/50 border-2 border-orange-300 rounded-2xl my-4 shadow-sm text-slate-800 font-sans"
           : "leading-relaxed"
       }
     >
-      {renderTextWithLinks(para)}
+      {renderTextWithLinks(para, onNavigateToOffers)}
     </p>
   );
 };
@@ -777,7 +796,7 @@ const getRawArticleText = (article: BlogArticle | null): string => {
   return text.trim();
 };
 
-export default function BlogView({ initialArticleSlug, onSelectArticle }: BlogViewProps) {
+export default function BlogView({ initialArticleSlug, onSelectArticle, onNavigateToOffers }: BlogViewProps) {
   const [selectedArticle, setSelectedArticle] = useState<BlogArticle | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<string>("Tous");
@@ -1183,7 +1202,7 @@ export default function BlogView({ initialArticleSlug, onSelectArticle }: BlogVi
                     </h2>
                     <div className="text-slate-700 text-sm sm:text-base leading-relaxed font-sans space-y-4">
                       {section.paragraphs.map((para, pIdx) => {
-                        const content = renderParagraphContent(para, pIdx);
+                        const content = renderParagraphContent(para, pIdx, false, onNavigateToOffers);
 
                         // Insertion d'un emplacement publicitaire Mediavine entre les paragraphes
                         // On insère après le 2e paragraphe d'une section si elle compte au moins 3 paragraphes,
@@ -1423,7 +1442,7 @@ export default function BlogView({ initialArticleSlug, onSelectArticle }: BlogVi
             ) : (
               <div className="space-y-6 text-sm sm:text-base text-slate-700 leading-relaxed font-sans pt-2">
                 {selectedArticle.paragraphs.map((para, index) => {
-                  const content = renderParagraphContent(para, index, true);
+                  const content = renderParagraphContent(para, index, true, onNavigateToOffers);
 
                   // Insertion d'un encart publicitaire Mediavine tous les 3 paragraphes
                   const shouldShowAd = (index === 2 || (index > 2 && index % 4 === 2)) && index < selectedArticle.paragraphs.length - 1;
