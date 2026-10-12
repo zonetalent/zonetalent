@@ -1,3 +1,5 @@
+import { JOUR_FERIE_2027_ARTICLE } from './jourFerie2027Article';
+import { CALENDRIER_2027_ARTICLE } from './calendrier2027Article';
 import { OCTOBER_7_ARTICLES } from './october7Articles';
 import { OCTOBER_ARTICLES_SET_2 } from './octoberArticlesSet2';
 import { OCTOBER_ARTICLES } from './octoberArticles';
@@ -75,6 +77,8 @@ export interface BlogArticle {
 }
 
 export const BLOG_ARTICLES: BlogArticle[] = [
+  JOUR_FERIE_2027_ARTICLE,
+  CALENDRIER_2027_ARTICLE,
   ...RANK_MATH_SIX_CITY_ARTICLES,
   ...RANK_MATH_ARTICLES,
   ...OCTOBER_7_ARTICLES,

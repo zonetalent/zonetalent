@@ -6,6 +6,7 @@ import { enrichJobDescription } from "../lib/enrichOffer";
 import { getOfferSlug } from "../lib/dataService";
 import Breadcrumbs from "./Breadcrumbs";
 import AdSlot from "./AdSlot";
+import PublicCommentsSection from "./PublicCommentsSection";
 
 interface OfferDetailViewProps {
   offre: Offre;
@@ -834,6 +835,13 @@ export default function OfferDetailView({
           ))}
         </div>
       </section>
+
+      {/* SECTION COMMENTAIRES ET AVIS DES LECTEURS */}
+      <PublicCommentsSection
+        contentType="offre"
+        contentId={getOfferSlug(offre) || offre.id.toString()}
+        contentTitle={offre.titre}
+      />
 
       {/* POSTULER FORM MODAL BACKDROP POPUP */}
       {isApplyModalOpen && (

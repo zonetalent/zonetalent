@@ -10,6 +10,7 @@ import { obtenirOffres, ajouterOffre, getOfferSlug, ALL_DEFAULT_OFFRES } from ".
 import { Offre } from "./types";
 import { BLOG_METAS } from "./lib/blogIndex";
 import { CATEGORIES_SEO_DATA } from "./lib/categoryData";
+import { testConnection } from "./lib/firebase";
 
 const PublishView = lazy(() => import("./components/PublishView"));
 const ContactView = lazy(() => import("./components/ContactView"));
@@ -439,6 +440,9 @@ export default function App() {
       .catch(() => {
         // Silently fallback without logging to console for static hosting environments
       });
+
+    // Test Firestore connectivity at application boot
+    testConnection();
   }, []);
 
   // Sync state transitions to the pathname URL to support HTML5 clean path-based routing

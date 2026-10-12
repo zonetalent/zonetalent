@@ -10,6 +10,7 @@ import {
   Briefcase, Coins, ArrowRight
 } from "lucide-react";
 import AdSlot from "./AdSlot";
+import PublicCommentsSection from "./PublicCommentsSection";
 
 interface BlogViewProps {
   initialArticleSlug?: string | null;
@@ -1586,6 +1587,13 @@ export default function BlogView({ initialArticleSlug, onSelectArticle, onNaviga
             />
           </aside>
         </div>
+
+        {/* SECTION COMMENTAIRES ET AVIS DES LECTEURS */}
+        <PublicCommentsSection
+          contentType="article"
+          contentId={selectedArticle.slug}
+          contentTitle={selectedArticle.title}
+        />
       </div>
     );
   }

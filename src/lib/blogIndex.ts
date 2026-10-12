@@ -17,6 +17,36 @@ export interface BlogMeta {
 
 export const BLOG_METAS: BlogMeta[] = [
   {
+    "id": "art-jour-ferie-2027-calendrier-complet-france",
+    "slug": "jour-ferie-2027",
+    "title": "Jour férié 2027 : calendrier complet en France",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-12",
+    "readTime": "8 min",
+    "excerpt": "Jour férié 2027 en France : découvrez les 11 dates officielles, les ponts possibles, les week-ends prolongés et les règles pour les salariés.",
+    "seoMetadata": {
+      "baliseTitle": "Jour férié 2027 : calendrier complet en France",
+      "metaDescription": "Jour férié 2027 en France : découvrez les 11 dates officielles, les ponts possibles, les week-ends prolongés et les règles pour les salariés.",
+      "urlSlug": "jour-ferie-2027"
+    }
+  },
+  {
+    "id": "art-calendrier-2027-avec-jours-feries-guide-complet",
+    "slug": "calendrier-2027-avec-jours-feries",
+    "title": "Calendrier 2027 avec Jours Fériés : Le Guide Complet",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-12",
+    "readTime": "9 min",
+    "excerpt": "Découvrez le calendrier 2027 avec jours fériés complet. Anticipez chaque jour férié 2027 pour poser vos congés stratégiquement et profiter des meilleurs ponts !",
+    "seoMetadata": {
+      "baliseTitle": "Calendrier 2027 avec Jours Fériés : Le Guide Complet",
+      "metaDescription": "Découvrez le calendrier 2027 avec jours fériés complet. Anticipez chaque jour férié 2027 pour poser vos congés stratégiquement et profiter des meilleurs ponts !",
+      "urlSlug": "calendrier-2027-avec-jours-feries"
+    }
+  },
+  {
     "id": "art-offre-d-emploi-luxembourg-guide-salaires-2026",
     "slug": "offre-d-emploi-luxembourg",
     "title": "Trouver une Offre d'Emploi au Luxembourg (2026) : Guide et Salaires",
