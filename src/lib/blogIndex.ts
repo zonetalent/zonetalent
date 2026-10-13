@@ -17,6 +17,51 @@ export interface BlogMeta {
 
 export const BLOG_METAS: BlogMeta[] = [
   {
+    "id": "art-introduction-rapport-de-stage",
+    "slug": "introduction-rapport-de-stage",
+    "title": "Introduction de Rapport de Stage : Exemples et Conseils",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-13",
+    "readTime": "9 min",
+    "excerpt": "Découvrez comment rédiger une introduction de rapport de stage avec des exemples pour le collège (3e), le lycée et les études supérieures. Conseils méthodologiques et erreurs à éviter.",
+    "seoMetadata": {
+      "baliseTitle": "Introduction de Rapport de Stage : Exemples et Conseils",
+      "metaDescription": "Découvrez comment rédiger une introduction de rapport de stage avec des exemples pour le collège, le lycée et les études supérieures.",
+      "urlSlug": "introduction-rapport-de-stage"
+    }
+  },
+  {
+    "id": "art-rapport-de-stage-3eme",
+    "slug": "rapport-de-stage-3eme",
+    "title": "Rapport de Stage 3ème : Exemple, Plan et Conseils Onisep",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-13",
+    "readTime": "11 min",
+    "excerpt": "Guide complet pour réussir son rapport de stage de 3ème : plan type, exemples de rédaction, conseils Onisep et Service-Public pour collégiens et préparation de l'oral du brevet.",
+    "seoMetadata": {
+      "baliseTitle": "Rapport de Stage 3ème : Exemple, Plan et Conseils Onisep",
+      "metaDescription": "Guide complet pour réussir son rapport de stage de 3ème : plan type, exemples de rédaction, conseils Onisep et Service-Public pour collégiens.",
+      "urlSlug": "rapport-de-stage-3eme"
+    }
+  },
+  {
+    "id": "art-cv-pour-un-stage",
+    "slug": "cv-pour-un-stage",
+    "title": "CV pour un Stage : Modèle Gratuit et Conseils France Travail",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-13",
+    "readTime": "10 min",
+    "excerpt": "Comment faire un CV pour un stage sans ou avec peu d'expérience ? Suivez les conseils France Travail, téléchargez notre modèle type et réussissez vos candidatures en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "CV pour un Stage : Modèle Gratuit et Conseils France Travail",
+      "metaDescription": "Comment faire un CV pour un stage sans ou avec peu d'expérience ? Suivez les conseils France Travail, téléchargez un modèle et réussissez vos candidatures.",
+      "urlSlug": "cv-pour-un-stage"
+    }
+  },
+  {
     "id": "art-jour-ferie-2027-calendrier-complet-france",
     "slug": "jour-ferie-2027",
     "title": "Jour férié 2027 : calendrier complet en France",
