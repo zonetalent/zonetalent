@@ -1,4 +1,6 @@
 import { Offre } from '../types';
+import { OCTOBER_14_NEW_BATCH_OFFRES } from './october14NewBatchOffers';
+import { OCTOBER_14_NEW_OFFRES } from './october14Offers';
 import { OCTOBER_13_NEW_OFFRES } from './october13NewOffers';
 import { OCTOBER_BMO_20_OFFRES } from './octoberBmo20Offers';
 import { OCTOBER_RANKMATH_20_OFFRES } from './octoberRankMath20Offers';
@@ -472,8 +474,10 @@ const NOUVELLE_OFFRE_YALINK: Offre = {
   teletravail: false
 };
 
-// Combine all job offer arrays including the latest October 13 offers, BMO France Travail 2026 offers, RankMath city offers, 40 city offers, Luxembourg, Montpellier, Geneva, October and September offers
+// Combine all job offer arrays including the latest October 14 new batch, October 14 offers, October 13 offers, BMO France Travail 2026 offers, RankMath city offers, 40 city offers, Luxembourg, Montpellier, Geneva, October and September offers
 export const ALL_DEFAULT_OFFRES: Offre[] = [
+  ...OCTOBER_14_NEW_BATCH_OFFRES,
+  ...OCTOBER_14_NEW_OFFRES,
   ...OCTOBER_13_NEW_OFFRES,
   ...OCTOBER_BMO_20_OFFRES,
   ...OCTOBER_RANKMATH_20_OFFRES,
@@ -512,7 +516,7 @@ export const ALL_DEFAULT_OFFRES: Offre[] = [
   ...TWENTY_OFFRES,
 ];
 
-const LOCAL_STORAGE_KEY = 'zonetalent_jobs_v37';
+const LOCAL_STORAGE_KEY = 'zonetalent_jobs_v39';
 
 export function obtenirOffres(): Offre[] {
   let list: Offre[] = [];
