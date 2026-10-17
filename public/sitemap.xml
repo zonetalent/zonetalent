@@ -127,6 +127,62 @@
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
+  <!-- Guide Conseils : Exemple de Rapport de Stage : Plan, Modèles et Conseils (2026) -->
+  <url>
+    <loc>https://zonetalent.net/exemple-de-rapport-de-stage/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Ministère des affaires étrangères stage : guide 2026 -->
+  <url>
+    <loc>https://zonetalent.net/ministere-affaires-etrangeres-stage/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Stage attaché de recherche clinique : guide complet 2026 -->
+  <url>
+    <loc>https://zonetalent.net/stage-attache-recherche-clinique/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Stage juridique : guide complet 2026 pour réussir -->
+  <url>
+    <loc>https://zonetalent.net/stage-juridique/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Stage chimie : guide complet 2026 pour réussir -->
+  <url>
+    <loc>https://zonetalent.net/stage-chimie/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Gide stage : guide complet 2026 pour candidater -->
+  <url>
+    <loc>https://zonetalent.net/gide-stage/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Stage dans la gendarmerie en France : guide complet 2026 -->
+  <url>
+    <loc>https://zonetalent.net/stage-gendarmerie-france/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Stage en gendarmerie : guide complet 2026 et candidature -->
+  <url>
+    <loc>https://zonetalent.net/stage-en-gendarmerie/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <!-- Guide Conseils : Introduction de Rapport de Stage : Exemples et Conseils -->
   <url>
     <loc>https://zonetalent.net/introduction-rapport-de-stage/</loc>
@@ -1345,6 +1401,1035 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- Offre d'emploi : Stage – Data Analyst (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-data-analyst-carrefour-massy-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur.e Stagiaire en Aérodynamique Zéro-Émission -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-aerodynamique-zero-emission-airbus-toulouse-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Data Scientist PFE - Modèles LLM & NLP -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-data-scientist-modeles-llm-nlp-mistral-ai-paris-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Analyste Quantitatif / Stratégie d'Investissement PFE -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-analyste-quantitatif-societe-generale-cib-la-defense-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur.e R&D Sécurité des Systèmes Embarqués -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-securite-systemes-embarques-thales-velizy-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef.fe de Projet Solaire Photovoltaïque PFE -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-chef-projet-solaire-photovoltaique-engie-green-lyon-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Développeur.se Full-Stack Santé PFE -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-developpeur-full-stack-sante-doctolib-nantes-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur.e Systèmes de Perception - Véhicule Autonome -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-systemes-perception-renault-guyancourt-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Product Manager Junior PFE -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-product-manager-junior-cdiscount-bordeaux-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur.e Travaux Grands Projets PFE -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-travaux-grands-projets-vinci-marseille-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur.e Packaging Éco-responsable -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-packaging-eco-responsable-loreal-clichy-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur.e R&D Réseaux 6G PFE -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-rd-reseaux-6g-orange-rennes-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur.e Amélioration Continue et Qualité PFE -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-amelioration-continue-danone-palaiseau-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Gameplay Programmer PFE (Projet AAA non-annoncé) -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-gameplay-programmer-aaa-ubisoft-montreuil-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Analyste Data / Supply Chain Globale -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-analyste-data-supply-chain-cma-cgm-le-havre-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Assistant.e Chef de Projet Retail Web3 & Innovation -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-chef-projet-retail-web3-lvmh-paris-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Consultant.e Stratégie Digitale et IA Générative -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-consultant-strategie-digitale-ia-publicis-lille-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur.e Stagiaire en Propulsion Spatiale Réutilisable -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-propulsion-spatiale-arianegroup-les-mureaux-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chercheur.se PFE en Bio-ingénierie et ARNm -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-chercheur-bio-ingenierie-arnm-sanofi-strasbourg-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : UX/UI Designer PFE - Plateforme Éducative Adaptative -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ux-ui-designer-openclassrooms-paris-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur.e Procédés Traitement des Eaux et Micropolluants -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-traitement-eaux-micropolluants-veolia-montpellier-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Data Analyst PFE - Modélisation des Risques Climatiques -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-data-analyst-risques-climatiques-axa-climate-paris-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur.e Procédés et Polymères Biosourcés PFE -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-procedes-polymeres-biosources-arkema-lacq-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Concepteur.rice de Puces Quantiques et Systèmes Embarqués -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-concepteur-puces-quantiques-stmicroelectronics-grenoble-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur.e Qualité de Diffusion Vidéo et Streaming -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-qualite-diffusion-video-canal-plus-issy-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Revenue Manager Junior PFE -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-revenue-manager-junior-accor-nice-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef.fe de Projet Smart Building & PropTech -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-chef-projet-smart-building-nexity-lyon-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur.e Système Traction Pile à Combustible (Hydrogène) -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-traction-hydrogene-alstom-belfort-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Analyste Pricing & Data Merchandising PFE -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-analyste-pricing-data-carrefour-massy-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur.e Robotique Agricole et Vision par Ordinateur -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-robotique-agricole-kuhn-saverne-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Consultant.e Stratégie IT et Transformation Cloud PFE -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-consultant-strategie-it-capgemini-invent-paris-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Travaux Génie Civil H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-travaux-genie-civil-nge-montpellier-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur d'études - Exploitation du réseau électrique F/H -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-etudes-exploitation-reseau-electrique-lyon-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Data Scientist dans le Traitement de l'Eau F/H -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-data-scientist-traitement-eau-vinci-nanterre-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE 2026 Cadre de gestion finance F/H -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-pfe-cadre-de-gestion-finance-vinci-merignac-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Marketing Clientèle Customer Journey -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-marketing-clientele-customer-journey-rueil-malmaison-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stagiaire PFE Ingénieur Conception Mécanique H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-conception-mecanique-pertuis-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - R&D Nutrition, Microbiote et Santé H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-rd-nutrition-microbiote-sante-lesaffre-lille-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Développement d'un adsorbant pour l'extraction du lithium (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-adsorbant-extraction-lithium-saint-gobain-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE Ingénieur mécanique F/H - Réduction des consommations électriques en carrière -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-pfe-ingenieur-mecanique-reduction-consommation-vinci-lyon-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage 6 mois - Ingénieur.e Électronique de Puissance (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-electronique-puissance-alstom-villeurbanne-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Guidage de drones à voilure fixe - Essaims de Drones - 6 mois (PFE) H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-guidage-drones-voilure-fixe-delair-grenoble-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Performance outils et processus Projets et Vie Série Hardware -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-performance-outils-projets-hardware-renault-cleon-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE - Planification et suivi de la démarche Lean Management F/H -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-pfe-planification-lean-management-vinci-rouen-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Consultant en organisation & IA -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-consultant-organisation-ia-octo-paris-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Appui en Corporate et Droit des Sociétés au sein du Pôle Gouvernance et Filiales de RTE F/H -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-appui-corporate-droit-societes-rte-puteaux-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stagiaire PFE en Ressources Humaines -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stagiaire-pfe-ressources-humaines-le-piston-francais-toulouse-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE - Optimisation logistique : Outil de gestion de flotte de livraisons F/H -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-pfe-optimisation-logistique-flotte-livraisons-vinci-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Diagnostic et optimisation d'un procédé industriel de production de farines d'insectes -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-procede-farines-insectes-agronutris-rethel-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage : Développement touristique et solutions d'hébergement innovantes sur la Géotraverse -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-developpement-touristique-durable-parc-perche-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur.e d'Affaires F/H -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-affaires-roiret-transport-vinci-lyon-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Assistant Chef de Projet AMO Immobilier H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-assistant-chef-de-projet-amo-immobilier-egis-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stagiaire Mémorialiste Actuariat – Actuarial Research -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-memorialiste-actuariat-pwc-neuilly-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage - Recherche en stratégie systématique - Markets 360 - H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-recherche-strategie-systematique-bnp-paribas-paris-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage « Modèles et Algorithmes pour l'Optimisation des Stocks de Mobiles en Boutiques » H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-optimisation-stocks-mobiles-boutiques-montrouge-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Chargé de communication interne et externe F/H -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-charge-communication-rte-nancy-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE/TFE - Résilience environnementale des sites face au changement climatique -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-resilience-environnementale-changement-climatique-merignac-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Proposition de stage PFE Master/Ingénieur - Analyse de la trajectoire des exploitations vers l'agriculture biologique -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-analyse-trajectoire-agriculture-biologique-inrae-rennes-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Studio Trainee/Intern for Industrial Design -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-studio-trainee-intern-industrial-design-forvia-etampes-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : STAGE - Junior sport scientist M/F/X -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-junior-sport-scientist-salomon-annecy-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : STAGE ACTIONS CULTURELLES ET EDUCATIVES (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-actions-culturelles-educatives-dijon-17-octobre-2026/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Assistant Études de Prix – Stage PFE H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-assistant-etudes-de-prix-groupe-gmr-le-pallet-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Bureau d'Études de Prix H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-bureau-etudes-de-prix-nge-sade-sotteville-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur d'Affaires Junior – Énergies Renouvelables H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-affaires-energies-renouvelables-saint-jean-moirans-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE/TFE – Management et coordination de projets de travaux publics sur sites nucléaires H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-travaux-publics-sites-nucleaires-colas-tours-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE – Conduite de Travaux – Espaces Verts H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-conduite-travaux-espaces-verts-vinci-compans-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Data Engineer Achats H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-data-engineer-achats-safran-fougeres-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage – Chargé d'Études Génie Climatique H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-charge-etudes-genie-climatique-ingerop-marseille-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Réduction de l'empreinte carbone d'un chantier : analyse et déploiement de solutions F/H -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-reduction-empreinte-carbone-chantier-soletanche-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Assistant Sales – Derivatives Execution and Clearing H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-assistant-sales-derivatives-bnp-paribas-pantin-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur d'Affaires IT F/H -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-affaires-it-axians-nanterre-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Cybersécurité GRC H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-cybersecurite-grc-capgemini-toulouse-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Ingénieur Gouvernance Cybersécurité IT–OT H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-cybersecurite-it-ot-hager-paris-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Supply Chain et Optimisation des Données Industrielles H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-supply-chain-donnees-safran-courcouronnes-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Approvisionneur H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-approvisionneur-lustucru-lyon-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage – Assistant(e) Chef(fe) de Projet Achats Industriels H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-achats-industriels-terrena-angers-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Chargé de Marketing Automation H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-marketing-automation-hager-paris-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage – Assistant Chef de Produit Marketing (F/H), 6 mois -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-assistant-chef-produit-marie-rungis-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage – Contrôle de Gestion Projet F/H -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-controle-gestion-projet-thales-toulouse-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Appui en Corporate et Droit des Sociétés au sein du Pôle Gouvernance et Filiales H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-droit-des-societes-rte-la-defense-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Chargé de Recrutement H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-charge-de-recrutement-hager-obernai-17-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Développeur(se) Full Stack IA — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-developpeur-full-stack-ia-cdi-techinnov-data-paris-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Infirmier(e) en Soins Intensifs & Réanimation -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-infirmier-soins-intensifs-reanimation-chu-lyon-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef de Chantier Bâtiment Bas-Carbone — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-chef-chantier-batiment-bas-carbone-cdi-marseille-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef de Rang / Maître d'Hôtel Gastronomique — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-chef-de-rang-maitre-hotel-cdi-bordeaux-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Professeur(e) de Mathématiques Appliquées — CDD -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-professeur-mathematiques-appliquees-cdd-lille-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) Propulsions Alternatives & Hydrogène — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-ingenieur-propulsions-alternatives-hydrogene-cdi-toulouse-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Conseiller(ère) en Agroécologie — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-conseiller-agroecologie-cdi-rennes-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Analyste Risques Financiers ESG — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-analyste-risques-financiers-esg-cdi-strasbourg-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Juriste en Droit du Numérique, IA et RGPD — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-juriste-droit-numerique-ia-rgpd-cdi-nantes-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Designer UI/UX Réalité Mixte (AR/VR) — Freelance -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-designer-ui-ux-realite-mixte-freelance-montpellier-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef(fe) de Produit Maroquinerie Éthique — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-chef-de-produit-maroquinerie-ethique-cdi-paris-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef de Projet Installation Photovoltaïque — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-chef-de-projet-installation-photovoltaique-cdi-grenoble-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Affréteur(euse) Transport International — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-affreteur-transport-international-cdi-le-havre-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Social Media Manager Sénior — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-social-media-manager-senior-cdi-nice-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Talent Acquisition Specialist (H/F) — CDD -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-talent-acquisition-specialist-cdd-dijon-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Manager de Rayon Circuit Court & Bio — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-manager-rayon-circuit-court-cdi-rouen-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Analyste Cybersécurité et Télésurveillance SOC — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-analyste-cybersecurite-telesurveillance-soc-cdi-metz-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chercheur(se) en Biothérapies Cellulaires & Génique — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-chercheur-biotherapies-cellulaires-cdi-evry-courcouronnes-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Vidéaste / Monteur(se) Créatif(ve) — Alternance -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-videaste-monteur-creatif-alternance-boulogne-billancourt-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Assistant(e) Spécialisé(e) Vétérinaire (ASV) — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-assistant-specialise-veterinaire-asv-cdi-angers-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Technicien(ne) d'Usinage Commande Numérique 5 Axes — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-technicien-usinage-commande-numerique-cdi-clermont-ferrand-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Formulateur(trice) Cosmétique Solide & Naturelle — CDD -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-formulateur-cosmetique-solide-cdd-orleans-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Attaché(e) d'Administration Territoriale — Affaires Scolaires -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-attache-administration-territoriale-scolaire-tours-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Négociateur(trice) Immobilier Côte Basque — Indépendant -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-negociateur-immobilier-biarritz-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Technicien(ne) Diagnostic Véhicules Électriques — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-technicien-diagnostic-vehicules-electriques-cdi-montbeliard-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Auxiliaire de Vie Sociale (AVS) à Domicile — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-auxiliaire-de-vie-sociale-avs-cdi-limoges-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Animateur(trice) 3D Senior Long-Métrage — CDD d'usage -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-animateur-3d-senior-cdd-annecy-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Guide Conférencier(ère) Bilingue Patrimoine — CDD Saisonnier -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-guide-conferencier-bilingue-cdd-avignon-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Couturier(ère) Industriel / Opérateur(trice) de Confection — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-couturier-industriel-confection-cdi-troyes-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Responsable d'Usine de Tri et Valorisation Déchets — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-responsable-usine-tri-valorisation-cdi-amiens-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Infirmier(e) Coordinateur(trice) (IDEC) — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-infirmier-coordinateur-idec-cdi-ssiad-lyon-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Conducteur d'Engins BTP — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-conducteur-engins-btp-cdi-marseille-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur DevOps & Cloud Kubernetes — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-ingenieur-devops-cloud-kubernetes-cdi-toulouse-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur Méthodes & Industrialisation Aéronautique — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-ingenieur-methodes-industrialisation-aeronautique-toulouse-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Responsable d'Exploitation Logistique & Plateforme — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-responsable-exploitation-logistique-cdi-lille-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur Contrôle Commande & Sûreté Nucléaire — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-ingenieur-controle-commande-surete-nucleaire-cdi-lyon-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef de Partie Gastronomique — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-chef-de-partie-gastronomique-cdi-nice-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Directeur de Supermarché / Hypermarché — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-directeur-supermarche-cdi-nantes-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Auditeur Financier Sénior / Expert-Comptable — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-auditeur-financier-senior-cdi-strasbourg-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Responsable Recrutement & Marque Employeur — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-responsable-recrutement-marque-employeur-cdi-bordeaux-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Juriste Droit Social & Relations Collectives — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-juriste-droit-social-relations-collectives-cdi-paris-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Growth Marketing Lead & Acquisition Digitale — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-growth-marketing-lead-acquisition-digitale-cdi-rennes-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Conducteur de Trains de Voyageurs TGV / TER — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-conducteur-train-voyageurs-cdi-dijon-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Responsable Qualité, Hygiène & Sécurité Sanitaire (QHSE) — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-responsable-qualite-securite-alimentaire-cdi-rennes-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Formateur / Enseignant Numérique & Cybersécurité — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-formateur-enseignant-cybersecurite-cdi-montpellier-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Analyste SOC / Consultant Cybersécurité Sénior — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-analyste-soc-cybersecurite-cdi-rennes-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Gestionnaire de Copropriété & Patrimoine Immobilier — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-gestionnaire-copropriete-cdi-grenoble-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chargé d'Affaires Entreprises / PME-PMI — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-charge-affaires-entreprises-pme-cdi-rouen-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Responsable d'Exploitation Village de Vacances & Loisirs — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-responsable-exploitation-village-vacances-cdi-annecy-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Technicien Expert Diagnostic & Batterie Haute Tension VE — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-technicien-expert-batterie-haute-tension-ve-cdi-sochaux-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef de Projet Traitement des Eaux & Économie Circulaire — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-chef-de-projet-traitement-des-eaux-cdi-nancy-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Pharmacien Assurance Qualité & Libération de Lots — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-pharmacien-assurance-qualite-cdi-lyon-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Éducateur de Jeunes Enfants (EJE) — Responsable Micro-Crèche — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-educateur-jeunes-enfants-eje-cdi-brest-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef de Projet Déploiement Réseaux Télécoms & Fibre Optique — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-chef-de-projet-deploiement-telecoms-cdi-clermont-ferrand-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Maroquinier / Artisan Sellier d'Art — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-maroquinier-artisan-sellier-luxe-cdi-angers-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Électricien Installateur Panneaux Photovoltaïques & IRVE — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-electricien-installateur-photovoltaique-irve-cdi-avignon-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chercheur / Ingénieur R&D en Intelligence Artificielle & Traitement du Signal — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-chercheur-ingenieur-rd-intelligence-artificielle-cdi-grenoble-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Responsable Communication Corporate & RSE — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-responsable-communication-corporate-rse-cdi-clermont-ferrand-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef de Cuisine Restauration Collective Scolaire & Santé — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-chef-de-cuisine-restauration-collective-cdi-tours-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Responsable d'Agence Aide à Domicile & Dépendance — CDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-responsable-agence-aide-a-domicile-cdi-reims-15-octobre-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE – Stage Ingénieur Efficacité Énergétique H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-efficacite-energetique-eiffage-grenoble-17-octobre-2026/</loc>
+    <lastmod>2026-10-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Ingénieur·e Développement Logiciel H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-developpement-logiciel-safran-fougeres-17-octobre-2026/</loc>
+    <lastmod>2026-10-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Communication & Marketing H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-communication-marketing-np-plastibell-nantua-17-octobre-2026/</loc>
+    <lastmod>2026-10-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stagiaire Communication Éditoriale H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-communication-editoriale-premiere-urgence-asnieres-17-octobre-2026/</loc>
+    <lastmod>2026-10-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage – Product Designer (6 mois) H/F -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-product-designer-axa-climate-paris-17-octobre-2026/</loc>
+    <lastmod>2026-10-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stagiaire à la mission des archives auprès des services du Premier ministre -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-mission-archives-premier-ministre-paris-17-octobre-2026/</loc>
+    <lastmod>2026-10-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
   <!-- Offre d'emploi : Cadre de Santé – Soins Médicaux et de Réadaptation (SMR) -->
   <url>
     <loc>https://zonetalent.net/offre-emploi-cadre-de-sante-rodez-smr-14-octobre-2026/</loc>
@@ -2395,6 +3480,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
+  <!-- Offre d'emploi : Valorisation d'un nouvel indicateur du diabète non diagnostiqué, stratégie institutionnelle et appui à la décision publique dans le cadre de l'action conjointe européenne JACARDI -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-diabete-jacardi-sante-publique-france-saint-maurice-17-octobre-2026/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
   <!-- Offre d'emploi : Data Engineer Snowflake / Python / AWS — CDI -->
   <url>
     <loc>https://zonetalent.net/data-engineer-snowflake-python-aws-cdi-banque-internationale-a-luxembourg-bil/</loc>
@@ -2476,6 +3568,13 @@
   <url>
     <loc>https://zonetalent.net/developpeur-c-moteur-de-jeu-video-h-f-cdi-ubisoft-montpellier/</loc>
     <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Suivi Foncier Public -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-suivi-foncier-public-leff-armor-plelo-17-octobre-2026/</loc>
+    <lastmod>2026-10-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -2777,6 +3876,13 @@
   <url>
     <loc>https://zonetalent.net/alternance-journalisme-reseaux-sociaux-lille/</loc>
     <lastmod>2026-10-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur – Chargé de Projet Amélioration des Processus de Chauffe des Engins TP -->
+  <url>
+    <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-amelioration-processus-caterpillar-echirolles-17-octobre-2026/</loc>
+    <lastmod>2026-10-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>

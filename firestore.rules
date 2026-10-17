@@ -1,6 +1,17 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+    // Default deny catch-all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Connectivity verification probe
+    match /test/{docId} {
+      allow read: if true;
+    }
+
+    // Public community comments for jobs and blog articles
     match /comments/{commentId} {
       allow read: if resource.data.status == 'published';
       allow create: if (
@@ -24,6 +35,5 @@ service cloud.firestore {
       );
       allow update, delete: if false;
     }
-
   }
 }

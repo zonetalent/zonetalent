@@ -17,6 +17,126 @@ export interface BlogMeta {
 
 export const BLOG_METAS: BlogMeta[] = [
   {
+    "id": "art-exemple-de-rapport-de-stage",
+    "slug": "exemple-de-rapport-de-stage",
+    "title": "Exemple de Rapport de Stage : Plan, Modèles et Conseils (2026)",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-17",
+    "readTime": "11 min",
+    "excerpt": "Rédiger un rapport de stage peut être stressant face à la page blanche. Découvrez notre guide complet avec un plan détaillé, des exemples concrets de rédaction et des astuces de mise en page pour valider votre expérience avec brio.",
+    "seoMetadata": {
+      "baliseTitle": "Exemple de Rapport de Stage : Plan, Modèles et Conseils (2026)",
+      "metaDescription": "Besoin d'aide pour la rédaction ? Découvrez notre exemple de rapport de stage complet. Plan détaillé, modèles gratuits et conseils pour réussir.",
+      "urlSlug": "exemple-de-rapport-de-stage"
+    }
+  },
+  {
+    "id": "art-ministere-affaires-etrangeres-stage",
+    "slug": "ministere-affaires-etrangeres-stage",
+    "title": "Ministère des affaires étrangères stage : guide 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-15",
+    "readTime": "10 min",
+    "excerpt": "Vous rêvez de découvrir la diplomatie française de l'intérieur ? Stages en administration centrale, en ambassade ou en consulat : voici toutes les possibilités de stage au ministère des affaires étrangères, avec les conditions et démarches pour candidater.",
+    "seoMetadata": {
+      "baliseTitle": "Ministère des affaires étrangères stage : guide 2026",
+      "metaDescription": "Découvrez comment effectuer un stage au ministère des affaires étrangères : conditions, candidature, stages en ambassade. Guide complet et à jour.",
+      "urlSlug": "ministere-affaires-etrangeres-stage"
+    }
+  },
+  {
+    "id": "art-stage-attache-recherche-clinique",
+    "slug": "stage-attache-recherche-clinique",
+    "title": "Stage attaché de recherche clinique : guide complet 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-15",
+    "readTime": "10 min",
+    "excerpt": "Vous préparez un Master en recherche clinique et cherchez un stage d'attaché de recherche clinique ? Découvrez les missions, les compétences requises, les entreprises qui recrutent et les démarches pour décrocher votre stage ARC.",
+    "seoMetadata": {
+      "baliseTitle": "Stage attaché de recherche clinique : guide complet 2026",
+      "metaDescription": "Découvrez comment devenir attaché de recherche clinique en stage : missions, formations, candidature et salaires. Guide complet pour réussir votre stage ARC.",
+      "urlSlug": "stage-attache-recherche-clinique"
+    }
+  },
+  {
+    "id": "art-stage-juridique",
+    "slug": "stage-juridique",
+    "title": "Stage juridique : guide complet 2026 pour réussir",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-15",
+    "readTime": "10 min",
+    "excerpt": "Stage en cabinet d'avocats, en entreprise ou en collectivité : découvrez les différents types de stages juridiques, les profils recherchés et les démarches pour décrocher le stage de vos rêves en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Stage juridique : guide complet 2026 pour réussir",
+      "metaDescription": "Découvrez comment décrocher un stage juridique en 2026 : types de stages, cabinets, entreprises, candidature et conseils. Guide complet pour étudiants en droit.",
+      "urlSlug": "stage-juridique"
+    }
+  },
+  {
+    "id": "art-stage-chimie",
+    "slug": "stage-chimie",
+    "title": "Stage chimie : guide complet 2026 pour réussir",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-15",
+    "readTime": "10 min",
+    "excerpt": "Stage en industrie chimique, en laboratoire de recherche ou en R&D : découvrez les différents types de stages chimie, les profils recherchés et les démarches pour décrocher votre stage en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Stage chimie : guide complet 2026 pour réussir",
+      "metaDescription": "Découvrez comment trouver un stage chimie en 2026 : types de stages, entreprises, candidature, rémunération et conseils. Guide complet pour étudiants en chimie.",
+      "urlSlug": "stage-chimie"
+    }
+  },
+  {
+    "id": "art-gide-stage",
+    "slug": "gide-stage",
+    "title": "Gide stage : guide complet 2026 pour candidater",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-15",
+    "readTime": "10 min",
+    "excerpt": "Vous rêvez d'intégrer Gide Loyrette Nouel, l'un des plus prestigieux cabinets d'avocats français ? Découvrez les opportunités de stage, les départements qui recrutent, les conditions et les conseils pour réussir votre candidature.",
+    "seoMetadata": {
+      "baliseTitle": "Gide stage : guide complet 2026 pour candidater",
+      "metaDescription": "Découvrez comment effectuer un stage chez Gide Loyrette Nouel : départements, candidature, conditions et conseils. Guide complet pour étudiants en droit.",
+      "urlSlug": "gide-stage"
+    }
+  },
+  {
+    "id": "art-stage-gendarmerie-france",
+    "slug": "stage-gendarmerie-france",
+    "title": "Stage dans la gendarmerie en France : guide complet 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-15",
+    "readTime": "10 min",
+    "excerpt": "Vous rêvez de découvrir le métier de gendarme ? Cadets, réserve opérationnelle, stages d'observation ou d'immersion : voici toutes les possibilités de stage dans la gendarmerie en France, avec les conditions et démarches pour candidater.",
+    "seoMetadata": {
+      "baliseTitle": "Stage dans la gendarmerie en France : guide complet 2026",
+      "metaDescription": "Découvrez comment effectuer un stage dans la gendarmerie en France : cadets, réserve, stages d'observation, conditions et candidature. Guide complet et à jour.",
+      "urlSlug": "stage-gendarmerie-france"
+    }
+  },
+  {
+    "id": "art-stage-en-gendarmerie",
+    "slug": "stage-en-gendarmerie",
+    "title": "Stage en gendarmerie : guide complet 2026 et candidature",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-15",
+    "readTime": "10 min",
+    "excerpt": "Vous rêvez de découvrir le métier de gendarme ? Cadets, réserve opérationnelle, stages d'observation ou d'immersion : voici toutes les possibilités de stage en gendarmerie, avec les conditions et démarches pour candidater.",
+    "seoMetadata": {
+      "baliseTitle": "Stage en gendarmerie : guide complet 2026 et candidature",
+      "metaDescription": "Découvrez comment effectuer un stage en gendarmerie : cadets, réserve, stage d'observation 3ème, conditions et candidature. Guide complet et à jour.",
+      "urlSlug": "stage-en-gendarmerie"
+    }
+  },
+  {
     "id": "art-introduction-rapport-de-stage",
     "slug": "introduction-rapport-de-stage",
     "title": "Introduction de Rapport de Stage : Exemples et Conseils",

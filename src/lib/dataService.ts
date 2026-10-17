@@ -1,4 +1,9 @@
 import { Offre } from '../types';
+import { OCTOBER_17_BATCH_3_OFFRES } from './october17Batch3Offers';
+import { OCTOBER_17_BATCH_2_OFFRES } from './october17Batch2Offers';
+import { OCTOBER_17_PFE_OFFRES } from './october17PfeOffers';
+import { OCTOBER_15_BATCH_2_OFFRES } from './october15NewBatchOffers';
+import { OCTOBER_15_NEW_OFFRES } from './october15Offers';
 import { OCTOBER_14_NEW_BATCH_OFFRES } from './october14NewBatchOffers';
 import { OCTOBER_14_NEW_OFFRES } from './october14Offers';
 import { OCTOBER_13_NEW_OFFRES } from './october13NewOffers';
@@ -474,8 +479,13 @@ const NOUVELLE_OFFRE_YALINK: Offre = {
   teletravail: false
 };
 
-// Combine all job offer arrays including the latest October 14 new batch, October 14 offers, October 13 offers, BMO France Travail 2026 offers, RankMath city offers, 40 city offers, Luxembourg, Montpellier, Geneva, October and September offers
+// Combine all job offer arrays including the latest October 17 PFE batches, October 15 offers, October 14 new batch, October 14 offers, October 13 offers, BMO France Travail 2026 offers, RankMath city offers, 40 city offers, Luxembourg, Montpellier, Geneva, October and September offers
 export const ALL_DEFAULT_OFFRES: Offre[] = [
+  ...OCTOBER_17_BATCH_3_OFFRES,
+  ...OCTOBER_17_BATCH_2_OFFRES,
+  ...OCTOBER_17_PFE_OFFRES,
+  ...OCTOBER_15_BATCH_2_OFFRES,
+  ...OCTOBER_15_NEW_OFFRES,
   ...OCTOBER_14_NEW_BATCH_OFFRES,
   ...OCTOBER_14_NEW_OFFRES,
   ...OCTOBER_13_NEW_OFFRES,
@@ -516,7 +526,7 @@ export const ALL_DEFAULT_OFFRES: Offre[] = [
   ...TWENTY_OFFRES,
 ];
 
-const LOCAL_STORAGE_KEY = 'zonetalent_jobs_v39';
+const LOCAL_STORAGE_KEY = 'zonetalent_jobs_v43';
 
 export function obtenirOffres(): Offre[] {
   let list: Offre[] = [];

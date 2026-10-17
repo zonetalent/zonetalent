@@ -1,3 +1,6 @@
+import { EXEMPLE_RAPPORT_DE_STAGE_ARTICLE } from './exempleRapportDeStageArticle';
+import { OCTOBER_STAGE_ARTICLES_SET_2 } from './octoberStageArticlesSet2';
+import { GENDARMERIE_STAGE_ARTICLES } from './gendarmerieStageArticles';
 import { OCTOBER_STAGE_ARTICLES } from './octoberStageArticles';
 import { JOUR_FERIE_2027_ARTICLE } from './jourFerie2027Article';
 import { CALENDRIER_2027_ARTICLE } from './calendrier2027Article';
@@ -78,6 +81,9 @@ export interface BlogArticle {
 }
 
 export const BLOG_ARTICLES: BlogArticle[] = [
+  EXEMPLE_RAPPORT_DE_STAGE_ARTICLE,
+  ...OCTOBER_STAGE_ARTICLES_SET_2,
+  ...GENDARMERIE_STAGE_ARTICLES,
   ...OCTOBER_STAGE_ARTICLES,
   JOUR_FERIE_2027_ARTICLE,
   CALENDRIER_2027_ARTICLE,

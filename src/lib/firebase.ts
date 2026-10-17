@@ -12,8 +12,60 @@ import {
   type Firestore,
   type Unsubscribe,
 } from "firebase/firestore";
-import { getAuth, signInAnonymously, type Auth, type User } from "firebase/auth";
+import { getAuth, signInAnonymously, type Auth } from "firebase/auth";
 import firebaseConfigData from "../../firebase-applet-config.json";
+
+export enum OperationType {
+  CREATE = "create",
+  UPDATE = "update",
+  DELETE = "delete",
+  LIST = "list",
+  GET = "get",
+  WRITE = "write",
+}
+
+export interface FirestoreErrorInfo {
+  error: string;
+  operationType: OperationType;
+  path: string | null;
+  authInfo: {
+    userId?: string | null;
+    email?: string | null;
+    emailVerified?: boolean | null;
+    isAnonymous?: boolean | null;
+    tenantId?: string | null;
+    providerInfo?: {
+      providerId?: string | null;
+      email?: string | null;
+    }[];
+  };
+}
+
+export function handleFirestoreError(
+  error: unknown,
+  operationType: OperationType,
+  path: string | null
+): never {
+  const errInfo: FirestoreErrorInfo = {
+    error: error instanceof Error ? error.message : String(error),
+    authInfo: {
+      userId: auth.currentUser?.uid,
+      email: auth.currentUser?.email,
+      emailVerified: auth.currentUser?.emailVerified,
+      isAnonymous: auth.currentUser?.isAnonymous,
+      tenantId: auth.currentUser?.tenantId,
+      providerInfo:
+        auth.currentUser?.providerData?.map((provider) => ({
+          providerId: provider.providerId,
+          email: provider.email,
+        })) || [],
+    },
+    operationType,
+    path,
+  };
+  console.error("Firestore Error: ", JSON.stringify(errInfo));
+  throw new Error(JSON.stringify(errInfo));
+}
 
 export interface FirebaseComment {
   id: string;
@@ -110,17 +162,20 @@ export async function publishComment(input: NewCommentInput): Promise<string> {
   const authorUid = await getAnonymousUid();
 
   const commentsCol = collection(db, "comments");
-  const docRef = await addDoc(commentsCol, {
-    contentType,
-    contentId,
-    authorUid,
-    authorName,
-    text,
-    createdAt: serverTimestamp(),
-    status: "published",
-  });
-
-  return docRef.id;
+  try {
+    const docRef = await addDoc(commentsCol, {
+      contentType,
+      contentId,
+      authorUid,
+      authorName,
+      text,
+      createdAt: serverTimestamp(),
+      status: "published",
+    });
+    return docRef.id;
+  } catch (error) {
+    handleFirestoreError(error, OperationType.CREATE, "comments");
+  }
 }
 
 /**
@@ -144,7 +199,7 @@ function parseTimestamp(val: any): { date: Date; millis: number } {
     return { date: d, millis: d.getTime() };
   }
   const fallback = new Date();
-  return { fallback, millis: fallback.getTime() } as any;
+  return { date: fallback, millis: fallback.getTime() };
 }
 
 /**
@@ -193,8 +248,11 @@ export function subscribeComments(
         onUpdate(list);
       },
       (err) => {
-        console.error("[ZoneTalent Comments] Firestore error:", err);
-        onError(err);
+        try {
+          handleFirestoreError(err, OperationType.LIST, "comments");
+        } catch (wrapped) {
+          onError(wrapped instanceof Error ? wrapped : new Error(String(err)));
+        }
       }
     );
   } catch (err: any) {
@@ -213,7 +271,7 @@ export async function testConnection(): Promise<boolean> {
     return true;
   } catch (error: any) {
     if (error instanceof Error && error.message.includes("the client is offline")) {
-      console.warn("Firestore client is offline or starting up.");
+      console.warn("Please check your Firebase configuration or network status.");
     }
     return false;
   }
