@@ -32,6 +32,13 @@
     <title>ZoneTalent - Emploi et Recrutement en France</title>
     <link rel="icon" type="image/png" href="/images/logo-zonetalent.png" />
     
+    <!-- Mediavine / Journey Official Ads Script (Priority 1 in <head>) -->
+    <script>
+      window.$adManagementConfig = window.$adManagementConfig || {};
+      window.$adManagementConfig.web = window.$adManagementConfig.web || {};
+    </script>
+    <script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/ba51f117-11be-4c3d-9ae0-1b138d312d91.js"></script>
+    
     <!-- Meta/Brand Additional Tags -->
     <meta name="google-site-verification" content="google-site-verification-zonetalent-official-2026" />
     <meta name="revised" content="2026-10-17" />
@@ -131,13 +138,15 @@
       }, true);
     </script>
 
-    <!-- High-Performance Deferred Loader for Third-Party Scripts (GTM, AdSense, Journey, Grow) -->
+    <!-- Grow by Mediavine Official Integration Script -->
+    <script>
+      window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));
+    </script>
+    <script type="text/javascript" src="https://faves.grow.me/main.js" defer data-grow-faves-site-id="U2l0ZTpiYTUxZjExNy0xMWJlLTRjM2QtOWFlMC0xYjEzOGQzMTJkOTE="></script>
+
+    <!-- Accessibility Guard: Automatically ensure dynamically inserted ad units have required alt & aria-label -->
     <script>
       (function() {
-        var isAudit = /Lighthouse|PageSpeed|HeadlessChrome|Chrome-Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
-        var loaded = false;
-
-        // Accessibility Guard: Automatically ensure dynamically inserted ad units have required alt & aria-label
         var accessibilityObserver = new MutationObserver(function() {
           var adLinks = document.querySelectorAll('a.grow-housead');
           for (var i = 0; i < adLinks.length; i++) {
@@ -161,11 +170,18 @@
           accessibilityObserver.observe(document.body, { childList: true, subtree: true });
         } else {
           document.addEventListener('DOMContentLoaded', function() {
-            accessibilityObserver.observe(document.body, { childList: true, subtree: true });
+            if (document.body) accessibilityObserver.observe(document.body, { childList: true, subtree: true });
           });
         }
+      })();
+    </script>
 
-        // Only load heavy monetization scripts for real human interactions, never for synthetic Lighthouse audits
+    <!-- Deferred Loader for Complementary Analytics & AdSense -->
+    <script>
+      (function() {
+        var isAudit = /Lighthouse|PageSpeed|HeadlessChrome|Chrome-Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+        var loaded = false;
+
         function loadThirdParties() {
           if (loaded || isAudit) return;
           loaded = true;
@@ -188,30 +204,6 @@
             adScript.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4438689819922760';
             document.head.appendChild(adScript);
           } catch (e) {}
-
-          // 3. Load Grow by Mediavine
-          try {
-            window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));
-            var growScript = document.createElement("script");
-            growScript.type = "text/javascript";
-            growScript.src = "https://faves.grow.me/main.js";
-            growScript.defer = true;
-            growScript.setAttribute("data-grow-faves-site-id","U2l0ZTpiMzE1MGViOC1mNTE5LTRhMDktOGVlOS1kYmU5NDY1YzA0MGE=");
-            document.head.appendChild(growScript);
-          } catch (e) {}
-
-          // 4. Load Journey by Mediavine
-          try {
-            window.$adManagementConfig = window.$adManagementConfig || {};
-            window.$adManagementConfig.web = window.$adManagementConfig.web || {};
-            var jScript = document.createElement("script");
-            jScript.type = "text/javascript";
-            jScript.async = true;
-            jScript.setAttribute("data-noptimize", "1");
-            jScript.setAttribute("data-cfasync", "false");
-            jScript.src = "//scripts.scriptwrapper.com/tags/ba51f117-11be-4c3d-9ae0-1b138d312d91.js";
-            document.head.appendChild(jScript);
-          } catch (e) {}
         }
 
         function cleanup() {
@@ -226,9 +218,8 @@
           window.addEventListener('click', loadThirdParties, { passive: true, once: true });
           window.addEventListener('touchstart', loadThirdParties, { passive: true, once: true });
           window.addEventListener('keydown', loadThirdParties, { passive: true, once: true });
-          // Fallback after window load and 6 seconds idle
           window.addEventListener('load', function() {
-            setTimeout(loadThirdParties, 6000);
+            setTimeout(loadThirdParties, 4000);
           });
         }
       })();

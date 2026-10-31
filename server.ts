@@ -82,6 +82,11 @@ async function startServer() {
       "/privacy-policy": "/politique-de-confidentialite/",
       "/confidentialite": "/politique-de-confidentialite/",
       "/blog": "/blog/",
+      "/gratification-stage-2026-france": "/gratification-stage-2026/",
+      "/gratification-de-stage-2026-france-calcul-regles": "/gratification-stage-2026/",
+      "/alternance-apprentissage-vs-professionnalisation": "/alternance-apprentissage-vs-professionnalisation-2026/",
+      "/alternance-apprentissage-vs-professionnalisation-differences-2026": "/alternance-apprentissage-vs-professionnalisation-2026/",
+      "/meilleures-plateformes-emploi-france": "/meilleures-plateformes-emploi-france-2026/",
     };
     if (canonicalRedirects[cleanPath] && rawPath !== canonicalRedirects[cleanPath].replace(/\/+$/, "") + "/") {
       return res.redirect(301, `https://zonetalent.net${canonicalRedirects[cleanPath]}`);
@@ -1138,19 +1143,22 @@ Voici le profil professionnel à analyser pour estimer la rémunération brute a
   });
 
   app.get("/ads.txt", (req, res) => {
-    // Journey by Mediavine Site ID 301 redirect to Mediavine's hosted ads.txt
-    const journeySiteId = process.env.JOURNEY_SITE_ID || process.env.MEDIAVINE_SITE_ID || "ba51f117-11be-4c3d-9ae0-1b138d312d91";
-    if (journeySiteId && journeySiteId.trim() !== "") {
-      return res.redirect(301, `https://adstxt.journeymv.com/sites/${encodeURIComponent(journeySiteId.trim())}/ads.txt`);
+    // If explicitly instructed by JOURNEY_REDIRECT_ADS_TXT=true, redirect to Mediavine's hosted ads.txt
+    if (process.env.JOURNEY_REDIRECT_ADS_TXT === "true") {
+      const journeySiteId = process.env.JOURNEY_SITE_ID || process.env.MEDIAVINE_SITE_ID || "ba51f117-11be-4c3d-9ae0-1b138d312d91";
+      if (journeySiteId && journeySiteId.trim() !== "") {
+        return res.redirect(301, `https://adstxt.journeymv.com/sites/${encodeURIComponent(journeySiteId.trim())}/ads.txt`);
+      }
     }
 
+    // Default: Serve authoritative local ads.txt directly with HTTP 200 (required for manual installation & strict crawlers)
     const publicPath = path.join(process.cwd(), "public", "ads.txt");
     const distPath = path.join(process.cwd(), "dist", "ads.txt");
+    res.header("Content-Type", "text/plain; charset=utf-8");
+    res.header("Cache-Control", "public, max-age=86400, stale-while-revalidate=43200");
     if (fs.existsSync(publicPath)) {
-      res.header("Content-Type", "text/plain");
       return res.sendFile(publicPath);
     } else if (fs.existsSync(distPath)) {
-      res.header("Content-Type", "text/plain");
       return res.sendFile(distPath);
     }
     return res.status(404).send("Ads.txt not found");

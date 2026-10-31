@@ -1,4 +1,4 @@
-# Ads.txt v20260904
+# Ads.txt v20261029
 managerdomain=journeymv.com
 contact=sales@journeymv.com
 ownerdomain=zonetalent.net
@@ -116,7 +116,8 @@ aniview.com, 66ba73a97566d9303e011704, DIRECT, 78b21b97965ec3f8
 pubmatic.com, 160993, RESELLER, 5d62403b186f2ace
 richaudience.com, 1ru8dKmJJV, RESELLER
 appnexus.com, 8233, RESELLER, f5ab79cb980f11d1
-openx.com, 539625136, RESELLER, 6a698e2ec38604c6
+openx.com, 557739593, RESELLER, 6a698e2ec38604c6
+openx.com, 540862677, RESELLER, 6a698e2ec38604c6
 
 themediagrid.com, 72YI3C, DIRECT, 35d5010d7789b49d
 emxdgt.com, 1403, DIRECT, 1e1d41537f7cad7f
@@ -196,13 +197,6 @@ adipolosolutions.com, 22889856011, RESELLER
 opamarketplace.com, 22889856011, RESELLER
 pmbmonetize.com, 22889856011, RESELLER
 smartadline.com, 22676593736, RESELLER
-google.com, pub-4903453974745530, RESELLER, f08c47fec0942fa0 #APL
-google.com, pub-9135355251665930, RESELLER, f08c47fec0942fa0 #Opa
-google.com, pub-2930805104418204, RESELLER, f08c47fec0942fa0 #GreeterAPL
-google.com, pub-4836542095728076, RESELLER, f08c47fec0942fa0 #Positive
-google.com, pub-6804276076764268, RESELLER, f08c47fec0942fa0
-google.com, pub-9966039342650298, RESELLER, f08c47fec0942fa0
-google.com, pub-9857612698505806, RESELLER, f08c47fec0942fa0
 copper6.com, 22676593736, RESELLER
 omgstudios.com, 22676593736, RESELLER
 appnexus.com, 16912, RESELLER, f5ab79cb980f11d1
@@ -210,6 +204,3 @@ triplelift.com, 9636, DIRECT, 6c33edb13117fd86
 appnexus.com, 8420, RESELLER, f5ab79cb980f11d1
 richaudience.com, 3b6nSszVxj, RESELLER
 adipolo.com, 22889856011, RESELLER
-
-
-

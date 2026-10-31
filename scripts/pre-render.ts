@@ -1046,6 +1046,12 @@ try {
 
   // Redirects for legacy Bordeaux URLs (clean ASCII format)
   createRedirectPage('blog/recrutement-services-techniques-medicaux-chu-bordeaux', 'recrutement-services-techniques-medicaux-chu-bordeaux');
+  createRedirectPage('gratification-stage-2026', 'gratification-stage-2026-france-montant');
+  createRedirectPage('trouver-emploi-sans-inscription', 'trouver-emploi-sans-inscription-sans-cv');
+  createRedirectPage('cdi-vs-cdd-que-choisir-france-2026', 'cdi-vs-cdd-que-choisir');
+  createRedirectPage('trouver-stage-ingenieur-france-2026', 'trouver-stage-ingenieur-france');
+  createRedirectPage('reussir-candidature-en-ligne-france-2026', 'reussir-candidature-en-ligne-modele-cv');
+  createRedirectPage('alternance-ile-de-france-secteur-tech-2026', 'alternance-ile-de-france-secteur-tech');
 
   // --- Process 5: Pre-render Blog index and individual blog articles ---
   BLOG_ARTICLES.forEach((art) => {

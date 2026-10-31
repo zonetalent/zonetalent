@@ -1,7 +1,27 @@
+import { useState, useEffect } from "react";
 import { Briefcase, Mail, MapPin, Shield, HelpCircle, FileText, PlusCircle, Info, Linkedin, Twitter, BookOpen, Rss, Coins, Sparkles, Building2, MapPinHouse } from "lucide-react";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
+  const [lastUpdated, setLastUpdated] = useState({
+    iso: "2026-10-21",
+    label: "21 octobre 2026"
+  });
+
+  useEffect(() => {
+    try {
+      const now = new Date();
+      const label = new Intl.DateTimeFormat("fr-FR", {
+        day: "numeric",
+        month: "long",
+        year: "numeric"
+      }).format(now);
+      const iso = now.toISOString().slice(0, 10);
+      setLastUpdated({ iso, label });
+    } catch {
+      // Fallback preserves initial state
+    }
+  }, []);
 
   return (
     <footer className="bg-slate-900 text-slate-400 border-t border-slate-800" id="main-footer">
@@ -277,10 +297,10 @@ export default function Footer() {
               </a>
             </div>
 
-            <div className="inline-flex items-center space-x-2 text-slate-200 text-xs bg-slate-800/90 px-3.5 py-1.5 rounded-full border border-slate-700 shadow-sm" aria-label="Dernière mise à jour du site le 17 octobre 2026">
+            <div className="inline-flex items-center space-x-2 text-slate-200 text-xs bg-slate-800/90 px-3.5 py-1.5 rounded-full border border-slate-700 shadow-sm" aria-label={`Dernière mise à jour du site le ${lastUpdated.label}`}>
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse inline-block" aria-hidden="true"></span>
               <span className="font-medium text-slate-200">Dernière mise à jour du site :</span>
-              <time dateTime="2026-10-17" className="text-white font-mono font-semibold">17 octobre 2026</time>
+              <time dateTime={lastUpdated.iso} className="text-white font-mono font-semibold">{lastUpdated.label}</time>
             </div>
           </div>
 

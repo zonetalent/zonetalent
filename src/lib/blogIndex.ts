@@ -17,6 +17,846 @@ export interface BlogMeta {
 
 export const BLOG_METAS: BlogMeta[] = [
   {
+    "id": "art-teletravail-france-2026-reglementation",
+    "slug": "teletravail-france-2026-reglementation",
+    "title": "Télétravail France 2026 réglementation : vos droits",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-31",
+    "readTime": "9 min",
+    "excerpt": "Télétravail France 2026 réglementation : droits, obligations, frais professionnels et forfait jours. Découvrez les règles applicables aux salariés et employeurs.",
+    "seoMetadata": {
+      "baliseTitle": "Télétravail France 2026 réglementation : vos droits",
+      "metaDescription": "Télétravail France 2026 réglementation : droits, obligations, frais professionnels et forfait jours. Découvrez les règles applicables aux salariés et employeurs.",
+      "urlSlug": "teletravail-france-2026-reglementation"
+    }
+  },
+  {
+    "id": "art-reconversion-professionnelle-2026-france",
+    "slug": "reconversion-professionnelle-2026-france",
+    "title": "Reconversion professionnelle 2026 France : métiers qui recrutent",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-31",
+    "readTime": "9 min",
+    "excerpt": "Reconversion professionnelle 2026 France : métiers qui recrutent, formations, CPF et aides disponibles pour changer de voie sans improviser.",
+    "seoMetadata": {
+      "baliseTitle": "Reconversion professionnelle 2026 France : métiers",
+      "metaDescription": "Reconversion professionnelle 2026 France : métiers qui recrutent, formations, CPF et aides disponibles pour changer de voie sans improviser.",
+      "urlSlug": "reconversion-professionnelle-2026-france"
+    }
+  },
+  {
+    "id": "art-entretien-embauche-distance-conseils",
+    "slug": "entretien-embauche-distance-conseils",
+    "title": "Entretien d'embauche à distance conseils : réussir en visio",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-31",
+    "readTime": "8 min",
+    "excerpt": "Entretien d'embauche à distance conseils : préparez votre visio, évitez les erreurs et présentez vos compétences pour convaincre le recruteur.",
+    "seoMetadata": {
+      "baliseTitle": "Entretien d'embauche à distance conseils : réussir en visio",
+      "metaDescription": "Entretien d'embauche à distance conseils : préparez votre visio, évitez les erreurs et présentez vos compétences pour convaincre le recruteur.",
+      "urlSlug": "entretien-embauche-distance-conseils"
+    }
+  },
+  {
+    "id": "art-assurance-chomage-droits-2026",
+    "slug": "assurance-chomage-droits-2026",
+    "title": "Assurance chômage droits 2026 : calcul et durée de l'ARE",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-31",
+    "readTime": "9 min",
+    "excerpt": "Assurance chômage droits 2026 : conditions d'accès, calcul de l'ARE, salaire journalier de référence et durée d'indemnisation expliqués clairement.",
+    "seoMetadata": {
+      "baliseTitle": "Assurance chômage droits 2026 : calcul et durée de l'ARE",
+      "metaDescription": "Assurance chômage droits 2026 : conditions d'accès, calcul de l'ARE, salaire journalier de référence et durée d'indemnisation expliqués clairement.",
+      "urlSlug": "assurance-chomage-droits-2026"
+    }
+  },
+  {
+    "id": "art-rh-recrutement-digital-tendances-2026",
+    "slug": "rh-recrutement-digital-tendances-2026",
+    "title": "RH recrutement digital tendances 2026 : les clés",
+    "category": "Employeur",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-31",
+    "readTime": "9 min",
+    "excerpt": "RH recrutement digital tendances 2026 : découvrez les ATS, l'IA, le recrutement sans CV et les compétences qui transforment les pratiques RH.",
+    "seoMetadata": {
+      "baliseTitle": "RH recrutement digital tendances 2026 : les clés",
+      "metaDescription": "RH recrutement digital tendances 2026 : découvrez les ATS, l'IA, le recrutement sans CV et les compétences qui transforment les pratiques RH.",
+      "urlSlug": "rh-recrutement-digital-tendances-2026"
+    }
+  },
+  {
+    "id": "art-cdi-vs-cdd-que-choisir",
+    "slug": "cdi-vs-cdd-que-choisir",
+    "title": "CDI vs CDD : que choisir en 2026 ? Droits et différences",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-31",
+    "readTime": "8 min",
+    "excerpt": "CDI ou CDD : découvrez les différences de droits, de durée et de protection pour faire le bon choix de contrat de travail en France en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "CDI vs CDD : que choisir en 2026 ? Droits et différences",
+      "metaDescription": "CDI ou CDD : découvrez les différences de droits, de durée et de protection pour faire le bon choix de contrat de travail en France en 2026.",
+      "urlSlug": "cdi-vs-cdd-que-choisir"
+    }
+  },
+  {
+    "id": "art-trouver-stage-ingenieur-france-2026",
+    "slug": "trouver-stage-ingenieur-france-2026",
+    "title": "Trouver un stage ingénieur en France en 2026 : guide complet",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-31",
+    "readTime": "8 min",
+    "excerpt": "Découvrez comment trouver un stage de fin d'études ingénieur en France en 2026 : plateformes, rémunération, astuces de candidature et secteurs qui recrutent.",
+    "seoMetadata": {
+      "baliseTitle": "Trouver un stage ingénieur en France en 2026 : guide",
+      "metaDescription": "Découvrez comment trouver un stage de fin d'études ingénieur en France en 2026 : plateformes, rémunération, astuces de candidature et secteurs qui recrutent.",
+      "urlSlug": "trouver-stage-ingenieur-france-2026"
+    }
+  },
+  {
+    "id": "art-reussir-candidature-en-ligne-2026",
+    "slug": "reussir-candidature-en-ligne-2026",
+    "title": "Réussir sa candidature en ligne : le guide complet 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-31",
+    "readTime": "8 min",
+    "excerpt": "Candidature en ligne : créez un CV gratuit performant, rédigez des e-mails percutants et passez les filtres ATS pour décrocher un entretien en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Réussir sa candidature en ligne : le guide 2026",
+      "metaDescription": "Candidature en ligne : créez un CV gratuit performant, rédigez des e-mails percutants et passez les filtres ATS pour décrocher un entretien en 2026.",
+      "urlSlug": "reussir-candidature-en-ligne-2026"
+    }
+  },
+  {
+    "id": "art-emploi-finance-banque-paris-2026",
+    "slug": "emploi-finance-banque-paris-2026",
+    "title": "Emploi finance banque à Paris en 2026 : opportunités et salaires",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-31",
+    "readTime": "8 min",
+    "excerpt": "Découvrez le marché de l'emploi en finance et banque à Paris en 2026 : postes d'analyste crédit, salaires, entreprises qui recrutent et conseils pour postuler.",
+    "seoMetadata": {
+      "baliseTitle": "Emploi finance banque à Paris en 2026 : le guide",
+      "metaDescription": "Découvrez le marché de l'emploi en finance et banque à Paris en 2026 : postes d'analyste crédit, salaires, entreprises qui recrutent et conseils pour postuler.",
+      "urlSlug": "emploi-finance-banque-paris-2026"
+    }
+  },
+  {
+    "id": "art-alternance-ile-de-france-secteur-tech-2026",
+    "slug": "alternance-ile-de-france-secteur-tech-2026",
+    "title": "Alternance en Île-de-France dans la tech en 2026 : le guide complet",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-31",
+    "readTime": "8 min",
+    "excerpt": "Découvrez les opportunités d'alternance dans la tech en Île-de-France en 2026 : data analyst, développement, cybersécurité, salaires et conseils pour trouver votre contrat.",
+    "seoMetadata": {
+      "baliseTitle": "Alternance en Île-de-France dans la tech en 2026",
+      "metaDescription": "Découvrez les opportunités d'alternance dans la tech en Île-de-France en 2026 : data analyst, développement, cybersécurité, salaires et conseils pour trouver votre contrat.",
+      "urlSlug": "alternance-ile-de-france-secteur-tech-2026"
+    }
+  },
+  {
+    "id": "art-portage-salarial-fonctionnement-france",
+    "slug": "portage-salarial-fonctionnement-france",
+    "title": "Portage salarial : fonctionnement en France en 2026",
+    "category": "Freelance",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "8 min",
+    "excerpt": "Portage salarial : fonctionnement en France, avantages, frais et salaire. Découvrez comment devenir freelance tout en bénéficiant du statut salarié.",
+    "seoMetadata": {
+      "baliseTitle": "Portage salarial : fonctionnement en France en 2026",
+      "metaDescription": "Portage salarial : fonctionnement en France, avantages, frais et salaire. Découvrez comment devenir freelance tout en bénéficiant du statut salarié.",
+      "urlSlug": "portage-salarial-fonctionnement-france"
+    }
+  },
+  {
+    "id": "art-freelance-vs-salarie-france-2026",
+    "slug": "freelance-vs-salarie-france-2026",
+    "title": "Freelance vs salarié en France en 2026 : comparatif",
+    "category": "Freelance",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "8 min",
+    "excerpt": "Freelance vs salarié en France en 2026 : comparez revenus, liberté, sécurité et protection sociale pour choisir le statut adapté à votre carrière.",
+    "seoMetadata": {
+      "baliseTitle": "Freelance vs salarié en France en 2026 : comparatif",
+      "metaDescription": "Freelance vs salarié en France en 2026 : comparez revenus, liberté, sécurité et protection sociale pour choisir le statut adapté à votre carrière.",
+      "urlSlug": "freelance-vs-salarie-france-2026"
+    }
+  },
+  {
+    "id": "art-emploi-senior-plus-de-50-ans-france",
+    "slug": "emploi-senior-plus-de-50-ans-france",
+    "title": "Emploi senior plus de 50 ans en France : guide 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "8 min",
+    "excerpt": "Emploi senior de plus de 50 ans en France : découvrez les conseils CV, les aides à l'embauche et les solutions pour retrouver un emploi en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Emploi senior plus de 50 ans en France : guide 2026",
+      "metaDescription": "Emploi senior de plus de 50 ans en France : découvrez les conseils CV, les aides à l'embauche et les solutions pour retrouver un emploi en 2026.",
+      "urlSlug": "emploi-senior-plus-de-50-ans-france"
+    }
+  },
+  {
+    "id": "art-negocier-salaire-entretien-embauche",
+    "slug": "negocier-salaire-entretien-embauche",
+    "title": "Négocier son salaire en entretien d'embauche : guide",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "7 min",
+    "excerpt": "Apprenez à négocier votre salaire en entretien d'embauche en 2026 : arguments, fourchette salariale et conseils pour un premier emploi.",
+    "seoMetadata": {
+      "baliseTitle": "Négocier son salaire en entretien d'embauche : guide",
+      "metaDescription": "Apprenez à négocier votre salaire en entretien d'embauche en 2026 : arguments, fourchette salariale et conseils pour un premier emploi.",
+      "urlSlug": "negocier-salaire-entretien-embauche"
+    }
+  },
+  {
+    "id": "art-conges-payes-rtt-droits-salarie-2026",
+    "slug": "conges-payes-rtt-droits-salarie-2026",
+    "title": "Congés payés et RTT : droits du salarié en 2026",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "8 min",
+    "excerpt": "Congés payés et RTT : découvrez vos droits en 2026, le calcul des jours acquis et le solde de tout compte avec les congés non pris.",
+    "seoMetadata": {
+      "baliseTitle": "Congés payés et RTT : droits du salarié en 2026",
+      "metaDescription": "Congés payés et RTT : découvrez vos droits en 2026, le calcul des jours acquis et le solde de tout compte avec les congés non pris.",
+      "urlSlug": "conges-payes-rtt-droits-salarie-2026"
+    }
+  },
+  {
+    "id": "art-teletravail-france-2026-reglementation-indemnite",
+    "slug": "teletravail-france-2026-reglementation-indemnite",
+    "title": "Télétravail en France : la réglementation et l’indemnité en 2026",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "7 min",
+    "excerpt": "Découvrez la réglementation du télétravail en France en 2026 et les nouveaux barèmes de l’indemnité télétravail. Plafonds, exonérations et bonnes pratiques pour employeurs et salariés.",
+    "seoMetadata": {
+      "baliseTitle": "Télétravail en France : réglementation et indemnité 2026",
+      "metaDescription": "Découvrez la réglementation du télétravail en France en 2026 et les nouveaux barèmes de l’indemnité télétravail. Plafonds, exonérations et bonnes pratiques employeurs/salariés.",
+      "urlSlug": "teletravail-france-2026-reglementation-indemnite"
+    }
+  },
+  {
+    "id": "art-reconversion-professionnelle-2026-france-cpf-dispositifs",
+    "slug": "reconversion-professionnelle-2026-france-cpf-dispositifs",
+    "title": "Reconversion professionnelle en 2026 : le guide complet du CPF et des nouveaux dispositifs",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "8 min",
+    "excerpt": "Tout savoir sur la reconversion professionnelle en France en 2026 : nouveau dispositif « période de reconversion », mobilisation du CPF, financements et démarches. Le guide pour réussir son projet.",
+    "seoMetadata": {
+      "baliseTitle": "Reconversion professionnelle 2026 : guide CPF et dispositifs",
+      "metaDescription": "Tout savoir sur la reconversion professionnelle en France en 2026 : nouveau dispositif « période de reconversion », mobilisation du CPF, financements et démarches.",
+      "urlSlug": "reconversion-professionnelle-2026-france-cpf-dispositifs"
+    }
+  },
+  {
+    "id": "art-entretien-embauche-distance-conseils-tenue-visio",
+    "slug": "entretien-embauche-distance-conseils-tenue-visio",
+    "title": "Entretien d’embauche à distance : conseils et tenue pour réussir en visioconférence",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "7 min",
+    "excerpt": "Réussissez votre entretien d’embauche à distance grâce à nos conseils pratiques. Tenue pour un entretien en visioconférence, préparation technique et posture : le guide complet.",
+    "seoMetadata": {
+      "baliseTitle": "Entretien d'embauche à distance : conseils et tenue visio",
+      "metaDescription": "Réussissez votre entretien d’embauche à distance grâce à nos conseils pratiques. Tenue pour un entretien en visioconférence, préparation technique et posture : le guide.",
+      "urlSlug": "entretien-embauche-distance-conseils-tenue-visio"
+    }
+  },
+  {
+    "id": "art-assurance-chomage-droits-2026-demission-legitime",
+    "slug": "assurance-chomage-droits-2026-demission-legitime",
+    "title": "Assurance chômage et démission légitime en 2026 : quels sont vos droits ?",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "8 min",
+    "excerpt": "Quels sont vos droits à l’assurance chômage en 2026 après une démission ? Découvrez les 17 cas de démission légitime, les conditions d’affiliation et les démarches auprès de France Travail.",
+    "seoMetadata": {
+      "baliseTitle": "Assurance chômage et démission légitime en 2026 : droits ARE",
+      "metaDescription": "Quels sont vos droits à l’assurance chômage en 2026 après une démission ? Découvrez les 17 cas de démission légitime, les conditions d’affiliation et démarches.",
+      "urlSlug": "assurance-chomage-droits-2026-demission-legitime"
+    }
+  },
+  {
+    "id": "art-rh-recrutement-digital-tendances-2026-marque-employeur-ia",
+    "slug": "rh-recrutement-digital-tendances-2026-marque-employeur-ia",
+    "title": "Tendances RH et recrutement digital en 2026 : la marque employeur à l’ère de l’IA",
+    "category": "Employeur",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "8 min",
+    "excerpt": "Découvrez les tendances RH et recrutement digital en 2026 : IA, marque employeur stratégie 2026, personnalisation et expérience candidat. Les clés pour attirer les talents autrement.",
+    "seoMetadata": {
+      "baliseTitle": "Tendances RH et recrutement digital 2026 : marque employeur & IA",
+      "metaDescription": "Découvrez les tendances RH et recrutement digital en 2026 : IA, marque employeur stratégie 2026, personnalisation et expérience candidat. Les clés pour attirer les talents.",
+      "urlSlug": "rh-recrutement-digital-tendances-2026-marque-employeur-ia"
+    }
+  },
+  {
+    "id": "art-cdi-vs-cdd-que-choisir-guide",
+    "slug": "cdi-vs-cdd-que-choisir-guide",
+    "title": "Cdi vs cdd que choisir : Le guide pour faire le bon choix",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "7 min",
+    "excerpt": "Vous hésitez sur le type de contrat pour votre prochain emploi ? Découvrez notre guide pratique pour savoir : cdi ou cdd lequel choisir selon votre profil.",
+    "seoMetadata": {
+      "baliseTitle": "Cdi vs cdd que choisir : Le guide pour faire le bon choix",
+      "metaDescription": "Vous hésitez sur le type de contrat pour votre prochain emploi ? Découvrez notre guide pratique pour savoir : cdi ou cdd lequel choisir selon votre profil.",
+      "urlSlug": "cdi-vs-cdd-que-choisir-guide"
+    }
+  },
+  {
+    "id": "art-trouver-stage-ingenieur-france",
+    "slug": "trouver-stage-ingenieur-france",
+    "title": "Trouver stage ingénieur france : Opportunités et Conseils",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "8 min",
+    "excerpt": "Découvrez comment trouver stage ingénieur france facilement. Focus sur les meilleures opportunités pour décrocher un stage ingénieur informatique france.",
+    "seoMetadata": {
+      "baliseTitle": "Trouver stage ingénieur france : Opportunités et Conseils",
+      "metaDescription": "Découvrez comment trouver stage ingénieur france facilement. Focus sur les meilleures opportunités pour décrocher un stage ingénieur informatique france.",
+      "urlSlug": "trouver-stage-ingenieur-france"
+    }
+  },
+  {
+    "id": "art-reussir-candidature-en-ligne-modele-cv",
+    "slug": "reussir-candidature-en-ligne-modele-cv",
+    "title": "Réussir sa candidature en ligne (Modèle CV 2026 Gratuit Inclus)",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "7 min",
+    "excerpt": "Maximisez vos chances d'embauche ! Suivez nos étapes pour réussir votre candidature en ligne et téléchargez notre modèle cv 2026 gratuit adapté aux ATS.",
+    "seoMetadata": {
+      "baliseTitle": "Réussir sa candidature en ligne (Modèle CV 2026 Gratuit Inclus)",
+      "metaDescription": "Maximisez vos chances d'embauche ! Suivez nos étapes pour réussir votre candidature en ligne et téléchargez notre modèle cv 2026 gratuit adapté aux ATS.",
+      "urlSlug": "reussir-candidature-en-ligne-modele-cv"
+    }
+  },
+  {
+    "id": "art-emploi-finance-banque-paris-2026-marche-offres",
+    "slug": "emploi-finance-banque-paris-2026-marche-offres",
+    "title": "Emploi finance banque paris 2026 : Le marché et les offres",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "8 min",
+    "excerpt": "Panorama complet du marché de l'emploi finance banque paris 2026. Découvrez les métiers porteurs, les salaires et comment postuler en banque d'investissement.",
+    "seoMetadata": {
+      "baliseTitle": "Emploi finance banque paris 2026 : Le marché et les offres",
+      "metaDescription": "Panorama complet du marché de l'emploi finance banque paris 2026. Découvrez les métiers porteurs, les salaires et comment postuler en banque d'investissement.",
+      "urlSlug": "emploi-finance-banque-paris-2026-marche-offres"
+    }
+  },
+  {
+    "id": "art-alternance-ile-de-france-secteur-tech",
+    "slug": "alternance-ile-de-france-secteur-tech",
+    "title": "Alternance ile-de-france secteur tech : Trouver son entreprise",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "7 min",
+    "excerpt": "Trouvez votre alternance ile-de-france secteur tech en 2026. Guide pratique, entreprises qui recrutent et focus sur l'alternance cybersécurité paris.",
+    "seoMetadata": {
+      "baliseTitle": "Alternance ile-de-france secteur tech : Trouver son entreprise",
+      "metaDescription": "Trouvez votre alternance ile-de-france secteur tech en 2026. Guide pratique, entreprises qui recrutent et focus sur l'alternance cybersécurité paris.",
+      "urlSlug": "alternance-ile-de-france-secteur-tech"
+    }
+  },
+  {
+    "id": "art-gratification-stage-2026-france-montant",
+    "slug": "gratification-stage-2026-france-montant",
+    "title": "Gratification de stage 2026 en France : montant et calcul",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "7 min",
+    "excerpt": "Gratification de stage 2026 en France : montant minimum de 4,50 €/h, calcul précis, seuil des 2 mois et exonération fiscale et sociale complète.",
+    "seoMetadata": {
+      "baliseTitle": "Gratification de stage 2026 en France : montant et calcul",
+      "metaDescription": "Gratification de stage 2026 en France : montant minimum de 4,50 €/h, calcul précis, seuil des 2 mois et exonération fiscale et sociale complète.",
+      "urlSlug": "gratification-stage-2026-france-montant"
+    }
+  },
+  {
+    "id": "art-alternance-apprentissage-vs-professionnalisation-2026",
+    "slug": "alternance-apprentissage-vs-professionnalisation-2026",
+    "title": "Apprentissage vs professionnalisation en 2026 : contrat et salaire",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "7 min",
+    "excerpt": "Alternance apprentissage vs professionnalisation en 2026 : comparez les différences juridiques, l'âge, les diplômes et la grille des salaires basée sur le SMIC 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Apprentissage vs professionnalisation en 2026 : contrat et salaire",
+      "metaDescription": "Alternance apprentissage vs professionnalisation en 2026 : comparez les différences juridiques, l'âge, les diplômes et la grille des salaires basée sur le SMIC 2026.",
+      "urlSlug": "alternance-apprentissage-vs-professionnalisation-2026"
+    }
+  },
+  {
+    "id": "art-trouver-emploi-sans-inscription-sans-cv",
+    "slug": "trouver-emploi-sans-inscription-sans-cv",
+    "title": "Trouver un emploi sans inscription : les outils gratuits en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "7 min",
+    "excerpt": "Trouver un emploi sans inscription : explorez les outils gratuits, l'Emploi Store de France Travail, La Bonne Boîte et les recrutements sans CV en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Trouver un emploi sans inscription : les outils gratuits en 2026",
+      "metaDescription": "Trouver un emploi sans inscription : explorez les outils gratuits, l'Emploi Store de France Travail, La Bonne Boîte et les recrutements sans CV en 2026.",
+      "urlSlug": "trouver-emploi-sans-inscription-sans-cv"
+    }
+  },
+  {
+    "id": "art-salaires-cadres-finance-paris-2026",
+    "slug": "salaires-cadres-finance-paris-2026",
+    "title": "Salaires cadres finance à Paris en 2026 : la grille complète",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "8 min",
+    "excerpt": "Salaires des cadres en finance à Paris en 2026 : grille complète par métier et séniorité, contrôleur de gestion, DAF, CFO et VP Finance.",
+    "seoMetadata": {
+      "baliseTitle": "Salaires cadres finance à Paris en 2026 : la grille complète",
+      "metaDescription": "Salaires des cadres en finance à Paris en 2026 : grille complète par métier et séniorité, contrôleur de gestion, DAF, CFO et VP Finance.",
+      "urlSlug": "salaires-cadres-finance-paris-2026"
+    }
+  },
+  {
+    "id": "art-meilleures-plateformes-emploi-france-2026",
+    "slug": "meilleures-plateformes-emploi-france-2026",
+    "title": "Meilleures plateformes d'emploi en France en 2026 : comparatif",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-21",
+    "readTime": "8 min",
+    "excerpt": "Meilleures plateformes d'emploi en France en 2026 : comparatif complet entre France Travail, Indeed, APEC, Welcome to the Jungle et LinkedIn.",
+    "seoMetadata": {
+      "baliseTitle": "Meilleures plateformes d'emploi en France en 2026 : comparatif",
+      "metaDescription": "Meilleures plateformes d'emploi en France en 2026 : comparatif complet entre France Travail, Indeed, APEC, Welcome to the Jungle et LinkedIn.",
+      "urlSlug": "meilleures-plateformes-emploi-france-2026"
+    }
+  },
+  {
+    "id": "art-30-fiches-modeles-stage-pfe-pfa-alternance-france-2026",
+    "slug": "30-fiches-modeles-stage-pfe-pfa-alternance-france-2026",
+    "title": "30 Fiches Modèles : Stage PFE, PFA et Alternance en France en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-20",
+    "readTime": "14 min",
+    "excerpt": "Guide pratique et 30 fiches modèles de stage PFE, PFA et alternance en France en 2026 : missions types, compétences attendues, gratifications et analyse de l'enquête BMO France Travail.",
+    "seoMetadata": {
+      "baliseTitle": "30 Modèles de Stage PFE, PFA et Alternance 2026 | Guide ZoneTalent",
+      "metaDescription": "Découvrez 30 fiches modèles pour votre stage PFE, stage PFA ou alternance en France en 2026 : salaires, gratifications légales, secteurs clés et chiffres BMO.",
+      "urlSlug": "30-fiches-modeles-stage-pfe-pfa-alternance-france-2026"
+    }
+  },
+  {
+    "id": "art-30-offres-emploi-france-octobre-2026-secteurs-chiffres-cles",
+    "slug": "30-offres-emploi-france-octobre-2026-secteurs-chiffres-cles",
+    "title": "30 Offres d'Emploi en France en Octobre 2026 : Panorama et Chiffres Clés",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-19",
+    "readTime": "12 min",
+    "excerpt": "Panorama complet de 30 offres d'emploi en France en octobre 2026 dans 30 secteurs d'activité : salaires, contrats, employeurs et analyse approfondie des chiffres clés Insee et Dares.",
+    "seoMetadata": {
+      "baliseTitle": "30 Offres d'Emploi France Octobre 2026 : Panorama & Chiffres Clés",
+      "metaDescription": "Découvrez 30 offres d'emploi en France pour octobre 2026 dans 30 secteurs d'activité : salaires, employeurs, contrats, chiffres clés Insee et Dares.",
+      "urlSlug": "30-offres-emploi-france-octobre-2026-secteurs-chiffres-cles"
+    }
+  },
+  {
+    "id": "art-portage-salarial-fonctionnement-salaire-net-2026",
+    "slug": "portage-salarial-fonctionnement-salaire-net",
+    "title": "Portage salarial : fonctionnement et salaire net 2026",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-19",
+    "readTime": "7 min",
+    "excerpt": "Découvrez le fonctionnement du portage salarial en France : frais de gestion, charges patronales et salariales, et calcul du salaire net en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Portage salarial : fonctionnement et salaire net 2026",
+      "metaDescription": "Découvrez le fonctionnement du portage salarial en France : frais de gestion, charges patronales et salariales, et calcul du salaire net en 2026.",
+      "urlSlug": "portage-salarial-fonctionnement-salaire-net"
+    }
+  },
+  {
+    "id": "art-cdi-vs-cdd-avantages-differences-france-2026",
+    "slug": "cdi-vs-cdd-avantages-differences-france-2026",
+    "title": "CDI vs CDD : Avantages et Différences en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-18",
+    "readTime": "8 min",
+    "excerpt": "CDI vs CDD : quels avantages choisir en France en 2026 ? Salaire, droits, prime précarité, accès crédit : comparatif complet pour choisir le bon contrat. Guide pratique ZoneTalent.",
+    "seoMetadata": {
+      "baliseTitle": "CDI vs CDD : Avantages et Différences en 2026",
+      "metaDescription": "CDI vs CDD : quels avantages choisir en France en 2026 ? Salaire, droits, prime précarité, accès crédit : comparatif complet pour choisir le bon contrat. Guide pratique ZoneTalent.",
+      "urlSlug": "cdi-vs-cdd-avantages-differences-france-2026"
+    }
+  },
+  {
+    "id": "art-trouver-stage-bac5-paris-ingenieur-france-2026",
+    "slug": "trouver-stage-bac5-paris-ingenieur-france-2026",
+    "title": "Trouver un Stage Bac+5 à Paris : Guide Ingénieur 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-18",
+    "readTime": "9 min",
+    "excerpt": "Trouver un stage ingénieur bac+5 à Paris en 2026 : meilleures offres, calendrier, plateformes et astuces pour décrocher votre PFE dans les grandes entreprises parisiennes. Guide ZoneTalent.",
+    "seoMetadata": {
+      "baliseTitle": "Trouver un Stage Bac+5 à Paris : Guide Ingénieur 2026",
+      "metaDescription": "Trouver un stage ingénieur bac+5 à Paris en 2026 : meilleures offres, calendrier, plateformes et astuces pour décrocher votre PFE dans les grandes entreprises parisiennes. Guide ZoneTalent.",
+      "urlSlug": "trouver-stage-bac5-paris-ingenieur-france-2026"
+    }
+  },
+  {
+    "id": "art-reussir-candidature-en-ligne-lettre-motivation-2026",
+    "slug": "reussir-candidature-en-ligne-lettre-motivation-2026",
+    "title": "Réussir sa Candidature en Ligne : Guide 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-18",
+    "readTime": "8 min",
+    "excerpt": "Réussir sa candidature en ligne en 2026 : lettre de motivation efficace, CV optimisé ATS, profil LinkedIn et stratégie digitale. Tout pour décrocher plus d'entretiens en France. Guide ZoneTalent.",
+    "seoMetadata": {
+      "baliseTitle": "Réussir sa Candidature en Ligne : Guide 2026",
+      "metaDescription": "Réussir sa candidature en ligne en 2026 : lettre de motivation efficace, CV optimisé ATS, profil LinkedIn et stratégie digitale. Tout pour décrocher plus d'entretiens en France. Guide ZoneTalent.",
+      "urlSlug": "reussir-candidature-en-ligne-lettre-motivation-2026"
+    }
+  },
+  {
+    "id": "art-emploi-finance-banque-paris-recrutement-2026",
+    "slug": "emploi-finance-banque-paris-recrutement-2026",
+    "title": "Emploi Finance Banque Paris : Recrutement 2026 Complet",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-18",
+    "readTime": "9 min",
+    "excerpt": "Emploi finance banque Paris 2026 : offres CDI, salaires, recrutements BNP Société Générale AXA. Guide complet du marché financier parisien en 2026. Trouvez votre poste avec ZoneTalent.",
+    "seoMetadata": {
+      "baliseTitle": "Emploi Finance Banque Paris : Recrutement 2026 Complet",
+      "metaDescription": "Emploi finance banque Paris 2026 : offres CDI, salaires, recrutements BNP Société Générale AXA. Guide complet du marché financier parisien en 2026. Trouvez votre poste avec ZoneTalent.",
+      "urlSlug": "emploi-finance-banque-paris-recrutement-2026"
+    }
+  },
+  {
+    "id": "art-alternance-ile-de-france-tech-contrat-professionnalisation-2026",
+    "slug": "alternance-ile-de-france-tech-contrat-professionnalisation-2026",
+    "title": "Alternance Tech Île-de-France : Contrat Pro 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-18",
+    "readTime": "9 min",
+    "excerpt": "Alternance et contrat de professionnalisation tech en Île-de-France 2026. Développeur data cybersécurité IA : offres, salaires et stratégies pour décrocher votre contrat. Guide ZoneTalent.",
+    "seoMetadata": {
+      "baliseTitle": "Alternance Tech Île-de-France : Contrat Pro 2026",
+      "metaDescription": "Alternance et contrat de professionnalisation tech en Île-de-France 2026. Développeur data cybersécurité IA : offres, salaires et stratégies pour décrocher votre contrat. Guide ZoneTalent.",
+      "urlSlug": "alternance-ile-de-france-tech-contrat-professionnalisation-2026"
+    }
+  },
+  {
+    "id": "art-teletravail-france-2026-reglementation-guide",
+    "slug": "teletravail-france-2026-reglementation-guide",
+    "title": "Télétravail France 2026 réglementation : guide",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-18",
+    "readTime": "8 min",
+    "excerpt": "Télétravail France 2026 réglementation : découvrez vos droits, les règles applicables, la charte télétravail entreprise et les obligations de l’employeur.",
+    "seoMetadata": {
+      "baliseTitle": "Télétravail France 2026 réglementation : guide",
+      "metaDescription": "Télétravail France 2026 réglementation : découvrez vos droits, les règles applicables, la charte télétravail entreprise et les obligations de l’employeur.",
+      "urlSlug": "teletravail-france-2026-reglementation-guide"
+    }
+  },
+  {
+    "id": "art-reconversion-professionnelle-2026-france-guide",
+    "slug": "reconversion-professionnelle-2026-france-guide",
+    "title": "Reconversion professionnelle 2026 France : guide",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-18",
+    "readTime": "9 min",
+    "excerpt": "Reconversion professionnelle 2026 France : découvrez les étapes, le bilan de compétences 2026, les formations possibles et les solutions de financement.",
+    "seoMetadata": {
+      "baliseTitle": "Reconversion professionnelle 2026 France : guide",
+      "metaDescription": "Reconversion professionnelle 2026 France : découvrez les étapes, le bilan de compétences 2026, les formations possibles et les solutions de financement.",
+      "urlSlug": "reconversion-professionnelle-2026-france-guide"
+    }
+  },
+  {
+    "id": "art-entretien-embauche-distance-conseils-2026",
+    "slug": "entretien-embauche-distance-conseils-2026",
+    "title": "Entretien d'embauche à distance : conseils 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-18",
+    "readTime": "8 min",
+    "excerpt": "Entretien d'embauche à distance : conseils pour réussir votre visioconférence, répondre aux questions entretien embauche 2026 et convaincre le recruteur.",
+    "seoMetadata": {
+      "baliseTitle": "Entretien d'embauche à distance : conseils 2026",
+      "metaDescription": "Entretien d'embauche à distance : conseils pour réussir votre visioconférence, répondre aux questions entretien embauche 2026 et convaincre le recruteur.",
+      "urlSlug": "entretien-embauche-distance-conseils-2026"
+    }
+  },
+  {
+    "id": "art-assurance-chomage-droits-2026-duree-conditions",
+    "slug": "assurance-chomage-droits-2026-duree-conditions",
+    "title": "Assurance chômage droits 2026 : durée et conditions",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-18",
+    "readTime": "9 min",
+    "excerpt": "Assurance chômage droits 2026 : découvrez les conditions d'accès à l'ARE, la durée indemnisation Pôle emploi, les démarches et les changements applicables.",
+    "seoMetadata": {
+      "baliseTitle": "Assurance chômage droits 2026 : durée et conditions",
+      "metaDescription": "Assurance chômage droits 2026 : découvrez les conditions d'accès à l'ARE, la durée indemnisation Pôle emploi, les démarches et les changements applicables.",
+      "urlSlug": "assurance-chomage-droits-2026-duree-conditions"
+    }
+  },
+  {
+    "id": "art-rh-recrutement-digital-tendances-2026-guide-ats",
+    "slug": "rh-recrutement-digital-tendances-2026-guide-ats",
+    "title": "RH recrutement digital tendances 2026 : guide ATS",
+    "category": "Employeur",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-18",
+    "readTime": "9 min",
+    "excerpt": "RH recrutement digital tendances 2026 : découvrez les outils ATS recrutement France, l'intelligence artificielle, l'automatisation et les bonnes pratiques RH.",
+    "seoMetadata": {
+      "baliseTitle": "RH recrutement digital tendances 2026 : guide ATS",
+      "metaDescription": "RH recrutement digital tendances 2026 : découvrez les outils ATS recrutement France, l'intelligence artificielle, l'automatisation et les bonnes pratiques RH.",
+      "urlSlug": "rh-recrutement-digital-tendances-2026-guide-ats"
+    }
+  },
+  {
+    "id": "art-job-etudiant-lille",
+    "slug": "job-etudiant-lille",
+    "title": "Job étudiant Lille 2026 : offres, Crous et conseils",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-17",
+    "readTime": "9 min",
+    "excerpt": "Crous, universités, restauration, commerce : découvrez les canaux efficaces pour décrocher un job étudiant à Lille en 2026 et les erreurs à éviter.",
+    "seoMetadata": {
+      "baliseTitle": "Job étudiant Lille 2026 : offres, Crous et conseils",
+      "metaDescription": "Trouver un job étudiant à Lille en 2026 : offres Crous, contrats universitaires, secteurs qui recrutent et conseils pour concilier études et travail.",
+      "urlSlug": "job-etudiant-lille"
+    }
+  },
+  {
+    "id": "art-job-etudiant-lyon",
+    "slug": "job-etudiant-lyon",
+    "title": "Job étudiant Lyon 2026 : contrats, offres et conseils",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-17",
+    "readTime": "9 min",
+    "excerpt": "Lyon 1, Primark, Accor : découvrez les canaux efficaces pour décrocher un job étudiant à Lyon et les secteurs qui recrutent en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Job étudiant Lyon 2026 : contrats, offres et conseils",
+      "metaDescription": "Trouver un job étudiant à Lyon en 2026 : contrats universitaires, offres en commerce et hôtellerie, conseils CV et pistes pour concilier études et travail.",
+      "urlSlug": "job-etudiant-lyon"
+    }
+  },
+  {
+    "id": "art-job-etudiant-bordeaux",
+    "slug": "job-etudiant-bordeaux",
+    "title": "Job étudiant Bordeaux 2026 : offres et conseils pratiques",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-17",
+    "readTime": "9 min",
+    "excerpt": "Bibliothèques, service culture, marketing terrain : découvrez les contrats étudiants accessibles à Bordeaux et la méthode pour les décrocher.",
+    "seoMetadata": {
+      "baliseTitle": "Job étudiant Bordeaux 2026 : offres et conseils pratiques",
+      "metaDescription": "Trouver un job étudiant à Bordeaux en 2026 : recrutements Université Bordeaux Montaigne, Red Bull, Crous et secteurs porteurs. Guide complet.",
+      "urlSlug": "job-etudiant-bordeaux"
+    }
+  },
+  {
+    "id": "art-job-etudiant-montpellier",
+    "slug": "job-etudiant-montpellier",
+    "title": "Job étudiant Montpellier 2026 : offres et pistes concrètes",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-17",
+    "readTime": "9 min",
+    "excerpt": "Contrats CDD universitaires, CDI temps partiel chez IKEA, postes d’ambassadeurs : le panorama des jobs étudiants à Montpellier en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Job étudiant Montpellier 2026 : offres et pistes concrètes",
+      "metaDescription": "Trouver un job étudiant à Montpellier en 2026 : contrats Université Paul-Valéry, IKEA, ambassadeurs et secteurs qui recrutent. Conseils pratiques.",
+      "urlSlug": "job-etudiant-montpellier"
+    }
+  },
+  {
+    "id": "art-job-etudiant-strasbourg",
+    "slug": "job-etudiant-strasbourg",
+    "title": "Job étudiant Strasbourg 2026 : BNP, IKEA et conseils",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-17",
+    "readTime": "9 min",
+    "excerpt": "De l’auxiliaire de vacances chez BNP Paribas aux vacations en bibliothèque universitaire, découvrez les jobs étudiants accessibles à Strasbourg.",
+    "seoMetadata": {
+      "baliseTitle": "Job étudiant Strasbourg 2026 : BNP, IKEA et conseils",
+      "metaDescription": "Trouver un job étudiant à Strasbourg en 2026 : auxiliaire de vacances BNP Paribas, job dating IKEA, vacations en bibliothèque et conseils CV.",
+      "urlSlug": "job-etudiant-strasbourg"
+    }
+  },
+  {
+    "id": "art-job-etudiant-sur-bordeaux",
+    "slug": "job-etudiant-sur-bordeaux",
+    "title": "Job étudiant sur Bordeaux : le guide 2026 pour réussir",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-17",
+    "readTime": "9 min",
+    "excerpt": "Vous cherchez un job étudiant sur Bordeaux ? Découvrez les contrats universitaires, les missions Crous et les astuces pour concilier travail et études.",
+    "seoMetadata": {
+      "baliseTitle": "Job étudiant sur Bordeaux : le guide 2026 pour réussir",
+      "metaDescription": "Job étudiant sur Bordeaux en 2026 : contrats Université Bordeaux Montaigne, Crous, secteurs porteurs et conseils pour décrocher un emploi compatible.",
+      "urlSlug": "job-etudiant-sur-bordeaux"
+    }
+  },
+  {
+    "id": "art-job-etudiant-sur-montpellier",
+    "slug": "job-etudiant-sur-montpellier",
+    "title": "Job étudiant sur Montpellier : le guide complet 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-17",
+    "readTime": "9 min",
+    "excerpt": "Contrats CDD, CDI temps partiel, ambassadeurs : le panorama des jobs étudiants sur Montpellier et les canaux à activer en priorité.",
+    "seoMetadata": {
+      "baliseTitle": "Job étudiant sur Montpellier : le guide complet 2026",
+      "metaDescription": "Job étudiant sur Montpellier en 2026 : contrats Université Paul-Valéry, IKEA, missions d’ambassadeurs et conseils pour trouver un emploi compatible.",
+      "urlSlug": "job-etudiant-sur-montpellier"
+    }
+  },
+  {
+    "id": "art-job-etudiant-a-paris",
+    "slug": "job-etudiant-a-paris",
+    "title": "Job étudiant à Paris 2026 : offres, secteurs et conseils",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-17",
+    "readTime": "9 min",
+    "excerpt": "Du fast-food à la garde d’enfants en passant par la livraison à vélo, découvrez les jobs étudiants accessibles à Paris et les astuces pour postuler efficacement.",
+    "seoMetadata": {
+      "baliseTitle": "Job étudiant à Paris 2026 : offres, secteurs et conseils",
+      "metaDescription": "Trouver un job étudiant à Paris en 2026 : offres McDonald’s, garde d’enfants, livraison à vélo, animation et conseils pour se démarquer.",
+      "urlSlug": "job-etudiant-a-paris"
+    }
+  },
+  {
+    "id": "art-cv-job-etudiant",
+    "slug": "cv-job-etudiant",
+    "title": "CV job étudiant : modèle et conseils pour 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-17",
+    "readTime": "9 min",
+    "excerpt": "Un CV job étudiant doit tenir sur une page, mettre en avant vos disponibilités et vos compétences transférables. Voici la méthode complète, avec les erreurs à éviter.",
+    "seoMetadata": {
+      "baliseTitle": "CV job étudiant : modèle et conseils pour 2026",
+      "metaDescription": "Créer un CV job étudiant efficace en 2026 : structure, compétences à valoriser, erreurs à éviter et modèle adapté aux étudiants sans expérience.",
+      "urlSlug": "cv-job-etudiant"
+    }
+  },
+  {
+    "id": "art-job-etudiant-grenoble",
+    "slug": "job-etudiant-grenoble",
+    "title": "Job étudiant Grenoble 2026 : UGA, Lidl et conseils",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-17",
+    "readTime": "9 min",
+    "excerpt": "Contrats culturels à l’UGA, CDI étudiant chez Lidl, tutorat : découvrez les opportunités de job étudiant à Grenoble et la méthode pour les décrocher.",
+    "seoMetadata": {
+      "baliseTitle": "Job étudiant Grenoble 2026 : UGA, Lidl et conseils",
+      "metaDescription": "Trouver un job étudiant à Grenoble en 2026 : contrats UGA, offres Lidl, tutorat périscolaire et conseils pour concilier études et travail.",
+      "urlSlug": "job-etudiant-grenoble"
+    }
+  },
+  {
+    "id": "art-ats-recrutement-definition-2026",
+    "slug": "ats-recrutement-definition-2026",
+    "title": "ATS Recrutement : Définition Complète 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-17",
+    "readTime": "10 min",
+    "excerpt": "ATS recrutement définition complète en 2026 : qu'est-ce qu'un Applicant Tracking System, comment ça fonctionne et comment optimiser votre CV pour passer les filtres. Guide ZoneTalent.",
+    "seoMetadata": {
+      "baliseTitle": "ATS Recrutement : Définition Complète 2026",
+      "metaDescription": "ATS recrutement définition complète en 2026 : qu'est-ce qu'un Applicant Tracking System, comment ça fonctionne et comment optimiser votre CV pour passer les filtres. Guide ZoneTalent.",
+      "urlSlug": "ats-recrutement-definition-2026"
+    }
+  },
+  {
+    "id": "art-ats-recrutement-comprendre-postuler-2026",
+    "slug": "ats-recrutement-comprendre-postuler-2026",
+    "title": "ATS Recrutement : Tout Comprendre pour Postuler en 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-17",
+    "readTime": "11 min",
+    "excerpt": "ATS recrutement définition et fonctionnement en 2026. Découvrez pourquoi 75% des CV sont rejetés avant lecture et comment les recruteurs utilisent ces logiciels. Guide pratique ZoneTalent.",
+    "seoMetadata": {
+      "baliseTitle": "ATS Recrutement : Tout Comprendre pour Postuler en 2026",
+      "metaDescription": "ATS recrutement définition et fonctionnement en 2026. Découvrez pourquoi 75% des CV sont rejetés avant lecture et comment les recruteurs utilisent ces logiciels. Guide pratique ZoneTalent.",
+      "urlSlug": "ats-recrutement-comprendre-postuler-2026"
+    }
+  },
+  {
+    "id": "art-ats-recrutement-definition-conseils-cv-2026",
+    "slug": "ats-recrutement-definition-conseils-cv-2026",
+    "title": "ATS en Recrutement : Définition et 10 Conseils 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-10-17",
+    "readTime": "12 min",
+    "excerpt": "ATS recrutement définition en 2026 : 10 conseils pratiques pour optimiser votre CV, passer les filtres automatiques et décrocher plus d'entretiens en France. Guide expert ZoneTalent.",
+    "seoMetadata": {
+      "baliseTitle": "ATS en Recrutement : Définition et 10 Conseils 2026",
+      "metaDescription": "ATS recrutement définition en 2026 : 10 conseils pratiques pour optimiser votre CV, passer les filtres automatiques et décrocher plus d'entretiens en France. Guide expert ZoneTalent.",
+      "urlSlug": "ats-recrutement-definition-conseils-cv-2026"
+    }
+  },
+  {
     "id": "art-exemple-de-rapport-de-stage",
     "slug": "exemple-de-rapport-de-stage",
     "title": "Exemple de Rapport de Stage : Plan, Modèles et Conseils (2026)",
@@ -437,81 +1277,6 @@ export const BLOG_METAS: BlogMeta[] = [
     }
   },
   {
-    "id": "art-oct26-gratification-stage-2026-france",
-    "slug": "gratification-stage-2026-france",
-    "title": "Gratification de stage 2026 en France : quel est le montant minimum obligatoire ?",
-    "category": "Réglementation",
-    "author": "La Rédaction ZoneTalent",
-    "date": "2026-10-06",
-    "readTime": "6 min",
-    "excerpt": "Découvrez le montant minimum de la gratification de stage en France en 2026, les conditions de versement, le calcul horaire et les droits des stagiaires.",
-    "seoMetadata": {
-      "baliseTitle": "Gratification de stage 2026 : montant minimum en France",
-      "metaDescription": "Découvrez le montant minimum de la gratification de stage en France en 2026, les conditions de versement, le calcul horaire et les droits des stagiaires.",
-      "urlSlug": "gratification-stage-2026-france"
-    }
-  },
-  {
-    "id": "art-oct26-alternance-apprentissage-vs-professionnalisation",
-    "slug": "alternance-apprentissage-vs-professionnalisation",
-    "title": "Alternance : apprentissage ou professionnalisation, quelles différences ?",
-    "category": "Candidat",
-    "author": "La Rédaction ZoneTalent",
-    "date": "2026-10-06",
-    "readTime": "7 min",
-    "excerpt": "Découvrez la différence entre contrat d'apprentissage et contrat de professionnalisation : âge, salaire, durée, formation et choix en 2026.",
-    "seoMetadata": {
-      "baliseTitle": "Alternance : apprentissage ou professionnalisation en 2026 ?",
-      "metaDescription": "Découvrez la différence entre contrat d'apprentissage et contrat de professionnalisation : âge, salaire, durée, formation et choix en 2026.",
-      "urlSlug": "alternance-apprentissage-vs-professionnalisation"
-    }
-  },
-  {
-    "id": "art-oct26-trouver-emploi-sans-inscription",
-    "slug": "trouver-emploi-sans-inscription",
-    "title": "Trouver un emploi sans inscription : comment chercher rapidement en France ?",
-    "category": "Candidat",
-    "author": "La Rédaction ZoneTalent",
-    "date": "2026-10-06",
-    "readTime": "6 min",
-    "excerpt": "Découvrez comment trouver un emploi sans inscription en France, consulter des offres gratuitement et postuler directement auprès des recruteurs.",
-    "seoMetadata": {
-      "baliseTitle": "Trouver un emploi sans inscription en France : le guide",
-      "metaDescription": "Découvrez comment trouver un emploi sans inscription en France, consulter des offres gratuitement et postuler directement auprès des recruteurs.",
-      "urlSlug": "trouver-emploi-sans-inscription"
-    }
-  },
-  {
-    "id": "art-oct26-salaires-cadres-finance-paris-2026",
-    "slug": "salaires-cadres-finance-paris-2026",
-    "title": "Salaires des cadres en finance à Paris en 2026 : combien peut-on gagner ?",
-    "category": "Candidat",
-    "author": "La Rédaction ZoneTalent",
-    "date": "2026-10-06",
-    "readTime": "7 min",
-    "excerpt": "Découvrez les salaires des cadres en finance à Paris en 2026, les rémunérations par métier, le salaire du contrôleur de gestion et les compétences recherchées.",
-    "seoMetadata": {
-      "baliseTitle": "Salaires cadres finance Paris 2026 : les rémunérations",
-      "metaDescription": "Découvrez les salaires des cadres en finance à Paris en 2026, les rémunérations par métier, le salaire du contrôleur de gestion et les compétences recherchées.",
-      "urlSlug": "salaires-cadres-finance-paris-2026"
-    }
-  },
-  {
-    "id": "art-oct26-meilleures-plateformes-emploi-france",
-    "slug": "meilleures-plateformes-emploi-france",
-    "title": "Meilleures plateformes d'emploi en France en 2026 : où trouver un CDI ?",
-    "category": "Candidat",
-    "author": "La Rédaction ZoneTalent",
-    "date": "2026-10-06",
-    "readTime": "8 min",
-    "excerpt": "Comparez les meilleures plateformes d'emploi en France en 2026 pour trouver un CDI, un CDD, un stage ou une alternance et réussir vos candidatures.",
-    "seoMetadata": {
-      "baliseTitle": "Meilleures plateformes emploi France 2026 : trouver un CDI",
-      "metaDescription": "Comparez les meilleures plateformes d'emploi en France en 2026 pour trouver un CDI, un CDD, un stage ou une alternance et réussir vos candidatures.",
-      "urlSlug": "meilleures-plateformes-emploi-france"
-    }
-  },
-  {
     "id": "art-comment-rediger-un-rapport-de-stage",
     "slug": "comment-rediger-un-rapport-de-stage",
     "title": "Comment rédiger un rapport de stage en 2026 : Le guide ultime",
@@ -524,81 +1289,6 @@ export const BLOG_METAS: BlogMeta[] = [
       "baliseTitle": "Comment rédiger un rapport de stage en 2026 : 7 conseils",
       "metaDescription": "Vous cherchez comment rédiger un rapport de stage parfait en 2026 ? Découvrez notre méthodologie pas à pas, notre plan type et nos conseils. Téléchargez notre guide !",
       "urlSlug": "comment-rediger-un-rapport-de-stage"
-    }
-  },
-  {
-    "id": "art-cdi-vs-cdd-que-choisir-france-2026",
-    "slug": "cdi-vs-cdd-que-choisir-france-2026",
-    "title": "CDI vs CDD : Que Choisir en France en 2026 ?",
-    "category": "Candidat",
-    "author": "La Rédaction ZoneTalent",
-    "date": "2026-10-02",
-    "readTime": "7 min",
-    "excerpt": "CDI ou CDD : quelle différence en France en 2026 ? Salaire, droits, avantages et inconvénients de chaque contrat expliqués clairement pour bien choisir votre prochain emploi.",
-    "seoMetadata": {
-      "baliseTitle": "CDI vs CDD : Que Choisir en France en 2026 ?",
-      "metaDescription": "CDI ou CDD : quelle différence en France en 2026 ? Salaire, droits, avantages et inconvénients de chaque contrat expliqués clairement pour bien choisir votre prochain emploi.",
-      "urlSlug": "cdi-vs-cdd-que-choisir-france-2026"
-    }
-  },
-  {
-    "id": "art-trouver-stage-ingenieur-france-2026",
-    "slug": "trouver-stage-ingenieur-france-2026",
-    "title": "Trouver un Stage Ingénieur en France en 2026",
-    "category": "Candidat",
-    "author": "La Rédaction ZoneTalent",
-    "date": "2026-10-02",
-    "readTime": "7 min",
-    "excerpt": "Comment trouver votre stage ingénieur en France en 2026 ? Plateformes, calendrier, candidature et secteurs qui recrutent. Guide complet pour décrocher votre stage rapidement.",
-    "seoMetadata": {
-      "baliseTitle": "Trouver un Stage Ingénieur en France en 2026",
-      "metaDescription": "Comment trouver votre stage ingénieur en France en 2026 ? Plateformes, calendrier, candidature et secteurs qui recrutent. Guide complet pour décrocher votre stage rapidement.",
-      "urlSlug": "trouver-stage-ingenieur-france-2026"
-    }
-  },
-  {
-    "id": "art-reussir-candidature-en-ligne-france-2026",
-    "slug": "reussir-candidature-en-ligne-france-2026",
-    "title": "Réussir sa Candidature en Ligne en France 2026",
-    "category": "Candidat",
-    "author": "La Rédaction ZoneTalent",
-    "date": "2026-10-02",
-    "readTime": "6 min",
-    "excerpt": "Réussissez votre candidature en ligne en France en 2026. CV optimisé ATS, lettre de motivation, profil LinkedIn et astuces pour obtenir plus de réponses des recruteurs. Guide complet.",
-    "seoMetadata": {
-      "baliseTitle": "Réussir sa Candidature en Ligne en France 2026",
-      "metaDescription": "Réussissez votre candidature en ligne en France en 2026. CV optimisé ATS, lettre de motivation, profil LinkedIn et astuces pour obtenir plus de réponses des recruteurs. Guide complet.",
-      "urlSlug": "reussir-candidature-en-ligne-france-2026"
-    }
-  },
-  {
-    "id": "art-emploi-finance-banque-paris-2026",
-    "slug": "emploi-finance-banque-paris-2026",
-    "title": "Emploi Finance Banque Paris 2026 : Guide Complet",
-    "category": "Candidat",
-    "author": "La Rédaction ZoneTalent",
-    "date": "2026-10-02",
-    "readTime": "7 min",
-    "excerpt": "Trouvez votre emploi en finance et banque à Paris en 2026. Analyste, conseiller, risk manager, DAF : offres CDI, salaires et plateformes pour décrocher votre poste rapidement.",
-    "seoMetadata": {
-      "baliseTitle": "Emploi Finance Banque Paris 2026 : Guide Complet",
-      "metaDescription": "Trouvez votre emploi en finance et banque à Paris en 2026. Analyste, conseiller, risk manager, DAF : offres CDI, salaires et plateformes pour décrocher votre poste rapidement.",
-      "urlSlug": "emploi-finance-banque-paris-2026"
-    }
-  },
-  {
-    "id": "art-alternance-ile-de-france-secteur-tech-2026",
-    "slug": "alternance-ile-de-france-secteur-tech-2026",
-    "title": "Alternance Tech Île-de-France 2026 : Trouver sa Place",
-    "category": "Candidat",
-    "author": "La Rédaction ZoneTalent",
-    "date": "2026-10-02",
-    "readTime": "7 min",
-    "excerpt": "Trouvez votre alternance dans le secteur tech en Île-de-France en 2026. Développeur, data, cybersécurité, IA : offres, salaires et plateformes pour décrocher votre contrat rapidement.",
-    "seoMetadata": {
-      "baliseTitle": "Alternance Tech Île-de-France 2026 : Trouver sa Place",
-      "metaDescription": "Trouvez votre alternance dans le secteur tech en Île-de-France en 2026. Développeur, data, cybersécurité, IA : offres, salaires et plateformes pour décrocher votre contrat rapidement.",
-      "urlSlug": "alternance-ile-de-france-secteur-tech-2026"
     }
   },
   {
@@ -647,7 +1337,7 @@ export const BLOG_METAS: BlogMeta[] = [
     }
   },
   {
-    "id": "art-salaires-cadres-finance-paris-2026",
+    "id": "art-salaires-cadres-finance-paris-2026-combien-gagne",
     "slug": "salaires-cadres-finance-paris-2026-combien-gagne",
     "title": "Salaires cadres finance Paris 2026 : combien gagne un professionnel de la finance ?",
     "category": "Réglementation",
@@ -659,21 +1349,6 @@ export const BLOG_METAS: BlogMeta[] = [
       "baliseTitle": "Salaires cadres finance Paris 2026 : grilles | ZoneTalent",
       "metaDescription": "Salaires cadres finance Paris 2026 : rémunération analyste financier (33 à 63 k€), banquier M&A, asset manager, part variable et benchmarks Apec actualisés.",
       "urlSlug": "salaires-cadres-finance-paris-2026-combien-gagne"
-    }
-  },
-  {
-    "id": "art-meilleures-plateformes-emploi-france-2026",
-    "slug": "meilleures-plateformes-emploi-france-2026",
-    "title": "Meilleures plateformes emploi France : quelles plateformes utiliser en 2026 ?",
-    "category": "Candidat",
-    "author": "La Rédaction ZoneTalent",
-    "date": "2026-09-26",
-    "readTime": "8 min",
-    "excerpt": "Meilleures plateformes emploi France 2026 : comparatif France Travail (+742k offres), Apec, LinkedIn, Welcome to the Jungle, sites spécialisés et ZoneTalent.",
-    "seoMetadata": {
-      "baliseTitle": "Meilleures plateformes emploi France 2026 | ZoneTalent",
-      "metaDescription": "Meilleures plateformes emploi France en 2026 : comparatif France Travail, Apec, LinkedIn, plateformes spécialisées et conseils pour booster vos candidatures.",
-      "urlSlug": "meilleures-plateformes-emploi-france-2026"
     }
   },
   {

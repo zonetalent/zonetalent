@@ -452,6 +452,13 @@ try {
       console.log(`[Sitemap] Coordinated and copied sitemap.xsl to dist/sitemap.xsl!`);
     }
 
+    const adsSrc = path.join(process.cwd(), 'public', 'ads.txt');
+    const adsDest = path.join(distDir, 'ads.txt');
+    if (fs.existsSync(adsSrc)) {
+      fs.copyFileSync(adsSrc, adsDest);
+      console.log(`[Sitemap] Coordinated and copied ads.txt to dist/ads.txt!`);
+    }
+
     const distFeedDir = path.join(distOffresDir, 'feed');
     if (fs.existsSync(distFeedDir)) {
       fs.rmSync(distFeedDir, { recursive: true, force: true });

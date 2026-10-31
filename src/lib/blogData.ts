@@ -1,3 +1,15 @@
+import { OCTOBER_31_SECOND_BATCH_FIVE_ARTICLES } from './october31SecondBatchFiveArticles';
+import { OCTOBER_31_FIVE_ARTICLES } from './october31FiveArticles';
+import { OCTOBER_21_PORTAGE_FREELANCE_ARTICLES } from './october21PortageFreelanceArticles';
+import { OCTOBER_21_RH_TELETRAVAIL_ARTICLES } from './october21RhTeletravailArticles';
+import { OCTOBER_21_TECH_ARTICLES } from './october21TechArticles';
+import { OCTOBER_21_FIVE_ARTICLES } from './october21FiveArticles';
+import { OCTOBER_20_STAGE_GUIDE_ARTICLE } from './october20StageGuideArticle';
+import { OCTOBER_19_PANORAMA_ARTICLE } from './october19PanoramaArticle';
+import { OCTOBER_19_RANK_MATH_ARTICLES } from './october19RankMathArticles';
+import { OCTOBER_18_TEN_ARTICLES } from './october18TenArticles';
+import { JOB_ETUDIANT_CITY_ARTICLES } from './jobEtudiantCityArticles';
+import { ATS_RECRUTEMENT_ARTICLES } from './atsRecrutementArticles';
 import { EXEMPLE_RAPPORT_DE_STAGE_ARTICLE } from './exempleRapportDeStageArticle';
 import { OCTOBER_STAGE_ARTICLES_SET_2 } from './octoberStageArticlesSet2';
 import { GENDARMERIE_STAGE_ARTICLES } from './gendarmerieStageArticles';
@@ -81,6 +93,18 @@ export interface BlogArticle {
 }
 
 export const BLOG_ARTICLES: BlogArticle[] = [
+  ...OCTOBER_31_SECOND_BATCH_FIVE_ARTICLES,
+  ...OCTOBER_31_FIVE_ARTICLES,
+  ...OCTOBER_21_PORTAGE_FREELANCE_ARTICLES,
+  ...OCTOBER_21_RH_TELETRAVAIL_ARTICLES,
+  ...OCTOBER_21_TECH_ARTICLES,
+  ...OCTOBER_21_FIVE_ARTICLES,
+  OCTOBER_20_STAGE_GUIDE_ARTICLE,
+  OCTOBER_19_PANORAMA_ARTICLE,
+  ...OCTOBER_19_RANK_MATH_ARTICLES,
+  ...OCTOBER_18_TEN_ARTICLES,
+  ...JOB_ETUDIANT_CITY_ARTICLES,
+  ...ATS_RECRUTEMENT_ARTICLES,
   EXEMPLE_RAPPORT_DE_STAGE_ARTICLE,
   ...OCTOBER_STAGE_ARTICLES_SET_2,
   ...GENDARMERIE_STAGE_ARTICLES,
