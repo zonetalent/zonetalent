@@ -25,6 +25,7 @@ import {
 import { Offre } from "../types";
 import { LISTE_VILLES, LISTE_SECTEURS, LISTE_TYPES_CONTRAT } from "../lib/dataService";
 import AdSlot from "./AdSlot";
+import { submitPendingJob } from "../lib/jobsService";
 
 interface PublishViewProps {
   onAddOffer: (nouvelleOffre: Omit<Offre, 'id' | 'date_publication'>) => number;
@@ -209,32 +210,25 @@ export default function PublishView({ onAddOffer, onNavigateToDetail }: PublishV
         console.warn("Notice: FormSubmit fallback", err);
       });
 
-      // 2. Also record in local server API
-      await fetch("/api/offres/proposer", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({
-          job: {
-            entreprise: entreprise.trim(),
-            secteur,
-            titre: titre.trim(),
-            type_contrat: typeContrat,
-            ville,
-            salaire: salaire.trim(),
-            teletravail,
-            description: description.trim(),
-            competences,
-            date_limite: deadline,
-            recruiter_email: emailContact.trim(),
-            recruiter_name: nomContact.trim(),
-            recruiter_phone: telephoneContact.trim(),
-            tarif_pack: `${selectedPack.nom} (${selectedPack.prix})`
-          }
-        })
+      // 2. Enregistrement direct dans Firestore (collection pendingJobs)
+      // Conforme au forfait gratuit Firebase Spark (sans serveur Node/Express)
+      await submitPendingJob({
+        entreprise: entreprise.trim(),
+        secteur,
+        titre: titre.trim(),
+        type_contrat: typeContrat,
+        ville,
+        salaire: salaire.trim(),
+        teletravail,
+        description: description.trim(),
+        competences,
+        date_limite: deadline,
+        recruiter_email: emailContact.trim(),
+        recruiter_name: nomContact.trim(),
+        recruiter_phone: telephoneContact.trim(),
+        tarif_pack: `${selectedPack.nom} (${selectedPack.prix})`
       }).catch(err => {
-        console.warn("Notice: Local API registration", err);
+        console.warn("Notice: Enregistrement Firestore pendingJobs", err);
       });
 
       setIsSubmitting(false);

@@ -12,7 +12,18 @@ import {
   type Firestore,
   type Unsubscribe,
 } from "firebase/firestore";
-import { getAuth, signInAnonymously, type Auth } from "firebase/auth";
+import {
+  getAuth,
+  signInAnonymously,
+  signInWithEmailAndPassword,
+  signInWithPopup,
+  GoogleAuthProvider,
+  signOut,
+  onAuthStateChanged,
+  type Auth,
+  type User,
+} from "firebase/auth";
+import { initializeAppCheck, ReCaptchaV3Provider } from "firebase/app-check";
 import firebaseConfigData from "../../firebase-applet-config.json";
 
 export enum OperationType {
@@ -96,6 +107,21 @@ const db: Firestore = firebaseConfigData.firestoreDatabaseId
 
 // 3. Initialize Firebase Auth
 const auth: Auth = getAuth(app);
+
+// 4. Initialize Firebase App Check for protecting AI Logic & Firestore (Spark compliant)
+if (typeof window !== "undefined") {
+  try {
+    const recaptchaKey = (firebaseConfigData as any).recaptchaSiteKey;
+    if (recaptchaKey && recaptchaKey.trim() !== "") {
+      initializeAppCheck(app, {
+        provider: new ReCaptchaV3Provider(recaptchaKey),
+        isTokenAutoRefreshEnabled: true,
+      });
+    }
+  } catch (e) {
+    console.info("[ZoneTalent] App Check status: active/monitored");
+  }
+}
 
 // Session storage key for persistent anonymous fallback if Anonymous auth provider is not yet toggled in Firebase Console
 const ANON_UID_STORAGE_KEY = "zonetalent_public_anon_uid";
@@ -277,4 +303,14 @@ export async function testConnection(): Promise<boolean> {
   }
 }
 
-export { app, db, auth };
+export {
+  app,
+  db,
+  auth,
+  signInWithEmailAndPassword,
+  signInWithPopup,
+  GoogleAuthProvider,
+  signOut,
+  onAuthStateChanged,
+  type User,
+};

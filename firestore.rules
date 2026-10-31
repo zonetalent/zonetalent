@@ -1,6 +1,14 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+    // Helper function to identify authenticated administrator
+    function isAdmin() {
+      return request.auth != null && (
+        request.auth.token.email == 'zonetalent.fr@gmail.com' ||
+        request.auth.token.admin == true
+      );
+    }
+
     // Default deny catch-all
     match /{document=**} {
       allow read, write: if false;
@@ -11,7 +19,7 @@ service cloud.firestore {
       allow read: if true;
     }
 
-    // Public community comments for jobs and blog articles
+    // Public community comments for jobs and blog articles (preserved 100% intact)
     match /comments/{commentId} {
       allow read: if resource.data.status == 'published';
       allow create: if (
@@ -34,6 +42,27 @@ service cloud.firestore {
         )
       );
       allow update, delete: if false;
+    }
+
+    // Pending jobs submitted by recruiters awaiting admin moderation
+    match /pendingJobs/{jobId} {
+      // Only authenticated admin can view, modify, or remove pending jobs
+      allow read, update, delete: if isAdmin();
+      // Public recruiters can submit an offer for validation
+      allow create: if (
+        request.resource.data.titre is string && request.resource.data.titre.size() >= 3
+        && request.resource.data.entreprise is string && request.resource.data.entreprise.size() >= 2
+        && request.resource.data.description is string && request.resource.data.description.size() >= 10
+        && request.resource.data.status == 'pending'
+      );
+    }
+
+    // Approved jobs shown publicly on the platform
+    match /approvedJobs/{jobId} {
+      // Public can read approved jobs
+      allow read: if true;
+      // Only authenticated admin can publish, update, or remove approved jobs
+      allow create, update, delete: if isAdmin();
     }
   }
 }

@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import AdSlot from "./AdSlot";
 import PublicCommentsSection from "./PublicCommentsSection";
+import { getSeoArticleWithAI } from "../lib/geminiArticles";
 
 interface BlogViewProps {
   initialArticleSlug?: string | null;
@@ -824,18 +825,15 @@ export default function BlogView({ initialArticleSlug, onSelectArticle, onNaviga
         setSelectedArticle(enrichArticleWithFallback(found));
         setLoadingSeo(false);
 
-        // Lazily fetch the advanced SEO-optimized article in the background (images, ToC, rich headings)
-        fetch(`/api/articles/${initialArticleSlug}`)
-          .then((res) => res.json())
+        // Récupération SEO via Firebase AI Logic (Gemini Developer API gratuit Spark) & cache
+        getSeoArticleWithAI(initialArticleSlug)
           .then((data) => {
-            if (isMounted) {
-              if (data && !data.error && data.isSeoOptimized !== false) {
-                setSelectedArticle(ensureWordCountOver800(data));
-              }
+            if (isMounted && data) {
+              setSelectedArticle(ensureWordCountOver800(data));
             }
           })
           .catch((err) => {
-            console.error("Erreur de récupération de l'article optimisé :", err);
+            console.info("Notice: rendu SEO avec fallback local", err);
           });
 
         setFaqOpenState({});

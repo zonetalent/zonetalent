@@ -50,12 +50,76 @@
         "createdAt",
         "status"
       ]
+    },
+    "PendingJob": {
+      "title": "PendingJob",
+      "description": "Job offer submitted by a recruiter awaiting administrative moderation",
+      "type": "object",
+      "properties": {
+        "titre": { "type": "string" },
+        "entreprise": { "type": "string" },
+        "secteur": { "type": "string" },
+        "type_contrat": { "type": "string" },
+        "ville": { "type": "string" },
+        "salaire": { "type": "string" },
+        "teletravail": { "type": "boolean" },
+        "description": { "type": "string" },
+        "competences": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "date_limite": { "type": "string" },
+        "recruiter_email": { "type": "string" },
+        "recruiter_name": { "type": "string" },
+        "recruiter_phone": { "type": "string" },
+        "tarif_pack": { "type": "string" },
+        "date_soumission": { "type": "string" },
+        "status": {
+          "type": "string",
+          "enum": ["pending"]
+        }
+      },
+      "required": ["titre", "entreprise", "description", "status"]
+    },
+    "ApprovedJob": {
+      "title": "ApprovedJob",
+      "description": "Job offer approved by administrator and publicly viewable",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" },
+        "titre": { "type": "string" },
+        "entreprise": { "type": "string" },
+        "secteur": { "type": "string" },
+        "type_contrat": { "type": "string" },
+        "ville": { "type": "string" },
+        "salaire": { "type": "string" },
+        "teletravail": { "type": "boolean" },
+        "description": { "type": "string" },
+        "competences": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "date_limite": { "type": "string" },
+        "date_publication": { "type": "string" },
+        "recruiter_email": { "type": "string" },
+        "recruiter_name": { "type": "string" },
+        "tarif_pack": { "type": "string" }
+      },
+      "required": ["id", "titre", "entreprise", "type_contrat", "ville", "description", "date_publication"]
     }
   },
   "firestore": {
     "/comments/{commentId}": {
       "schema": "Comment",
       "description": "Public comments on job offers and blog articles"
+    },
+    "/pendingJobs/{jobId}": {
+      "schema": "PendingJob",
+      "description": "Recruiter submissions awaiting moderation"
+    },
+    "/approvedJobs/{jobId}": {
+      "schema": "ApprovedJob",
+      "description": "Approved jobs published on the website"
     }
   }
 }

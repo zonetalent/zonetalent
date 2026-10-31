@@ -18,6 +18,8 @@ import {
 import { motion, AnimatePresence } from "motion/react";
 import AdSlot from "./AdSlot";
 import { SALARY_SIMULATOR_EDITORIAL_HTML } from "../lib/careerToolsContent";
+import { estimateSalaryWithAI } from "../lib/salaryEstimatorAI";
+import { generateHeuristicSalaryResponse } from "../lib/salaryAnalytics";
 
 interface SalaryBracket {
   salaireMin: number;
@@ -110,231 +112,48 @@ export default function SalaryEstimatorView() {
     setResult(null);
     setLoadingStep(0);
 
-    // Dynamic steps animation interval (500ms for a snappy, immersive experience)
+    // Dynamic steps animation interval (350ms for a snappy, immersive experience)
     const stepInterval = setInterval(() => {
       setLoadingStep((prev) => (prev < loadingSteps.length - 1 ? prev + 1 : prev));
-    }, 500);
+    }, 350);
 
-    // Simulate analysis processing delay (3 seconds total)
-    setTimeout(() => {
+    try {
+      // 1. Estimation via Firebase AI Logic côté client (Gemini Developer API gratuit sur Spark)
+      // avec bascule automatique transparente sur le moteur analytique local
+      const outputData = await estimateSalaryWithAI(
+        metier.trim(),
+        experience,
+        niveauEtudes,
+        domaine.trim(),
+        (localisation || "France").trim()
+      );
+
       clearInterval(stepInterval);
+      setResult(outputData as any);
+      setIsLoading(false);
+
+      setTimeout(() => {
+        const el = document.getElementById("salary-result-section");
+        if (el) el.scrollIntoView({ behavior: "smooth" });
+      }, 100);
+    } catch (err: any) {
+      clearInterval(stepInterval);
+      console.warn("Calcul de secours local de ZoneTalent activé :", err);
       try {
-        const normMetier = metier.trim();
-        const normDomaine = domaine.trim();
-        const normLoc = (localisation || "France").trim();
-
-        // Find baseline salary based on keywords
-        let baseSalary = 30000;
-        const isIT = /dev|soft|tech|info|computer|web|code|réseau|sysadmin|data|concep|cyber/i.test(normMetier) || /info|tech/i.test(normDomaine);
-        const isFinance = /compta|audit|finan|gest|paye|fiscal/i.test(normMetier) || /finan|compta/i.test(normDomaine);
-        const isSanté = /infir|méd|sant|soig|kiné|pharma|doc/i.test(normMetier) || /sant|méd/i.test(normDomaine);
-        const isEngineering = /ingé|indus|méca|élec|bureau/i.test(normMetier) || /indus|ingé/i.test(normDomaine);
-        const isMarketing = /market|comm|vent|sales|pub/i.test(normMetier) || /market|comm/i.test(normDomaine);
-        const isRH = /rh|recrut|ressour/i.test(normMetier) || /rh/i.test(normDomaine);
-        const isDesign = /design|graph|ux|ui|art/i.test(normMetier);
-        const isAdmin = /assist|secré|accueil|admin/i.test(normMetier);
-
-        if (isIT) {
-          baseSalary = 44000;
-        } else if (isSanté) {
-          baseSalary = /méd|doc|dent/i.test(normMetier) ? 65000 : 29500;
-        } else if (isEngineering) {
-          baseSalary = 40000;
-        } else if (isFinance) {
-          baseSalary = 37500;
-        } else if (isRH) {
-          baseSalary = 34500;
-        } else if (isMarketing) {
-          baseSalary = 33500;
-        } else if (isDesign) {
-          baseSalary = 31500;
-        } else if (isAdmin) {
-          baseSalary = 24500;
-        } else {
-          // Stable fallback based on character hash code
-          let hash = 0;
-          for (let i = 0; i < normMetier.length; i++) {
-            hash = normMetier.charCodeAt(i) + ((hash << 5) - hash);
-          }
-          const offset = Math.abs(hash % 9) * 1200; // 0 to 10800€ offset
-          baseSalary = 27000 + offset;
-        }
-
-        // Experience multiplier
-        let expMult = 1.0;
-        if (experience.includes("Débutant")) expMult = 1.0;
-        else if (experience.includes("1 an")) expMult = 1.06;
-        else if (experience.includes("2 ans")) expMult = 1.12;
-        else if (experience.includes("3 ans")) expMult = 1.18;
-        else if (experience.includes("4 ans")) expMult = 1.25;
-        else if (experience.includes("5 ans")) expMult = 1.33;
-        else if (experience.includes("6 ans")) expMult = 1.41;
-        else if (experience.includes("7 ans")) expMult = 1.48;
-        else if (experience.includes("8 ans")) expMult = 1.55;
-        else if (experience.includes("9 ans")) expMult = 1.62;
-        else if (experience.includes("10 ans")) expMult = 1.70;
-        else if (experience.includes("Plus de 10 ans")) expMult = 1.95;
-
-        // Education multiplier
-        let eduMult = 1.0;
-        if (niveauEtudes.includes("Autodidacte")) eduMult = 0.90;
-        else if (niveauEtudes.includes("Bac (")) eduMult = 0.95;
-        else if (niveauEtudes.includes("Bac +2")) eduMult = 1.00;
-        else if (niveauEtudes.includes("Bac +3")) eduMult = 1.05;
-        else if (niveauEtudes.includes("Bac +5")) eduMult = 1.15;
-        else if (niveauEtudes.includes("Doctorat")) eduMult = 1.25;
-
-        // Localisation multiplier
-        let locMult = 0.97;
-        const isParis = /paris|idf|ile de france|île-de-france|capital/i.test(normLoc);
-        const isBigCity = /lyon|marseille|bordeaux|nantes|toulouse|lille|strasbourg|nice/i.test(normLoc);
-        const isProvince = /province|campagne|rural|village/i.test(normLoc);
-        
-        if (isParis) locMult = 1.15;
-        else if (isBigCity) locMult = 1.03;
-        else if (isProvince) locMult = 0.92;
-
-        // Final calculations
-        const rawMedian = baseSalary * expMult * eduMult * locMult;
-        const medianEstimated = Math.max(21500, Math.round(rawMedian / 500) * 500);
-
-        const rawJuniorVal = baseSalary * 1.00 * eduMult * locMult;
-        const juniorMin = Math.max(21200, Math.round((rawJuniorVal * 0.93) / 500) * 500);
-        const juniorMax = Math.max(22500, Math.round((rawJuniorVal * 1.06) / 500) * 500);
-
-        const seniorMin = Math.round((medianEstimated * 1.28) / 500) * 500;
-        const seniorMax = Math.round((medianEstimated * 1.60) / 500) * 500;
-
-        const medianMin = Math.round((medianEstimated * 0.93) / 500) * 500;
-        const medianMax = Math.round((medianEstimated * 1.07) / 500) * 500;
-
-        const juniorConf = isIT ? "Élevé" : "Moyen";
-        const medianConf = "Élevé";
-        const seniorConf = "Moyen";
-
-        const listAdvices = [
-          {
-            sujet: "Certifications et perfectionnement qualifiant",
-            action: isIT
-              ? "Obtenir des accréditations cloud majeures (AWS, Azure, GCP) ou de gestion de projet agile (Scrum Master, Product Owner) permet une revalorisation moyenne de 8% à 12%."
-              : isFinance
-              ? "La validation de modules du CFA, du DEC, ou de certifications d'outils analytiques ERP (SAP, Oracle) offre un fort levier de gain salarial."
-              : isMarketing
-              ? "Se spécialiser sur le Growth Marketing, l'analyse web avancée (Google Analytics, Mixpanel) ou le pilotage CRM (Salesforce, HubSpot Hubs)."
-              : "Identifier une certification ou formation métier qualifiante reconnue par la branche ou le CPF (Compte Personnel de Formation)."
-          },
-          {
-            sujet: `Spécialisation sectorielle dans le secteur "${normDomaine}"`,
-            action: `Développer des compétences sur des technologies ou approches de pointe (ex: IA générative, automatisation de flux, conformité réglementaire, RSE) augmente votre valeur sur le marché de l'emploi de +15%.`
-          },
-          {
-            sujet: "Négociation structurée lors de l'entretien de performance",
-            action: "Préparer un dossier factuel listant vos contributions positives, vos projets menés à bien et le retour sur investissement lié à votre rôle. Visez une augmentation cible comprise entre +5% et +9%."
-          },
-          {
-            sujet: "Considération de la mobilité ou du télétravail",
-            action: isParis
-              ? "Avec un profil francilien, négociez des forfaits d'indemnisation ou des accords de télétravail hybride performants pour optimiser votre pouvoir d'achat net."
-              : "La proximité des métropoles (ou un contrat en télétravail complet avec une entreprise basée en Île-de-France) permet généralement d'indexer votre salaire sur des grilles supérieures (+10% à +15%)."
-          }
-        ];
-
-        const listComparisons = [
-          {
-            metier: isIT ? "Lead " + normMetier : "Responsable " + normMetier,
-            differenceRole: "Évolution vers un rôle de management opérationnel d'équipe et de supervision stratégique.",
-            salaireMedien: Math.round((medianEstimated * 1.25) / 1000) * 1000
-          },
-          {
-            metier: "Chef de projet " + normDomaine,
-            differenceRole: "Gestion transverse des budgets, de la planification et de la coordination sans lien hiérarchique direct.",
-            salaireMedien: Math.round((medianEstimated * 1.12) / 1000) * 1000
-          },
-          {
-            metier: "Consultant Senior " + normMetier,
-            differenceRole: "Travail en mode projet ou cabinet de conseil avec forte composante expertise et variabilité de mission.",
-            salaireMedien: Math.round((medianEstimated * 1.08) / 1000) * 1000
-          }
-        ];
-
-        const outputData: SalaryResult = {
-          fourchette: {
-            titre: "💰 FOURCHETTE DE SALAIRE BRUT ANNUEL",
-            description: `L'analyse statistique de notre algorithme montre qu'en France, un(e) professionnel(le) spécialisé(e) comme "${normMetier}" avec ${experience} d'expérience sous une formation de niveau ${niveauEtudes} (dans le secteur ${normDomaine}, localisation : ${normLoc}) se situe dans la grille de rémunération brute standard suivante.`,
-            junior: {
-              salaireMin: juniorMin,
-              salaireMax: juniorMax,
-              commentaire: "Pour un débutant arrivant sur le marché ou avec moins d'un an d'expérience opérationnelle.",
-              niveauConfiance: juniorConf
-            },
-            mediane: {
-              salaireMin: medianMin,
-              salaireMax: medianMax,
-              commentaire: "Votre profil théorique estimé. Cette fourchette représente la rémunération moyenne d'équilibre.",
-              niveauConfiance: medianConf
-            },
-            senior: {
-              salaireMin: seniorMin,
-              salaireMax: seniorMax,
-              commentaire: "Pour un profil expert possédant une forte autonomie et encadrant des projets stratégiques.",
-              niveauConfiance: seniorConf
-            }
-          },
-          facteurs: {
-            titre: "📊 FACTEURS DÉTERMINANTS DE L'ESTIMATION",
-            analyseSyntaxe: `Quatre éléments principaux influencent la composition de votre salaire estimé pour le métier de ${normMetier} dans l'écosystème RH français en 2026 :`,
-            elements: [
-              {
-                categorie: "Niveau d'expérience",
-                explication: `Avec un profil de type "${experience}", vous bénéficiez d'un coefficient multiplicateur d'environ x${expMult.toFixed(2)} sur la base salariale par rapport à un profil junior débutant.`
-              },
-              {
-                categorie: "Validation Académique",
-                explication: `Le niveau d'études "${niveauEtudes}" valide une grille d'embauche de départ à hauteur de x${eduMult.toFixed(2)} de la moyenne nationale.`
-              },
-              {
-                categorie: "Ancrage Géographique",
-                explication: isParis
-                  ? "Paris et l'Île-de-France affichent une surcote structurelle d'environ un tiers liée au coût de la vie et à la densité des sièges sociaux (coefficient moyen de +15%)."
-                  : isBigCity
-                  ? `La localisation à ${normLoc} procure un équilibre optimal avec une fine plus-value dynamique (+3%) tout en offrant un coup de la vie modéré par rapport à la capitale.`
-                  : `La localisation géographique (${normLoc}) applique un coefficient provincial de de ${locMult.toFixed(2)} qui se compense par un coût de la vie plus accessible.`
-              },
-              {
-                categorie: "Dynamique Sectorielle",
-                explication: isIT
-                  ? "Le secteur des Technologies de l'Information continue d'exercer une forte tension de recrutement avec des volumes d'offres très élevés."
-                  : isFinance
-                  ? "Les métiers liés aux chiffres, à la comptabilité et au contrôle affichent une grande stabilité avec de faibles variations saisonnières."
-                  : isSanté
-                  ? "Le secteur sanitaire et social connaît une pénurie de compétences structurelle, ce qui renforce les revalorisations conventionnelles."
-                  : `Le secteur ${normDomaine} affiche un rythme de recrutement régulier dicté par les besoins de croissance et de renouvellement RH.`
-              }
-            ]
-          },
-          conseils: {
-            titre: "🚀 CONSEILS POUR ÉVOLUER",
-            liste: listAdvices
-          },
-          comparaisons: {
-            titre: "🔄 COMPARAISON AVEC DES MÉTIERS PROCHES",
-            liste: listComparisons
-          },
-          fiabilite: {
-            titre: "⚠️ FIABILITÉ DE L'ESTIMATION",
-            phrase: "Cette estimation automatique est basée sur un robuste algorithme d'évaluation croisée. Pour une précision parfaite, confrontez ces résultats aux baromètres de référence : l'Apec, Glassdoor, et surtout les grilles officielles de votre convention collective applicable.",
-            niveauGlobal: "Élevé"
-          }
-        };
-
-        setResult(outputData);
-      } catch (err: any) {
-        console.error(err);
-        setError("Une erreur est survenue lors du calcul local de l'estimation.");
+        const fallback = generateHeuristicSalaryResponse(
+          metier.trim(),
+          experience,
+          niveauEtudes,
+          domaine.trim(),
+          (localisation || "France").trim()
+        );
+        setResult(fallback as any);
+      } catch (fallbackErr) {
+        setError("Une erreur est survenue lors de l'estimation salariale.");
       } finally {
         setIsLoading(false);
       }
-    }, 3000);
+    }
   };
 
   const formatEuro = (amount: number) => {
