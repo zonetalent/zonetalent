@@ -26,7 +26,6 @@ import {
 import { Offre } from "../types";
 import { getOfferSlug } from "../lib/dataService";
 import { submitApplication, ApplicationResult } from "../lib/applicationsService";
-import AdUnit from "./AdUnit";
 
 interface ApplyFormViewProps {
   offre: Offre;
@@ -296,13 +295,6 @@ export default function ApplyFormView({
             </div>
           </div>
         </header>
-
-        {/* Publicité AdSense / Mediavine intégrée en haut de page formulaire avec min-height anti-CLS */}
-        <AdUnit
-          adSlot="apply-top-ad"
-          minHeight={250}
-          label="Opportunités de carrière partenaires"
-        />
 
         {/* Section de contenu informatif riche pour dépasser le seuil de contenu SEO (Rank Math) */}
         <section className="bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-sm space-y-4">

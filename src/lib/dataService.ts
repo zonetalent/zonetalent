@@ -1,4 +1,5 @@
 import { Offre } from '../types';
+import { NOVEMBER_BATCH_4_PFE_OFFRES } from './novemberBatch4PfeOffers';
 import { OCTOBER_15_MULTI_SECTOR_BATCH_3_OFFRES } from './october15MultiSectorBatch3Offers';
 import { OCTOBER_15_MULTI_SECTOR_BATCH_2_OFFRES } from './october15MultiSectorBatch2Offers';
 import { OCTOBER_31_BATCH_3_STAGE_ALTERNANCE_OFFRES } from './october31Batch3StageAlternanceOffers';
@@ -492,6 +493,7 @@ const NOUVELLE_OFFRE_YALINK: Offre = {
 
 // Combine all job offer arrays including the latest October 17 PFE batches, October 15 offers, October 14 new batch, October 14 offers, October 13 offers, BMO France Travail 2026 offers, RankMath city offers, 40 city offers, Luxembourg, Montpellier, Geneva, October and September offers
 export const ALL_DEFAULT_OFFRES: Offre[] = [
+  ...NOVEMBER_BATCH_4_PFE_OFFRES,
   ...OCTOBER_15_MULTI_SECTOR_BATCH_3_OFFRES,
   ...OCTOBER_15_MULTI_SECTOR_BATCH_2_OFFRES,
   ...OCTOBER_31_BATCH_3_STAGE_ALTERNANCE_OFFRES,
@@ -693,12 +695,14 @@ export const LISTE_VILLES = [
   "Cavaillon",
   "Cergy",
   "Chartres",
+  "Chalon-sur-Saône",
   "Chappes",
   "Charleville-Mézières",
   "Chaumont",
   "Chavanod",
   "Cherbourg-en-Cotentin",
   "Châtellerault",
+  "Cholet",
   "Clichy",
   "Clermont-Ferrand",
   "Colomiers",
@@ -707,6 +711,7 @@ export const LISTE_VILLES = [
   "Courbevoie",
   "Coufouleux",
   "Dijon",
+  "Douai",
   "Dugny",
   "Dunkerque",
   "Échirolles",
@@ -728,6 +733,7 @@ export const LISTE_VILLES = [
   "Joué-lès-Tours",
   "La Défense",
   "Lacq",
+  "Lannion",
   "Laval",
   "Lauwin-Planque",
   "Le Creusot",
@@ -801,11 +807,13 @@ export const LISTE_VILLES = [
   "Saint-Ouen-sur-Seine",
   "Saint-Pey-de-Castets",
   "Saint-Pryvé-Saint-Mesmin",
+  "Saint-Quentin-Fallavier",
   "Sainte-Geneviève-des-Bois",
   "Saran",
   "Schiltigheim",
   "Sedan",
   "Sélestat",
+  "Sochaux",
   "Sophia Antipolis",
   "Strasbourg",
   "Suisse",
