@@ -1,4 +1,6 @@
 import { Offre } from '../types';
+import { NOVEMBER_BATCH_6_PFE_OFFRES } from './novemberBatch6PfeOffers';
+import { NOVEMBER_BATCH_5_PFE_OFFRES } from './novemberBatch5PfeOffers';
 import { NOVEMBER_BATCH_4_PFE_OFFRES } from './novemberBatch4PfeOffers';
 import { OCTOBER_15_MULTI_SECTOR_BATCH_3_OFFRES } from './october15MultiSectorBatch3Offers';
 import { OCTOBER_15_MULTI_SECTOR_BATCH_2_OFFRES } from './october15MultiSectorBatch2Offers';
@@ -493,6 +495,8 @@ const NOUVELLE_OFFRE_YALINK: Offre = {
 
 // Combine all job offer arrays including the latest October 17 PFE batches, October 15 offers, October 14 new batch, October 14 offers, October 13 offers, BMO France Travail 2026 offers, RankMath city offers, 40 city offers, Luxembourg, Montpellier, Geneva, October and September offers
 export const ALL_DEFAULT_OFFRES: Offre[] = [
+  ...NOVEMBER_BATCH_6_PFE_OFFRES,
+  ...NOVEMBER_BATCH_5_PFE_OFFRES,
   ...NOVEMBER_BATCH_4_PFE_OFFRES,
   ...OCTOBER_15_MULTI_SECTOR_BATCH_3_OFFRES,
   ...OCTOBER_15_MULTI_SECTOR_BATCH_2_OFFRES,
@@ -550,7 +554,7 @@ export const ALL_DEFAULT_OFFRES: Offre[] = [
   ...TWENTY_OFFRES,
 ];
 
-const LOCAL_STORAGE_KEY = 'zonetalent_jobs_v45';
+const LOCAL_STORAGE_KEY = 'zonetalent_jobs_v47';
 
 export function obtenirOffres(): Offre[] {
   let list: Offre[] = [];
@@ -566,7 +570,7 @@ export function obtenirOffres(): Offre[] {
           modified = true;
         } else {
           // Keep default system offers up-to-date with our file data changes
-          if (defaultOffre.id <= 8000 && JSON.stringify(list[index]) !== JSON.stringify(defaultOffre)) {
+          if (JSON.stringify(list[index]) !== JSON.stringify(defaultOffre)) {
             list[index] = defaultOffre;
             modified = true;
           }
@@ -664,13 +668,68 @@ export const LISTE_SECTEURS = [
   "Transport / Logistique",
   "Maintenance CVC / Énergie",
   "Maintenance / Électrotechnique",
-  "Sécurité Électronique / Alarme"
+  "Sécurité Électronique / Alarme",
+  "Aéronautique & Défense",
+  "Énergie & Transition Écologique",
+  "Numérique / IA",
+  "Industrie Manufacturière",
+  "Chimie / Procédés",
+  "Automobile / Mobilité",
+  "Finance / Fintech",
+  "Santé / Pharma",
+  "Environnement / Eau",
+  "Télécommunications",
+  "Ferroviaire",
+  "Spatial",
+  "Biotechnologies",
+  "Banque / Assurance",
+  "Défense / Cybersécurité",
+  "Matériaux / Chimie",
+  "Agroalimentaire",
+  "Immobilier / Bâtiment",
+  "Naval",
+  "Mécanique / Aéronautique",
+  "Informatique / Cloud",
+  "Énergie / Pétrole",
+  "Agriculture / AgriTech",
+  "Jeu Vidéo / Design",
+  "Logistique / E-commerce",
+  "Transport / Urbanisme",
+  "EdTech / Formation",
+  "Recherche & Innovation",
+  "Aéronautique",
+  "Automobile",
+  "Énergie Nucléaire",
+  "Énergies Renouvelables",
+  "Intelligence Artificielle",
+  "Cybersécurité",
+  "Développement Logiciel",
+  "BTP / Génie Civil",
+  "Pharmaceutique / Santé",
+  "Chimie",
+  "Défense & Armement",
+  "Finance / FinTech",
+  "Logistique / Supply Chain",
+  "Environnement & Traitement de l'eau",
+  "Ingénierie Biomédicale",
+  "Robotique Industrielle",
+  "Matériaux Avancés",
+  "Systèmes Embarqués",
+  "Réalité Virtuelle / Augmentée",
+  "Internet des Objets (IoT)",
+  "Big Data & Data Science",
+  "Cosmétique / Luxe",
+  "Navale / Maritime",
+  "Métallurgie / Sidérurgie",
+  "Optique / Photonique",
+  "Smart City / Urbanisme"
 ];
 
 export const LISTE_VILLES = [
   "Amiens",
   "Angers",
   "Annecy",
+  "Argenteuil",
   "Aubervilliers",
   "Aubusson",
   "Aulnay-sous-Bois",
@@ -688,7 +747,9 @@ export const LISTE_VILLES = [
   "Boulogne-Billancourt",
   "Bourges",
   "Bourgoin-Jallieu",
+  "Brest",
   "Caen",
+  "Cannes",
   "Carrières-sous-Poissy",
   "Carros",
   "Carquefou",
@@ -717,6 +778,7 @@ export const LISTE_VILLES = [
   "Échirolles",
   "Épinal",
   "Éragny-sur-Oise",
+  "Évry",
   "Évry-Courcouronnes",
   "Flins-sur-Seine",
   "Fougères",
@@ -766,16 +828,20 @@ export const LISTE_VILLES = [
   "Nice",
   "Nîmes",
   "Niort",
+  "Nozay",
   "Obernai",
   "Ollioules",
+  "Olivet",
   "Orléans",
   "Oyonnax",
   "Palaiseau",
   "Paris",
+  "Paris La Défense",
   "Pau",
   "Pessac",
   "Phalsbourg",
   "Périgueux",
+  "Pertuis",
   "Perpignan",
   "Pierre-Bénite",
   "Plaisir",
@@ -812,15 +878,18 @@ export const LISTE_VILLES = [
   "Saran",
   "Schiltigheim",
   "Sedan",
+  "Serquigny",
   "Sélestat",
   "Sochaux",
   "Sophia Antipolis",
   "Strasbourg",
   "Suisse",
   "Télétravail",
+  "Toulon",
   "Toulouse",
   "Tours",
   "Valence",
+  "Valenciennes",
   "Vélizy-Villacoublay",
   "Vert-le-Grand",
   "Villeurbanne",
