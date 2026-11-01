@@ -14,6 +14,7 @@ interface OfferDetailViewProps {
   onNavigateToDetail: (id: number) => void;
   onBackToOffers: () => void;
   onNavigateToConfirmation?: (offre: Offre) => void;
+  onNavigateToApply?: (offre: Offre) => void;
 }
 
 export default function OfferDetailView({
@@ -22,9 +23,19 @@ export default function OfferDetailView({
   onNavigateToDetail,
   onBackToOffers,
   onNavigateToConfirmation,
+  onNavigateToApply,
 }: OfferDetailViewProps) {
-  // Modal visibility for Application
+  // Modal visibility for Application (backward compatibility fallback)
   const [isApplyModalOpen, setIsApplyModalOpen] = useState(false);
+
+  // Trigger redirection to the dedicated application page
+  const handleTriggerApply = () => {
+    if (onNavigateToApply) {
+      onNavigateToApply(offre);
+    } else {
+      window.location.href = `/postuler/${getOfferSlug(offre)}`;
+    }
+  };
   
   // Custom states for link copying
   const [copied, setCopied] = useState(false);
@@ -274,7 +285,7 @@ export default function OfferDetailView({
 
           <button
             id="open-apply-modal-btn"
-            onClick={() => setIsApplyModalOpen(true)}
+            onClick={handleTriggerApply}
             className="flex-1 md:flex-none justify-center bg-orange-500 hover:bg-orange-600 active:bg-orange-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl transition-all shadow-md hover:shadow-xl hover:shadow-orange-500/10 flex items-center gap-2 cursor-pointer select-none"
           >
             <span>Postuler sur ZoneTalent</span>
@@ -532,7 +543,7 @@ export default function OfferDetailView({
                 </a>
               )}
               <button
-                onClick={() => setIsApplyModalOpen(true)}
+                onClick={handleTriggerApply}
                 className="inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-600 active:bg-orange-700 text-white font-bold text-xs py-3.5 px-8 rounded-xl transition-all shadow-md hover:shadow-lg cursor-pointer select-none"
                 id="in-article-apply-btn"
               >
@@ -627,7 +638,7 @@ export default function OfferDetailView({
               )}
 
               <button
-                onClick={() => setIsApplyModalOpen(true)}
+                onClick={handleTriggerApply}
                 className="w-full bg-orange-500 hover:bg-orange-600 active:bg-orange-700 text-white font-bold text-xs py-3.5 px-4 rounded-xl transition-all shadow-md flex items-center justify-center space-x-2 cursor-pointer select-none"
               >
                 <Send className="w-4 h-4" />

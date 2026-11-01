@@ -106,6 +106,37 @@
         "tarif_pack": { "type": "string" }
       },
       "required": ["id", "titre", "entreprise", "type_contrat", "ville", "description", "date_publication"]
+    },
+    "Application": {
+      "title": "Application",
+      "description": "Candidate application submitted for a job offer",
+      "type": "object",
+      "properties": {
+        "reference": { "type": "string" },
+        "prenom": { "type": "string" },
+        "nom": { "type": "string" },
+        "email": { "type": "string" },
+        "pays": { "type": "string" },
+        "ville": { "type": "string" },
+        "telephone": { "type": "string" },
+        "cvFileName": { "type": "string" },
+        "cvFileType": { "type": "string" },
+        "cvFileSize": { "type": "number" },
+        "cvBase64": { "type": "string" },
+        "linkedinUrl": { "type": "string" },
+        "portfolioUrl": { "type": "string" },
+        "lettreMotivation": { "type": "string" },
+        "disponibilite": { "type": "string" },
+        "message": { "type": "string" },
+        "consentRgpd": { "type": "boolean" },
+        "offre_id": { "type": "number" },
+        "offre_titre": { "type": "string" },
+        "entreprise": { "type": "string" },
+        "source": { "type": "string" },
+        "status": { "type": "string" },
+        "date_candidature": { "type": "string" }
+      },
+      "required": ["reference", "prenom", "nom", "email", "telephone", "offre_id", "consentRgpd"]
     }
   },
   "firestore": {
@@ -120,6 +151,10 @@
     "/approvedJobs/{jobId}": {
       "schema": "ApprovedJob",
       "description": "Approved jobs published on the website"
+    },
+    "/applications/{applicationId}": {
+      "schema": "Application",
+      "description": "Candidate job applications"
     }
   }
 }

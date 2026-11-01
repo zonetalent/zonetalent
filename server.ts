@@ -939,6 +939,143 @@ Voici le profil professionnel à analyser pour estimer la rémunération brute a
     }
   }
 
+  // Helper to send candidate and HR emails for applications
+  async function sendApplicationEmails(application: any) {
+    const smtpHost = process.env.SMTP_HOST || "smtp.gmail.com";
+    const smtpPort = parseInt(process.env.SMTP_PORT || "587", 10);
+    const smtpUser = process.env.SMTP_USER;
+    const smtpPass = process.env.SMTP_PASS;
+    const smtpFrom = process.env.SMTP_FROM || "noreply@zonetalent.net";
+    const rhEmail = process.env.MODERATOR_EMAIL || "zonetalent.fr@gmail.com";
+
+    if (!smtpUser || !smtpPass || smtpUser === "none" || smtpUser === "not_configured" || smtpPass === "none" || smtpPass === "not_configured") {
+      console.log("================================================================================");
+      console.log("📢 SIMULATION ENVOI EMAIL CANDIDATURE (Configuration SMTP locale/Spark)");
+      console.log(`Destinataire RH : ${rhEmail}`);
+      console.log(`Sujet RH : Nouvelle candidature pour ${application.offre_titre} — ${application.prenom} ${application.nom}`);
+      console.log(`Destinataire candidat : ${application.email}`);
+      console.log(`Sujet candidat : Votre candidature a bien été reçue — ${application.offre_titre}`);
+      console.log(`Référence : ${application.reference}`);
+      console.log("Message candidat : Si votre profil est accepté pour cette offre, vous recevrez un email sous 30 jours.");
+      console.log("================================================================================");
+      return false;
+    }
+
+    const transporter = nodemailer.createTransport({
+      host: smtpHost,
+      port: smtpPort,
+      secure: smtpPort === 465,
+      auth: { user: smtpUser, pass: smtpPass },
+    });
+
+    // 1. Email RH
+    const hrHtml = `
+      <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px;">
+        <h2 style="color: #ea580c; margin-top: 0;">Nouvelle candidature reçue sur ZoneTalent</h2>
+        <p>Une nouvelle candidature a été soumise pour le poste de <strong>${application.offre_titre}</strong> (${application.entreprise || "Entreprise partenaire"}).</p>
+        <table style="width: 100%; border-collapse: collapse; font-size: 14px; margin: 16px 0;">
+          <tr><td style="padding: 6px 0; font-weight: bold; width: 140px;">Référence :</td><td>${application.reference}</td></tr>
+          <tr><td style="padding: 6px 0; font-weight: bold;">Candidat :</td><td>${application.prenom} ${application.nom}</td></tr>
+          <tr><td style="padding: 6px 0; font-weight: bold;">Email :</td><td><a href="mailto:${application.email}">${application.email}</a></td></tr>
+          <tr><td style="padding: 6px 0; font-weight: bold;">Téléphone :</td><td>${application.telephone}</td></tr>
+          <tr><td style="padding: 6px 0; font-weight: bold;">Localisation :</td><td>${application.ville}, ${application.pays}</td></tr>
+          <tr><td style="padding: 6px 0; font-weight: bold;">Disponibilité :</td><td>${application.disponibilite || "Immédiate"}</td></tr>
+          ${application.linkedinUrl ? `<tr><td style="padding: 6px 0; font-weight: bold;">LinkedIn :</td><td><a href="${application.linkedinUrl}">${application.linkedinUrl}</a></td></tr>` : ""}
+          ${application.portfolioUrl ? `<tr><td style="padding: 6px 0; font-weight: bold;">Portfolio :</td><td><a href="${application.portfolioUrl}">${application.portfolioUrl}</a></td></tr>` : ""}
+        </table>
+        ${application.lettreMotivation ? `<h3 style="font-size: 14px;">Lettre de motivation :</h3><p style="background: #f8fafc; padding: 12px; border-radius: 8px; font-size: 13px;">${application.lettreMotivation}</p>` : ""}
+        ${application.message ? `<h3 style="font-size: 14px;">Message complémentaire :</h3><p style="background: #f8fafc; padding: 12px; border-radius: 8px; font-size: 13px;">${application.message}</p>` : ""}
+        <p style="font-size: 12px; color: #64748b;">CV joint : ${application.cvFileName || "cv.pdf"}</p>
+      </div>
+    `;
+
+    // 2. Email Candidat
+    const candidateHtml = `
+      <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px;">
+        <h2 style="color: #059669; margin-top: 0;">Votre candidature a bien été reçue — ${application.offre_titre}</h2>
+        <p>Bonjour ${application.prenom},</p>
+        <p>Votre candidature a bien été validée et transmise à l'équipe RH.</p>
+        <p style="background: #ecfdf5; border: 1px solid #a7f3d0; padding: 12px; border-radius: 8px; font-weight: bold; color: #065f46;">
+          Si votre profil est accepté pour cette offre, vous recevrez un email sous 30 jours.
+        </p>
+        <p style="font-size: 13px; color: #64748b;">
+          <strong>Référence de votre dossier :</strong> ${application.reference}<br />
+          <strong>Poste ciblé :</strong> ${application.offre_titre}
+        </p>
+        <p style="font-size: 12px; color: #94a3b8; margin-top: 24px; border-top: 1px solid #e2e8f0; padding-top: 12px;">
+          L'équipe ZoneTalent — Plateforme de recrutement et d'opportunités en France.
+        </p>
+      </div>
+    `;
+
+    try {
+      await transporter.sendMail({
+        from: smtpFrom,
+        to: rhEmail,
+        subject: `Nouvelle candidature pour ${application.offre_titre} — ${application.prenom} ${application.nom}`,
+        html: hrHtml,
+      });
+
+      await transporter.sendMail({
+        from: smtpFrom,
+        to: application.email,
+        subject: `Votre candidature a bien été reçue — ${application.offre_titre}`,
+        html: candidateHtml,
+      });
+      return true;
+    } catch (err) {
+      console.error("Erreur d'envoi d'email de candidature :", err);
+      return false;
+    }
+  }
+
+  // API endpoint to submit a job application
+  app.post("/api/candidatures", async (req, res) => {
+    try {
+      const {
+        prenom,
+        nom,
+        email,
+        pays,
+        ville,
+        telephone,
+        offre_id,
+        offre_titre,
+        reference: customRef,
+        cvFileSize
+      } = req.body;
+
+      if (!prenom || !nom || !email || !telephone || !offre_id) {
+        return res.status(400).json({ error: "Champs obligatoires manquants (prénom, nom, email, téléphone, offre_id)." });
+      }
+
+      if (cvFileSize && cvFileSize > 5 * 1024 * 1024) {
+        return res.status(400).json({ error: "Fichier CV supérieur à la taille maximale autorisée de 5 Mo." });
+      }
+
+      const reference = customRef || `CAND-2026-${crypto.randomBytes(3).toString("hex").toUpperCase()}`;
+      const application = {
+        ...req.body,
+        reference,
+        date_reception: new Date().toISOString()
+      };
+
+      // Asynchronously trigger email dispatch
+      sendApplicationEmails(application).catch(() => {});
+
+      return res.json({
+        success: true,
+        reference,
+        offreTitre: offre_titre || "Poste sélectionné",
+        emailCandidat: email,
+        message: "Votre candidature a bien été validée et transmise à l'équipe RH."
+      });
+    } catch (err: any) {
+      console.error("Erreur serveur lors de la soumission de candidature :", err);
+      return res.status(500).json({ error: "Erreur serveur lors du traitement de la candidature." });
+    }
+  });
+
   // API endpoint to submit a job for moderation
   app.post("/api/offres/proposer", async (req, res) => {
     try {

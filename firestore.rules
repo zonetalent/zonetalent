@@ -64,5 +64,21 @@ service cloud.firestore {
       // Only authenticated admin can publish, update, or remove approved jobs
       allow create, update, delete: if isAdmin();
     }
+
+    // Candidate applications submitted for job offers
+    match /applications/{applicationId} {
+      // Only authenticated admin can read or manage candidate applications
+      allow read, update, delete: if isAdmin();
+      // Public candidates can submit their job application
+      allow create: if (
+        request.resource.data.prenom is string && request.resource.data.prenom.size() >= 2
+        && request.resource.data.nom is string && request.resource.data.nom.size() >= 2
+        && request.resource.data.email is string && request.resource.data.email.size() >= 5
+        && request.resource.data.telephone is string && request.resource.data.telephone.size() >= 8
+        && request.resource.data.offre_id is number
+        && request.resource.data.reference is string
+        && request.resource.data.consentRgpd == true
+      );
+    }
   }
 }

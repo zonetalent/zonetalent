@@ -12,6 +12,7 @@ import { BLOG_METAS } from "./lib/blogIndex";
 import { CATEGORIES_SEO_DATA } from "./lib/categoryData";
 import { testConnection } from "./lib/firebase";
 import { subscribeApprovedJobs } from "./lib/jobsService";
+import type { ApplicationResult } from "./lib/applicationsService";
 
 const PublishView = lazy(() => import("./components/PublishView"));
 const ContactView = lazy(() => import("./components/ContactView"));
@@ -22,6 +23,7 @@ const SalaryEstimatorView = lazy(() => import("./components/SalaryEstimatorView"
 const CoverLetterGeneratorView = lazy(() => import("./components/CoverLetterGeneratorView"));
 const InterviewSimulatorView = lazy(() => import("./components/InterviewSimulatorView"));
 const ApplicationConfirmationView = lazy(() => import("./components/ApplicationConfirmationView"));
+const ApplyFormView = lazy(() => import("./components/ApplyFormView"));
 const AdminModerationView = lazy(() => import("./components/AdminModerationView"));
 
 /**
@@ -286,12 +288,34 @@ function getInitialRouteState() {
       articleSlug: null,
       legalTab: "about" as const
     };
+  } else if (normPath.startsWith("/postuler/")) {
+    const isConfirmation = normPath.endsWith("/confirmation") || normPath.includes("/confirmation/");
+    const rawSub = normPath.replace(/^\/postuler\//, "").replace(/\/confirmation\/?$/, "").replace(/\/+$/, "");
+    const foundOffer = findOfferInPool(rawSub, ALL_DEFAULT_OFFRES);
+    return {
+      view: isConfirmation ? ("confirmation-candidature" as const) : ("apply" as const),
+      offerId: foundOffer ? foundOffer.id : null,
+      articleSlug: null as string | null,
+      legalTab: "about" as const,
+      initialContract: "",
+      initialVille,
+      initialRecherche
+    };
   } else if (normPath === "/confirmation-candidature" || normPath.startsWith("/confirmation-candidature/")) {
+    let qOfferId: number | null = null;
+    try {
+      const sp = new URLSearchParams(searchStr);
+      const qVal = sp.get("id");
+      if (qVal) qOfferId = parseInt(qVal, 10) || null;
+    } catch {}
     return {
       view: "confirmation-candidature" as const,
-      offerId: null as number | null,
+      offerId: qOfferId,
       articleSlug: null as string | null,
-      legalTab: "about" as const
+      legalTab: "about" as const,
+      initialContract: "",
+      initialVille,
+      initialRecherche
     };
   } else if (normPath === "/admin" || normPath === "/admin/moderation" || normPath === "/moderation") {
     return {
@@ -401,11 +425,12 @@ export default function App() {
   // Parse state synchronously from current URL on the very first render to avoid any flash of HomeView
   const initialRoute = useMemo(() => getInitialRouteState(), []);
   
-  const [currentView, setCurrentView] = useState<"home" | "offers" | "detail" | "publish" | "contact" | "info" | "blog" | "cv-ats" | "salary-estimator" | "cover-letter-generator" | "interview-simulator" | "confirmation-candidature" | "admin">(initialRoute.view);
+  const [currentView, setCurrentView] = useState<"home" | "offers" | "detail" | "publish" | "contact" | "info" | "blog" | "cv-ats" | "salary-estimator" | "cover-letter-generator" | "interview-simulator" | "confirmation-candidature" | "admin" | "apply">(initialRoute.view);
   const [legalTab, setLegalTab] = useState<LegalTab>(initialRoute.legalTab);
   const [selectedOfferId, setSelectedOfferId] = useState<number | null>(initialRoute.offerId);
   const [selectedArticleSlug, setSelectedArticleSlug] = useState<string | null>(initialRoute.articleSlug);
   const [appliedOffer, setAppliedOffer] = useState<Offre | null>(null);
+  const [applicationResult, setApplicationResult] = useState<ApplicationResult | null>(null);
 
   // Advanced Preset states for search query carrying between pages
   const [searchPreset, setSearchPreset] = useState({
@@ -567,10 +592,36 @@ export default function App() {
     } else if (normPath === "/simulateur-entretien" || normPath === "/prep-entretien") {
       setCurrentView("interview-simulator");
       setSelectedOfferId(null);
-    } else if (normPath === "/confirmation-candidature" || normPath.startsWith("/confirmation-candidature/")) {
-      setCurrentView("confirmation-candidature");
-      setSelectedOfferId(null);
+    } else if (normPath.startsWith("/postuler/")) {
+      const isConfirmation = normPath.endsWith("/confirmation") || normPath.includes("/confirmation/");
+      const rawSub = normPath.replace(/^\/postuler\//, "").replace(/\/confirmation\/?$/, "").replace(/\/+$/, "");
+      const foundOffer = findOfferInPool(rawSub, offres) || findOfferInPool(rawSub, ALL_DEFAULT_OFFRES);
+      if (foundOffer) {
+        setSelectedOfferId(foundOffer.id);
+        setAppliedOffer(foundOffer);
+      }
       setSelectedArticleSlug(null);
+      setCurrentView(isConfirmation ? "confirmation-candidature" : "apply");
+      window.scrollTo(0, 0);
+      return;
+    } else if (normPath === "/confirmation-candidature" || normPath.startsWith("/confirmation-candidature/")) {
+      if (rawPath.includes("?")) {
+        try {
+          const sp = new URLSearchParams(rawPath.split("?")[1]);
+          const qId = sp.get("id");
+          if (qId) {
+            const foundOffer = findOfferInPool(qId, offres) || findOfferInPool(qId, ALL_DEFAULT_OFFRES);
+            if (foundOffer) {
+              setSelectedOfferId(foundOffer.id);
+              setAppliedOffer(foundOffer);
+            }
+          }
+        } catch {}
+      }
+      setCurrentView("confirmation-candidature");
+      setSelectedArticleSlug(null);
+      window.scrollTo(0, 0);
+      return;
     } else if (normPath === "/admin" || normPath === "/admin/moderation" || normPath === "/moderation") {
       setCurrentView("admin");
       setSelectedOfferId(null);
@@ -939,9 +990,18 @@ export default function App() {
     } else if (currentView === "interview-simulator") {
       title = "Simulateur d'Entretien d'Embauche | ZoneTalent";
       desc = "Préparez vos entretiens avec notre simulateur d'embauche. 50 questions clés rédigées avec conseils de recruteurs, méthode STAR, chrono et export PDF.";
+    } else if (currentView === "apply") {
+      const targetOffer = activeOffer || (selectedOfferId ? findOfferInPool(selectedOfferId.toString(), offres) : null);
+      if (targetOffer) {
+        title = `Postuler à ${targetOffer.titre} — ZoneTalent`;
+        desc = `Postulez dès maintenant à l'offre ${targetOffer.titre} chez ${targetOffer.entreprise} sur ZoneTalent. Dépôt de candidature rapide, sécurisé et 100% gratuit.`;
+      } else {
+        title = "Postuler à une offre d'emploi — ZoneTalent";
+        desc = "Déposez votre candidature en ligne sur ZoneTalent. Traitement direct par les équipes RH et transmission sécurisée.";
+      }
     } else if (currentView === "confirmation-candidature") {
-      title = "Confirmation de Candidature | ZoneTalent France";
-      desc = "Votre candidature a bien été enregistrée sur ZoneTalent. Découvrez les étapes de validation du recrutement et nos conseils pour réussir vos entretiens.";
+      title = "Candidature transmise — ZoneTalent";
+      desc = "Votre candidature a bien été validée et transmise à l’équipe RH sur ZoneTalent. Retrouvez les prochaines étapes de votre processus de recrutement.";
     } else if (currentView === "salary-simulator") {
       title = "Calculateur Salaire Brut en Net 2026 | ZoneTalent";
       desc = "Calculez votre salaire net à partir du brut en France : cadres, non-cadres, fonction publique, cotisations sociales et impôt.";
@@ -1034,10 +1094,20 @@ export default function App() {
       canonicalUrl = "https://zonetalent.net/generateur-lettre-motivation";
     } else if (currentView === "interview-simulator") {
       canonicalUrl = "https://zonetalent.net/simulateur-entretien";
-    } else if (currentView === "contact") {
-      canonicalUrl = "https://zonetalent.net/contact";
+    } else if (currentView === "apply") {
+      const targetOffer = activeOffer || (selectedOfferId ? findOfferInPool(selectedOfferId.toString(), offres) : null);
+      if (targetOffer) {
+        canonicalUrl = `https://zonetalent.net/postuler/${getOfferSlug(targetOffer)}/`;
+      } else {
+        canonicalUrl = "https://zonetalent.net/offres/";
+      }
     } else if (currentView === "confirmation-candidature") {
-      canonicalUrl = "https://zonetalent.net/confirmation-candidature/";
+      const targetOffer = appliedOffer || activeOffer || (selectedOfferId ? findOfferInPool(selectedOfferId.toString(), offres) : null);
+      if (targetOffer) {
+        canonicalUrl = `https://zonetalent.net/postuler/${getOfferSlug(targetOffer)}/confirmation/`;
+      } else {
+        canonicalUrl = "https://zonetalent.net/confirmation-candidature/";
+      }
     } else if (currentView === "admin") {
       canonicalUrl = "https://zonetalent.net/admin/";
     } else if (currentView === "info") {
@@ -1068,6 +1138,47 @@ export default function App() {
 
     // Remove any conflicting hreflang tags to maintain pure single-language French canonical authority
     document.querySelectorAll('link[hreflang]').forEach(el => el.remove());
+
+    // Dynamically manage robots index/noindex directives (noindex on confirmation-candidature and admin)
+    let robotsEl = document.querySelector('meta[name="robots"]');
+    if (!robotsEl) {
+      robotsEl = document.createElement("meta");
+      robotsEl.setAttribute("name", "robots");
+      document.head.appendChild(robotsEl);
+    }
+    if (currentView === "confirmation-candidature" || currentView === "admin") {
+      robotsEl.setAttribute("content", "noindex, nofollow");
+    } else {
+      robotsEl.setAttribute("content", "index, follow");
+    }
+
+    // Dynamically insert Schema.org WebPage JSON-LD for application and confirmation views
+    let webPageScript = document.getElementById("webpage-schema-jsonld");
+    if (currentView === "apply" || currentView === "confirmation-candidature") {
+      if (!webPageScript) {
+        webPageScript = document.createElement("script");
+        webPageScript.setAttribute("id", "webpage-schema-jsonld");
+        webPageScript.setAttribute("type", "application/ld+json");
+        document.head.appendChild(webPageScript);
+      }
+      const pageSchema = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": title,
+        "description": desc,
+        "url": canonicalUrl,
+        "inLanguage": "fr-FR",
+        "publisher": {
+          "@type": "Organization",
+          "name": "ZoneTalent",
+          "url": "https://zonetalent.net",
+          "logo": "https://zonetalent.net/images/logo-zonetalent.png"
+        }
+      };
+      webPageScript.textContent = JSON.stringify(pageSchema, null, 2);
+    } else if (webPageScript) {
+      webPageScript.remove();
+    }
 
     // Dynamically ensure the OpenGraph image points to the new self-hosted OG image
     let ogImage = document.querySelector('meta[property="og:image"]');
@@ -1445,14 +1556,16 @@ export default function App() {
     const adDensityVal = isGroupA ? "high" : isGroupB ? "low" : "none";
     const adhesionVal = isGroupA ? "enabled" : "disabled";
 
-    // Exclusion explicite des interstitiels pour les pages outils interactifs et le formulaire de publication
-    // (Générateur lettre, Testeur CV ATS, Simulateur salaire, Simulateur entretien, Publier)
+    // Exclusion explicite des interstitiels pour les pages transactionnelles, formulaires et outils
     const isInterstitialExcluded =
       currentView === "cv-ats" ||
       currentView === "salary-estimator" ||
       currentView === "cover-letter-generator" ||
       currentView === "interview-simulator" ||
-      currentView === "publish";
+      currentView === "publish" ||
+      currentView === "apply" ||
+      currentView === "confirmation-candidature" ||
+      currentView === "admin";
     const interstitialVal = isInterstitialExcluded ? "disabled" : "enabled";
 
     document.body.dataset.pageGroup = pageGroupVal;
@@ -1482,16 +1595,19 @@ export default function App() {
 
   // Détermination synchronisée pour le layout JSX
   const isGroupA = currentView === "home" || currentView === "offers" || currentView === "detail" || currentView === "blog";
-  const isGroupB = currentView === "cv-ats" || currentView === "salary-estimator" || currentView === "cover-letter-generator" || currentView === "interview-simulator";
+  const isGroupB = currentView === "cv-ats" || currentView === "salary-estimator" || currentView === "cover-letter-generator" || currentView === "interview-simulator" || currentView === "apply";
   const pageGroup = isGroupA ? "group-a" : isGroupB ? "group-b" : "group-c";
-  const adDensity = isGroupA ? "high" : isGroupB ? "low" : "none";
-  const adhesion = isGroupA ? "enabled" : "disabled";
+  const adDensity = (currentView === "confirmation-candidature" || currentView === "admin") ? "none" : (isGroupA ? "high" : isGroupB ? "low" : "none");
+  const adhesion = (currentView === "confirmation-candidature" || currentView === "admin") ? "disabled" : (isGroupA ? "enabled" : "disabled");
   const isInterstitialExcluded =
     currentView === "cv-ats" ||
     currentView === "salary-estimator" ||
     currentView === "cover-letter-generator" ||
     currentView === "interview-simulator" ||
-    currentView === "publish";
+    currentView === "publish" ||
+    currentView === "apply" ||
+    currentView === "confirmation-candidature" ||
+    currentView === "admin";
   const interstitial = isInterstitialExcluded ? "disabled" : "enabled";
 
   return (
@@ -1556,9 +1672,14 @@ export default function App() {
                 toutesOffres={offres}
                 onNavigateToDetail={handleNavigateToDetail}
                 onBackToOffers={handleBackToOffers}
+                onNavigateToApply={(offre) => {
+                  setAppliedOffer(offre);
+                  setSelectedOfferId(offre.id);
+                  navigateTo(`/postuler/${getOfferSlug(offre)}`);
+                }}
                 onNavigateToConfirmation={(offre) => {
                   setAppliedOffer(offre);
-                  navigateTo(`/confirmation-candidature?id=${offre.id}`);
+                  navigateTo(`/postuler/${getOfferSlug(offre)}/confirmation`);
                 }}
               />
             )}
@@ -1567,6 +1688,40 @@ export default function App() {
               <div className="max-w-7xl mx-auto px-4 py-20 text-center space-y-4">
                 <h1 className="text-xl font-bold text-slate-900 font-display">Offre introuvable</h1>
                 <p className="text-xs text-slate-500 font-sans">L'annonce que vous recherchez semble expirée ou inexistante.</p>
+                <button
+                  onClick={handleBackToOffers}
+                  className="bg-orange-500 hover:bg-orange-600 text-white text-xs py-2 px-6 rounded-xl transition-all cursor-pointer"
+                >
+                  Retourner aux offres d'emploi
+                </button>
+              </div>
+            )}
+
+            {currentView === "apply" && activeOffer && (
+              <ApplyFormView
+                offre={activeOffer}
+                onNavigateToDetail={(offre) => {
+                  setSelectedOfferId(offre.id);
+                  navigateTo(`/${getOfferSlug(offre)}`);
+                }}
+                onNavigateToOffers={() => {
+                  setSearchPreset({ recherche: "", ville: "", contrat: "" });
+                  navigateTo("/offres");
+                }}
+                onNavigateToConfirmation={(offre, result) => {
+                  setAppliedOffer(offre);
+                  if (result) {
+                    setApplicationResult(result);
+                  }
+                  navigateTo(`/postuler/${getOfferSlug(offre)}/confirmation`);
+                }}
+              />
+            )}
+
+            {currentView === "apply" && !activeOffer && (
+              <div className="max-w-7xl mx-auto px-4 py-20 text-center space-y-4">
+                <h1 className="text-xl font-bold text-slate-900 font-display">Offre introuvable</h1>
+                <p className="text-xs text-slate-500 font-sans">L'annonce pour laquelle vous souhaitez postuler semble expirée ou inexistante.</p>
                 <button
                   onClick={handleBackToOffers}
                   className="bg-orange-500 hover:bg-orange-600 text-white text-xs py-2 px-6 rounded-xl transition-all cursor-pointer"
@@ -1626,11 +1781,13 @@ export default function App() {
 
             {currentView === "confirmation-candidature" && (
               <ApplicationConfirmationView
-                offerTitle={appliedOffer?.titre || "Poste sélectionné"}
-                enterpriseName={appliedOffer?.entreprise || "Entreprise partenaire ZoneTalent"}
-                offerCity={appliedOffer?.ville}
-                offerContract={appliedOffer?.type_contrat}
-                offerId={appliedOffer?.id}
+                offerTitle={appliedOffer?.titre || activeOffer?.titre}
+                enterpriseName={appliedOffer?.entreprise || activeOffer?.entreprise}
+                offerCity={appliedOffer?.ville || activeOffer?.ville}
+                offerContract={appliedOffer?.type_contrat || activeOffer?.type_contrat}
+                offerId={appliedOffer?.id || activeOffer?.id}
+                candidateEmail={applicationResult?.emailCandidat}
+                applicationReference={applicationResult?.reference}
                 onNavigateToOffers={() => {
                   setSearchPreset({ recherche: "", ville: "", contrat: "" });
                   navigateTo("/offres");
