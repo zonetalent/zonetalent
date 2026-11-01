@@ -318,6 +318,9 @@ export default function Footer() {
               <a href="/cgu/" className="hover:text-slate-300 transition-colors duration-150 flex items-center gap-1">
                 <Shield className="w-3.5 h-3.5" /> CGU &amp; CGV
               </a>
+              <a href="/admin" className="hover:text-slate-300 transition-colors duration-150 flex items-center gap-1 opacity-70 hover:opacity-100">
+                <Shield className="w-3.5 h-3.5 text-orange-500" /> Espace Modération
+              </a>
             </div>
           </div>
         </div>

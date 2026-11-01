@@ -11,6 +11,7 @@ import { Offre } from "./types";
 import { BLOG_METAS } from "./lib/blogIndex";
 import { CATEGORIES_SEO_DATA } from "./lib/categoryData";
 import { testConnection } from "./lib/firebase";
+import { subscribeApprovedJobs } from "./lib/jobsService";
 
 const PublishView = lazy(() => import("./components/PublishView"));
 const ContactView = lazy(() => import("./components/ContactView"));
@@ -21,6 +22,7 @@ const SalaryEstimatorView = lazy(() => import("./components/SalaryEstimatorView"
 const CoverLetterGeneratorView = lazy(() => import("./components/CoverLetterGeneratorView"));
 const InterviewSimulatorView = lazy(() => import("./components/InterviewSimulatorView"));
 const ApplicationConfirmationView = lazy(() => import("./components/ApplicationConfirmationView"));
+const AdminModerationView = lazy(() => import("./components/AdminModerationView"));
 
 /**
  * Normalize strings for resilient slug and URL matching (removing accents, special characters, casing)
@@ -291,6 +293,13 @@ function getInitialRouteState() {
       articleSlug: null as string | null,
       legalTab: "about" as const
     };
+  } else if (normPath === "/admin" || normPath === "/admin/moderation" || normPath === "/moderation") {
+    return {
+      view: "admin" as const,
+      offerId: null as number | null,
+      articleSlug: null as string | null,
+      legalTab: "about" as const
+    };
   } else if (normPath.startsWith("/info/")) {
     const subTab = normPath.replace("/info/", "") as LegalTab;
     const tab: LegalTab = ["about", "privacy", "legal", "terms"].includes(subTab) ? subTab : "about";
@@ -392,7 +401,7 @@ export default function App() {
   // Parse state synchronously from current URL on the very first render to avoid any flash of HomeView
   const initialRoute = useMemo(() => getInitialRouteState(), []);
   
-  const [currentView, setCurrentView] = useState<"home" | "offers" | "detail" | "publish" | "contact" | "info" | "blog" | "cv-ats" | "salary-estimator" | "cover-letter-generator" | "interview-simulator" | "confirmation-candidature">(initialRoute.view);
+  const [currentView, setCurrentView] = useState<"home" | "offers" | "detail" | "publish" | "contact" | "info" | "blog" | "cv-ats" | "salary-estimator" | "cover-letter-generator" | "interview-simulator" | "confirmation-candidature" | "admin">(initialRoute.view);
   const [legalTab, setLegalTab] = useState<LegalTab>(initialRoute.legalTab);
   const [selectedOfferId, setSelectedOfferId] = useState<number | null>(initialRoute.offerId);
   const [selectedArticleSlug, setSelectedArticleSlug] = useState<string | null>(initialRoute.articleSlug);
@@ -405,44 +414,39 @@ export default function App() {
     contrat: initialRoute.initialContract || "",
   });
 
-  // Load list of offers from client store and fetch validated server-side offers on component mounting
+  // Load list of offers from client store and subscribe to real-time approved offers from Firestore (Spark Free Tier)
   useEffect(() => {
     const localOffres = obtenirOffres();
     setOffres(localOffres);
 
-    fetch("/api/offres/validees")
-      .then((res) => {
-        const ct = res.headers.get("content-type");
-        if (res.ok && ct && ct.includes("application/json")) {
-          return res.json();
-        }
-        return [];
-      })
-      .then((customJobs) => {
-        if (customJobs && Array.isArray(customJobs) && customJobs.length > 0) {
-          setOffres((prevOffres) => {
-            // Merge customJobs, avoiding duplicates by id
-            const merged = [...prevOffres];
-            customJobs.forEach((cj) => {
-              if (!merged.some((o) => o.id === cj.id)) {
-                merged.unshift(cj); // Add approved custom jobs to the beginning
-              }
-            });
-            // Sort by publication date descending
+    // Real-time synchronization of recruiter-submitted approved jobs from Firestore (no Express server required)
+    const unsubscribeJobs = subscribeApprovedJobs(
+      (customJobs) => {
+        if (customJobs && Array.isArray(customJobs)) {
+          setOffres(() => {
+            const map = new Map<number, Offre>();
+            localOffres.forEach((o) => map.set(o.id, o));
+            customJobs.forEach((cj) => map.set(cj.id, cj));
+            const merged = Array.from(map.values());
             return merged.sort((a, b) => {
-              const dateComp = b.date_publication.localeCompare(a.date_publication);
+              const dateComp = (b.date_publication || "").localeCompare(a.date_publication || "");
               if (dateComp !== 0) return dateComp;
               return b.id - a.id;
             });
           });
         }
-      })
-      .catch(() => {
-        // Silently fallback without logging to console for static hosting environments
-      });
+      },
+      () => {
+        // Silently fallback without breaking in offline/static hosting
+      }
+    );
 
     // Test Firestore connectivity at application boot
     testConnection();
+
+    return () => {
+      unsubscribeJobs();
+    };
   }, []);
 
   // Sync state transitions to the pathname URL to support HTML5 clean path-based routing
@@ -565,6 +569,10 @@ export default function App() {
       setSelectedOfferId(null);
     } else if (normPath === "/confirmation-candidature" || normPath.startsWith("/confirmation-candidature/")) {
       setCurrentView("confirmation-candidature");
+      setSelectedOfferId(null);
+      setSelectedArticleSlug(null);
+    } else if (normPath === "/admin" || normPath === "/admin/moderation" || normPath === "/moderation") {
+      setCurrentView("admin");
       setSelectedOfferId(null);
       setSelectedArticleSlug(null);
     } else if (normPath.startsWith("/info/")) {
@@ -1030,6 +1038,8 @@ export default function App() {
       canonicalUrl = "https://zonetalent.net/contact";
     } else if (currentView === "confirmation-candidature") {
       canonicalUrl = "https://zonetalent.net/confirmation-candidature/";
+    } else if (currentView === "admin") {
+      canonicalUrl = "https://zonetalent.net/admin/";
     } else if (currentView === "info") {
       if (legalTab === "about") {
         canonicalUrl = "https://zonetalent.net/a-propos/";
@@ -1630,6 +1640,10 @@ export default function App() {
                 onNavigateToSalaryCalc={() => navigateTo("/simulateur-salaire")}
                 onNavigateToCvChecker={() => navigateTo("/verificateur-cv-ats-gratuit")}
               />
+            )}
+
+            {currentView === "admin" && (
+              <AdminModerationView />
             )}
           </div>
         </Suspense>
