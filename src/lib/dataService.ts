@@ -1,4 +1,7 @@
 import { Offre } from '../types';
+import { NOVEMBER_3_BATCH_9_PFE_OFFRES } from './november3Batch9PfeOffers';
+import { NOVEMBER_3_BATCH_8_PFE_OFFRES } from './november3Batch8PfeOffers';
+import { NOVEMBER_3_BATCH_7_PFE_OFFRES } from './november3Batch7PfeOffers';
 import { NOVEMBER_BATCH_6_PFE_OFFRES } from './novemberBatch6PfeOffers';
 import { NOVEMBER_BATCH_5_PFE_OFFRES } from './novemberBatch5PfeOffers';
 import { NOVEMBER_BATCH_4_PFE_OFFRES } from './novemberBatch4PfeOffers';
@@ -495,6 +498,9 @@ const NOUVELLE_OFFRE_YALINK: Offre = {
 
 // Combine all job offer arrays including the latest October 17 PFE batches, October 15 offers, October 14 new batch, October 14 offers, October 13 offers, BMO France Travail 2026 offers, RankMath city offers, 40 city offers, Luxembourg, Montpellier, Geneva, October and September offers
 export const ALL_DEFAULT_OFFRES: Offre[] = [
+  ...NOVEMBER_3_BATCH_9_PFE_OFFRES,
+  ...NOVEMBER_3_BATCH_8_PFE_OFFRES,
+  ...NOVEMBER_3_BATCH_7_PFE_OFFRES,
   ...NOVEMBER_BATCH_6_PFE_OFFRES,
   ...NOVEMBER_BATCH_5_PFE_OFFRES,
   ...NOVEMBER_BATCH_4_PFE_OFFRES,
@@ -554,7 +560,7 @@ export const ALL_DEFAULT_OFFRES: Offre[] = [
   ...TWENTY_OFFRES,
 ];
 
-const LOCAL_STORAGE_KEY = 'zonetalent_jobs_v47';
+const LOCAL_STORAGE_KEY = 'zonetalent_jobs_v50';
 
 export function obtenirOffres(): Offre[] {
   let list: Offre[] = [];
@@ -722,10 +728,16 @@ export const LISTE_SECTEURS = [
   "Navale / Maritime",
   "Métallurgie / Sidérurgie",
   "Optique / Photonique",
-  "Smart City / Urbanisme"
+  "Smart City / Urbanisme",
+  "Aéronautique & Spatial",
+  "BTP / Infrastructures",
+  "Microélectronique",
+  "Génie Maritime / Offshore",
+  "Conseil en Ingénierie"
 ];
 
 export const LISTE_VILLES = [
+  "Ajoux",
   "Amiens",
   "Angers",
   "Annecy",
@@ -734,6 +746,7 @@ export const LISTE_VILLES = [
   "Aubusson",
   "Aulnay-sous-Bois",
   "Avignon",
+  "Bailleul",
   "Bar-sur-Seine",
   "Beauchamp",
   "Belfort",
@@ -743,11 +756,13 @@ export const LISTE_VILLES = [
   "Biarritz",
   "Bobigny",
   "Bonneville",
+  "Bordes",
   "Bordeaux",
   "Boulogne-Billancourt",
   "Bourges",
   "Bourgoin-Jallieu",
   "Brest",
+  "Bry-sur-Marne",
   "Caen",
   "Cannes",
   "Carrières-sous-Poissy",
@@ -757,30 +772,39 @@ export const LISTE_VILLES = [
   "Cergy",
   "Chartres",
   "Chalon-sur-Saône",
+  "Chambéry",
   "Chappes",
   "Charleville-Mézières",
+  "Châteauroux",
   "Chaumont",
   "Chavanod",
+  "Chelles",
   "Cherbourg-en-Cotentin",
   "Châtellerault",
   "Cholet",
   "Clichy",
   "Clermont-Ferrand",
+  "Cognac",
   "Colomiers",
   "Colombes",
   "Compiègne",
   "Courbevoie",
   "Coufouleux",
+  "Créteil",
+  "Crolles",
+  "Croix",
   "Dijon",
   "Douai",
   "Dugny",
   "Dunkerque",
+  "Élancourt",
   "Échirolles",
   "Épinal",
   "Éragny-sur-Oise",
   "Évry",
   "Évry-Courcouronnes",
   "Flins-sur-Seine",
+  "Fos-sur-Mer",
   "Fougères",
   "Ferrières-en-Bray",
   "Fréjus",
@@ -791,14 +815,17 @@ export const LISTE_VILLES = [
   "Ivry-sur-Seine",
   "Issy-les-Moulineaux",
   "Itteville",
+  "Janzé",
   "Jeumont",
   "Joué-lès-Tours",
   "La Défense",
+  "La Roche-sur-Yon",
   "Lacq",
   "Lannion",
   "Laval",
   "Lauwin-Planque",
   "Le Creusot",
+  "Le Haillan",
   "Le Havre",
   "Le Mans",
   "Le Perreux-sur-Marne",
@@ -814,6 +841,7 @@ export const LISTE_VILLES = [
   "Marolles-en-Hurepoix",
   "Mayenne",
   "Menton",
+  "Mérignac",
   "Marseille",
   "Massy",
   "Metz",
@@ -855,6 +883,7 @@ export const LISTE_VILLES = [
   "Réau",
   "Reims",
   "Rennes",
+  "Roanne",
   "Roissy-en-France",
   "Roubaix",
   "Rouen",
@@ -868,9 +897,11 @@ export const LISTE_VILLES = [
   "Saint-Étienne",
   "Saint-Marcel",
   "Saint-Malo",
+  "Saint-Médard-en-Jalles",
   "Saint-Nazaire",
   "Saint-Ouen",
   "Saint-Ouen-sur-Seine",
+  "Saint-Paul-lez-Durance",
   "Saint-Pey-de-Castets",
   "Saint-Pryvé-Saint-Mesmin",
   "Saint-Quentin-Fallavier",
@@ -890,8 +921,10 @@ export const LISTE_VILLES = [
   "Tours",
   "Valence",
   "Valenciennes",
+  "Venelles",
   "Vélizy-Villacoublay",
   "Vert-le-Grand",
+  "Villers-lès-Nancy",
   "Villeurbanne",
   "Villaroche",
   "Villeneuve-d'Ascq",
