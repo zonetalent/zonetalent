@@ -1,3 +1,6 @@
+import { NOVEMBER_4_CADRES_STAGES_ARTICLES } from './november4CadresStagesArticles';
+import { NOVEMBER_4_FIVE_ARTICLES } from './november4FiveArticles';
+import { DIFFERENCE_ALTERNANCE_CONTRAT_ARTICLE } from './differenceAlternanceContratArticle';
 import { OCTOBER_31_SECOND_BATCH_FIVE_ARTICLES } from './october31SecondBatchFiveArticles';
 import { OCTOBER_31_FIVE_ARTICLES } from './october31FiveArticles';
 import { OCTOBER_21_PORTAGE_FREELANCE_ARTICLES } from './october21PortageFreelanceArticles';
@@ -93,6 +96,9 @@ export interface BlogArticle {
 }
 
 export const BLOG_ARTICLES: BlogArticle[] = [
+  ...NOVEMBER_4_CADRES_STAGES_ARTICLES,
+  ...NOVEMBER_4_FIVE_ARTICLES,
+  DIFFERENCE_ALTERNANCE_CONTRAT_ARTICLE,
   ...OCTOBER_31_SECOND_BATCH_FIVE_ARTICLES,
   ...OCTOBER_31_FIVE_ARTICLES,
   ...OCTOBER_21_PORTAGE_FREELANCE_ARTICLES,

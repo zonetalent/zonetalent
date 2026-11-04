@@ -17,6 +17,171 @@ export interface BlogMeta {
 
 export const BLOG_METAS: BlogMeta[] = [
   {
+    "id": "art-gratification-stage-2026-france",
+    "slug": "gratification-stage-2026-france",
+    "title": "Gratification de stage 2026 : le taux horaire officiel",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-04",
+    "readTime": "8 min",
+    "excerpt": "En 2026, la gratification minimale de stage passe à 4,50 € par heure. Montant, calcul, conditions et exonérations : le point complet pour les stagiaires en France.",
+    "seoMetadata": {
+      "baliseTitle": "Gratification de stage 2026 : le taux horaire officiel",
+      "metaDescription": "En 2026, la gratification minimale de stage passe à 4,50 € par heure. Montant, calcul, conditions et exonérations : le point complet pour les stagiaires en France.",
+      "urlSlug": "gratification-stage-2026-france"
+    }
+  },
+  {
+    "id": "art-alternance-apprentissage-vs-professionnalisation-2026-guide",
+    "slug": "alternance-apprentissage-vs-professionnalisation",
+    "title": "Apprentissage vs professionnalisation : le comparatif 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-04",
+    "readTime": "9 min",
+    "excerpt": "Apprentissage ou professionnalisation ? Durée, âge, rémunération, formation : découvrez les différences clés pour choisir le contrat d’alternance adapté à votre profil en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Apprentissage vs professionnalisation : le comparatif 2026",
+      "metaDescription": "Apprentissage ou professionnalisation ? Durée, âge, rémunération, formation : découvrez les différences clés pour choisir le contrat d’alternance adapté à votre profil en 2026.",
+      "urlSlug": "alternance-apprentissage-vs-professionnalisation"
+    }
+  },
+  {
+    "id": "art-trouver-emploi-sans-inscription-rapide",
+    "slug": "trouver-emploi-sans-inscription-rapide",
+    "title": "Trouver un emploi sans inscription : le guide rapide",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-04",
+    "readTime": "8 min",
+    "excerpt": "Consulter les offres et postuler sans créer de compte, c’est possible. Méthode, plateformes et conseils pour une recherche d’emploi rapide et efficace en France.",
+    "seoMetadata": {
+      "baliseTitle": "Trouver un emploi sans inscription : le guide rapide",
+      "metaDescription": "Consulter les offres et postuler sans créer de compte, c’est possible. Méthode, plateformes et conseils pour une recherche d’emploi rapide et efficace en France.",
+      "urlSlug": "trouver-emploi-sans-inscription-rapide"
+    }
+  },
+  {
+    "id": "art-salaires-cadres-finance-paris-2026-fourchettes",
+    "slug": "salaires-cadres-finance-paris-2026",
+    "title": "Salaires cadres finance à Paris en 2026 : fourchettes",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-04",
+    "readTime": "9 min",
+    "excerpt": "Débutant, confirmé, senior : découvrez les fourchettes de salaires des cadres en finance à Paris en 2026, les facteurs qui font varier la rémunération et les pièges à éviter.",
+    "seoMetadata": {
+      "baliseTitle": "Salaires cadres finance à Paris en 2026 : fourchettes",
+      "metaDescription": "Débutant, confirmé, senior : découvrez les fourchettes de salaires des cadres en finance à Paris en 2026, les facteurs qui font varier la rémunération et les pièges à éviter.",
+      "urlSlug": "salaires-cadres-finance-paris-2026"
+    }
+  },
+  {
+    "id": "art-meilleures-plateformes-emploi-cadres-france-2026",
+    "slug": "meilleures-plateformes-emploi-cadres-france",
+    "title": "Meilleures plateformes emploi cadres en France 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-04",
+    "readTime": "9 min",
+    "excerpt": "APEC, Cadremploi, LinkedIn, Indeed : quelles plateformes choisir pour une recherche d’emploi cadre en France en 2026 ? Comparatif, usages et conseils concrets.",
+    "seoMetadata": {
+      "baliseTitle": "Meilleures plateformes emploi cadres en France 2026",
+      "metaDescription": "APEC, Cadremploi, LinkedIn, Indeed : quelles plateformes choisir pour une recherche d’emploi cadre en France en 2026 ? Comparatif, usages et conseils concrets.",
+      "urlSlug": "meilleures-plateformes-emploi-cadres-france"
+    }
+  },
+  {
+    "id": "art-portage-salarial-fonctionnement-france-2026",
+    "slug": "portage-salarial-fonctionnement-france",
+    "title": "Portage salarial fonctionnement France : guide du CDI",
+    "category": "Freelance",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-04",
+    "readTime": "9 min",
+    "excerpt": "Portage salarial fonctionnement France : découvrez le CDI, les avantages, les frais, le salaire et les droits du salarié porté pour bien choisir.",
+    "seoMetadata": {
+      "baliseTitle": "Portage salarial fonctionnement France : guide du CDI",
+      "metaDescription": "Portage salarial fonctionnement France : découvrez le CDI, les avantages, les frais, le salaire et les droits du salarié porté pour bien choisir.",
+      "urlSlug": "portage-salarial-fonctionnement-france"
+    }
+  },
+  {
+    "id": "art-freelance-vs-salarie-france-2026",
+    "slug": "freelance-vs-salarie-france-2026",
+    "title": "Freelance vs salarié France 2026 : quel statut choisir ?",
+    "category": "Freelance",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-04",
+    "readTime": "9 min",
+    "excerpt": "Freelance vs salarié France 2026 : comparez les revenus, les charges, la sécurité et la liberté avant de passer salarié à freelance.",
+    "seoMetadata": {
+      "baliseTitle": "Freelance vs salarié France 2026 : quel statut choisir ?",
+      "metaDescription": "Freelance vs salarié France 2026 : comparez les revenus, les charges, la sécurité et la liberté avant de passer salarié à freelance.",
+      "urlSlug": "freelance-vs-salarie-france-2026"
+    }
+  },
+  {
+    "id": "art-emploi-senior-plus-de-50-ans-france-2026",
+    "slug": "emploi-senior-plus-de-50-ans-france",
+    "title": "Emploi senior plus de 50 ans France : nos conseils",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-04",
+    "readTime": "9 min",
+    "excerpt": "Emploi senior plus de 50 ans France : découvrez nos conseils CV senior, les stratégies de recrutement et les solutions pour retrouver un emploi.",
+    "seoMetadata": {
+      "baliseTitle": "Emploi senior plus de 50 ans France : nos conseils",
+      "metaDescription": "Emploi senior plus de 50 ans France : découvrez nos conseils CV senior, les stratégies de recrutement et les solutions pour retrouver un emploi.",
+      "urlSlug": "emploi-senior-plus-de-50-ans-france"
+    }
+  },
+  {
+    "id": "art-negocier-salaire-entretien-embauche-2026",
+    "slug": "negocier-salaire-entretien-embauche",
+    "title": "Négocier son salaire entretien embauche : 8 conseils",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-04",
+    "readTime": "8 min",
+    "excerpt": "Négocier son salaire entretien embauche : découvrez 8 conseils, les bonnes phrases et la fourchette salariale pour obtenir une meilleure rémunération.",
+    "seoMetadata": {
+      "baliseTitle": "Négocier son salaire entretien embauche : 8 conseils",
+      "metaDescription": "Négocier son salaire entretien embauche : découvrez 8 conseils, les bonnes phrases et la fourchette salariale pour obtenir une meilleure rémunération.",
+      "urlSlug": "negocier-salaire-entretien-embauche"
+    }
+  },
+  {
+    "id": "art-conges-payes-rtt-droits-salarie-2026",
+    "slug": "conges-payes-rtt-droits-salarie-2026",
+    "title": "Congés payés et RTT en 2026 : droits du salarié",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-04",
+    "readTime": "8 min",
+    "excerpt": "Congés payés et RTT en 2026 : droits du salarié, calcul des jours, monétisation, arrêt maladie et règles pour bien poser vos congés sans litige.",
+    "seoMetadata": {
+      "baliseTitle": "Congés payés et RTT en 2026 : droits du salarié",
+      "metaDescription": "Congés payés et RTT en 2026 : droits du salarié, calcul des jours, monétisation, arrêt maladie et règles pour bien poser vos congés sans litige.",
+      "urlSlug": "conges-payes-rtt-droits-salarie-2026"
+    }
+  },
+  {
+    "id": "art-difference-alternance-contrat-2026",
+    "slug": "difference-alternance-contrat",
+    "title": "Différence alternance contrat : apprentissage ou professionnalisation, lequel choisir ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-04",
+    "readTime": "8 min",
+    "excerpt": "Apprentissage ou professionnalisation ? Âge, durée, salaire, aides : le tableau comparatif et les critères pour choisir le bon contrat d'alternance en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Différence alternance contrat : apprentissage ou pro (2026)",
+      "metaDescription": "Différence alternance contrat : apprentissage ou professionnalisation ? Âge, durée, salaire, aides et choix selon votre profil. Guide 2026 ZoneTalent.",
+      "urlSlug": "difference-alternance-contrat"
+    }
+  },
+  {
     "id": "art-teletravail-france-2026-reglementation",
     "slug": "teletravail-france-2026-reglementation",
     "title": "Télétravail France 2026 réglementation : vos droits",
@@ -437,8 +602,8 @@ export const BLOG_METAS: BlogMeta[] = [
     }
   },
   {
-    "id": "art-salaires-cadres-finance-paris-2026",
-    "slug": "salaires-cadres-finance-paris-2026",
+    "id": "art-salaires-cadres-finance-paris-2026-oct21",
+    "slug": "salaires-cadres-finance-paris-2026-grille",
     "title": "Salaires cadres finance à Paris en 2026 : la grille complète",
     "category": "Candidat",
     "author": "La Rédaction ZoneTalent",
@@ -448,7 +613,7 @@ export const BLOG_METAS: BlogMeta[] = [
     "seoMetadata": {
       "baliseTitle": "Salaires cadres finance à Paris en 2026 : la grille complète",
       "metaDescription": "Salaires des cadres en finance à Paris en 2026 : grille complète par métier et séniorité, contrôleur de gestion, DAF, CFO et VP Finance.",
-      "urlSlug": "salaires-cadres-finance-paris-2026"
+      "urlSlug": "salaires-cadres-finance-paris-2026-grille"
     }
   },
   {

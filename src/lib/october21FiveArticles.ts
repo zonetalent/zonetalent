@@ -385,8 +385,8 @@ export const OCTOBER_21_FIVE_ARTICLES: BlogArticle[] = [
   // ARTICLE 4 : SALAIRES DES CADRES EN FINANCE À PARIS EN 2026
   // =========================================================================
   {
-    id: "art-salaires-cadres-finance-paris-2026",
-    slug: "salaires-cadres-finance-paris-2026",
+    id: "art-salaires-cadres-finance-paris-2026-oct21",
+    slug: "salaires-cadres-finance-paris-2026-grille",
     title: "Salaires cadres finance à Paris en 2026 : la grille complète",
     category: "Candidat",
     readTime: "8 min",
@@ -397,7 +397,7 @@ export const OCTOBER_21_FIVE_ARTICLES: BlogArticle[] = [
     seoMetadata: {
       baliseTitle: "Salaires cadres finance à Paris en 2026 : la grille complète",
       metaDescription: "Salaires des cadres en finance à Paris en 2026 : grille complète par métier et séniorité, contrôleur de gestion, DAF, CFO et VP Finance.",
-      urlSlug: "salaires-cadres-finance-paris-2026",
+      urlSlug: "salaires-cadres-finance-paris-2026-grille",
       motClePrincipal: "Salaires cadres finance paris 2026",
       motsClesSecondaires: [
         "Grille salaire cadre finance",
