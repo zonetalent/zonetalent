@@ -17,78 +17,228 @@ export interface BlogMeta {
 
 export const BLOG_METAS: BlogMeta[] = [
   {
-    "id": "art-gratification-stage-2026-france",
-    "slug": "gratification-stage-2026-france",
-    "title": "Gratification de stage 2026 : le taux horaire officiel",
+    "id": "art-cdi-vs-cdd-que-choisir-indemnite-fin-contrat",
+    "slug": "cdi-vs-cdd-que-choisir-indemnite-fin-contrat",
+    "title": "CDI vs CDD : Que choisir et comment calculer l'indemnité ?",
     "category": "Réglementation",
     "author": "La Rédaction ZoneTalent",
-    "date": "2026-11-04",
+    "date": "2026-11-05",
     "readTime": "8 min",
-    "excerpt": "En 2026, la gratification minimale de stage passe à 4,50 € par heure. Montant, calcul, conditions et exonérations : le point complet pour les stagiaires en France.",
+    "excerpt": "Vous hésitez entre un CDI et un CDD ? Ce guide vous aide à choisir le contrat adapté et vous explique le fonctionnement de l'indemnité de fin de contrat.",
     "seoMetadata": {
-      "baliseTitle": "Gratification de stage 2026 : le taux horaire officiel",
-      "metaDescription": "En 2026, la gratification minimale de stage passe à 4,50 € par heure. Montant, calcul, conditions et exonérations : le point complet pour les stagiaires en France.",
+      "baliseTitle": "CDI vs CDD : Que choisir et comment calculer l'indemnité ?",
+      "metaDescription": "CDI vs CDD : que choisir pour votre carrière ? Découvrez les différences, les avantages et le calcul exact de l'indemnité de fin de contrat CDD.",
+      "urlSlug": "cdi-vs-cdd-que-choisir-indemnite-fin-contrat"
+    }
+  },
+  {
+    "id": "art-trouver-stage-ingenieur-france-offre-paris",
+    "slug": "trouver-stage-ingenieur-france-offre-paris",
+    "title": "Trouver un stage ingénieur en France : Guide et offres à Paris",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-05",
+    "readTime": "8 min",
+    "excerpt": "De la recherche à l'entretien, découvrez les meilleures stratégies pour trouver un stage d'ingénieur en France et décrocher une offre prestigieuse à Paris.",
+    "seoMetadata": {
+      "baliseTitle": "Trouver un stage ingénieur en France : Guide et offres à Paris",
+      "metaDescription": "Comment trouver un stage ingénieur en France ? Découvrez nos conseils pour décrocher la meilleure offre de stage ingénieur à Paris et lancer votre carrière.",
+      "urlSlug": "trouver-stage-ingenieur-france-offre-paris"
+    }
+  },
+  {
+    "id": "art-reussir-candidature-en-ligne-exemple-lettre-motivation-stage",
+    "slug": "reussir-candidature-en-ligne-exemple-lettre-motivation-stage",
+    "title": "Réussir sa candidature en ligne et exemple de lettre de motivation (Stage)",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-05",
+    "readTime": "8 min",
+    "excerpt": "Postuler sur internet nécessite de maîtriser les codes des logiciels de recrutement (ATS). Voici nos astuces et un modèle de lettre de motivation pour vos stages.",
+    "seoMetadata": {
+      "baliseTitle": "Réussir sa candidature en ligne et exemple de lettre de motivation (Stage)",
+      "metaDescription": "Comment réussir sa candidature en ligne ? Découvrez nos conseils pour passer les filtres RH et un exemple de lettre de motivation pour un stage percutante.",
+      "urlSlug": "reussir-candidature-en-ligne-exemple-lettre-motivation-stage"
+    }
+  },
+  {
+    "id": "art-emploi-finance-banque-paris-2026-offre-conseiller-bancaire",
+    "slug": "emploi-finance-banque-paris-2026-offre-conseiller-bancaire",
+    "title": "Emploi Finance Banque à Paris 2026 : Offres de Conseiller Bancaire",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-05",
+    "readTime": "8 min",
+    "excerpt": "Le secteur bancaire parisien évolue. Découvrez les opportunités de carrière en 2026 et comment décrocher une offre d'emploi de conseiller bancaire à Paris.",
+    "seoMetadata": {
+      "baliseTitle": "Emploi Finance Banque à Paris 2026 : Offres de Conseiller Bancaire",
+      "metaDescription": "Découvrez les tendances de l'emploi finance et banque à Paris en 2026. Trouvez votre prochaine offre d'emploi de conseiller bancaire à Paris avec notre guide.",
+      "urlSlug": "emploi-finance-banque-paris-2026-offre-conseiller-bancaire"
+    }
+  },
+  {
+    "id": "art-alternance-ile-de-france-tech-informatique-2026",
+    "slug": "alternance-ile-de-france-tech-informatique-2026",
+    "title": "Alternance Tech en Île-de-France : Offres Informatique 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-05",
+    "readTime": "9 min",
+    "excerpt": "L'année 2026 confirme la pénurie de talents dans le numérique. Découvrez comment trouver l'alternance en informatique idéale en Île-de-France.",
+    "seoMetadata": {
+      "baliseTitle": "Alternance Tech en Île-de-France : Offres Informatique 2026",
+      "metaDescription": "En recherche d'une alternance en Île-de-France dans le secteur tech ? Découvrez les tendances 2026 et trouvez votre offre d'alternance en informatique.",
+      "urlSlug": "alternance-ile-de-france-tech-informatique-2026"
+    }
+  },
+  {
+    "id": "art-gendarmerie-stage-3eme-2026",
+    "slug": "gendarmerie-stage-3eme",
+    "title": "Gendarmerie stage 3ème : comment obtenir une place ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-05",
+    "readTime": "8 min",
+    "excerpt": "Vous souhaitez effectuer votre stage de troisième dans une brigade de gendarmerie ? Découvrez les démarches pour présenter votre demande, les activités à observer et les conseils pour préparer votre expérience.",
+    "seoMetadata": {
+      "baliseTitle": "Gendarmerie stage 3ème : comment obtenir une place ?",
+      "metaDescription": "Gendarmerie stage 3ème : découvrez comment demander un stage d'observation, contacter une brigade et préparer votre candidature.",
+      "urlSlug": "gendarmerie-stage-3eme"
+    }
+  },
+  {
+    "id": "art-rapport-de-stage-exemple-2026",
+    "slug": "rapport-de-stage-exemple",
+    "title": "Rapport de stage : exemple, plan et conseils pratiques",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-05",
+    "readTime": "9 min",
+    "excerpt": "Découvrez comment rédiger un rapport de stage réussi grâce à un plan clair, des exemples de rédaction et des conseils pratiques.",
+    "seoMetadata": {
+      "baliseTitle": "Rapport de stage : exemple, plan et conseils pratiques",
+      "metaDescription": "Rapport de stage : découvrez un exemple complet, un plan détaillé et des conseils pour rédiger une introduction, un développement et une conclusion.",
+      "urlSlug": "rapport-de-stage-exemple"
+    }
+  },
+  {
+    "id": "art-pfe-signification-2026",
+    "slug": "pfe-signification",
+    "title": "PFE signification : définition, stage et exemples",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-05",
+    "readTime": "9 min",
+    "excerpt": "Que signifie PFE ? Découvrez la définition du projet de fin d'études, ses objectifs, son déroulement et les conseils pour réussir votre projet.",
+    "seoMetadata": {
+      "baliseTitle": "PFE signification : définition, stage et exemples",
+      "metaDescription": "PFE signification : découvrez ce que veut dire PFE, son objectif, les étapes du projet de fin d'études et les conseils pour réussir.",
+      "urlSlug": "pfe-signification"
+    }
+  },
+  {
+    "id": "art-pfa-signification-2026",
+    "slug": "pfa-signification",
+    "title": "PFA : signification, définition et exemples de projets",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-05",
+    "readTime": "8 min",
+    "excerpt": "Que signifie PFA dans les études ? Découvrez les interprétations possibles, les exemples de projets et les différences entre PFA et PFE.",
+    "seoMetadata": {
+      "baliseTitle": "PFA : signification, définition et exemples de projets",
+      "metaDescription": "PFA signification : découvrez la définition du PFA, ses objectifs, des exemples de projets et les différences entre PFA et PFE.",
+      "urlSlug": "pfa-signification"
+    }
+  },
+  {
+    "id": "art-cv-ou-curriculum-vitae-2026",
+    "slug": "cv-ou-curriculum-vitae",
+    "title": "CV ou curriculum vitae : définition et conseils ATS",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-05",
+    "readTime": "9 min",
+    "excerpt": "CV ou curriculum vitae : découvrez la définition, les rubriques essentielles et les conseils pour créer un CV professionnel compatible avec les logiciels ATS.",
+    "seoMetadata": {
+      "baliseTitle": "CV ou curriculum vitae : définition et conseils ATS",
+      "metaDescription": "CV ou curriculum vitae : découvrez les différences, les informations à inclure et comment optimiser votre CV pour les logiciels ATS.",
+      "urlSlug": "cv-ou-curriculum-vitae"
+    }
+  },
+  {
+    "id": "art-gratification-stage-2026-france",
+    "slug": "gratification-stage-2026-france",
+    "title": "Gratification de stage 2026 en France : montant et calcul",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-05",
+    "readTime": "8 min",
+    "excerpt": "Quel est le montant de la gratification de stage 2026 en France ? Taux horaire minimum, conditions, calcul et pièges à éviter : tout ce qu’il faut savoir avant de signer votre convention.",
+    "seoMetadata": {
+      "baliseTitle": "Gratification de stage 2026 en France : montant et calcul",
+      "metaDescription": "Gratification de stage 2026 en France : le taux horaire minimum est de 4,50 €. Découvrez qui y a droit, comment la calculer et quelles erreurs éviter.",
       "urlSlug": "gratification-stage-2026-france"
     }
   },
   {
-    "id": "art-alternance-apprentissage-vs-professionnalisation-2026-guide",
+    "id": "art-alternance-apprentissage-vs-professionnalisation",
     "slug": "alternance-apprentissage-vs-professionnalisation",
-    "title": "Apprentissage vs professionnalisation : le comparatif 2026",
+    "title": "Alternance : apprentissage vs professionnalisation en 2026",
     "category": "Candidat",
     "author": "La Rédaction ZoneTalent",
-    "date": "2026-11-04",
+    "date": "2026-11-05",
     "readTime": "9 min",
-    "excerpt": "Apprentissage ou professionnalisation ? Durée, âge, rémunération, formation : découvrez les différences clés pour choisir le contrat d’alternance adapté à votre profil en 2026.",
+    "excerpt": "Contrat d’apprentissage ou de professionnalisation ? Public, rémunération, objectif, durée : le comparatif clair pour faire le bon choix en alternance.",
     "seoMetadata": {
-      "baliseTitle": "Apprentissage vs professionnalisation : le comparatif 2026",
-      "metaDescription": "Apprentissage ou professionnalisation ? Durée, âge, rémunération, formation : découvrez les différences clés pour choisir le contrat d’alternance adapté à votre profil en 2026.",
+      "baliseTitle": "Alternance : apprentissage vs professionnalisation en 2026",
+      "metaDescription": "Alternance apprentissage vs professionnalisation : rémunération, public, durée, objectif. Comparez les deux contrats et choisissez le bon pour votre projet.",
       "urlSlug": "alternance-apprentissage-vs-professionnalisation"
     }
   },
   {
-    "id": "art-trouver-emploi-sans-inscription-rapide",
-    "slug": "trouver-emploi-sans-inscription-rapide",
-    "title": "Trouver un emploi sans inscription : le guide rapide",
+    "id": "art-trouver-emploi-sans-inscription",
+    "slug": "trouver-emploi-sans-inscription",
+    "title": "Trouver un emploi sans inscription : méthodes qui marchent",
     "category": "Candidat",
     "author": "La Rédaction ZoneTalent",
-    "date": "2026-11-04",
+    "date": "2026-11-05",
     "readTime": "8 min",
-    "excerpt": "Consulter les offres et postuler sans créer de compte, c’est possible. Méthode, plateformes et conseils pour une recherche d’emploi rapide et efficace en France.",
+    "excerpt": "Pas envie de créer un compte de plus ? Découvrez comment consulter des offres, postuler et suivre le marché de l’emploi en France avec un minimum de formalités.",
     "seoMetadata": {
-      "baliseTitle": "Trouver un emploi sans inscription : le guide rapide",
-      "metaDescription": "Consulter les offres et postuler sans créer de compte, c’est possible. Méthode, plateformes et conseils pour une recherche d’emploi rapide et efficace en France.",
-      "urlSlug": "trouver-emploi-sans-inscription-rapide"
+      "baliseTitle": "Trouver un emploi sans inscription : méthodes qui marchent",
+      "metaDescription": "Trouver un emploi sans inscription, c’est possible : consultez les offres sans compte, postulez par e-mail et évitez les pièges. Nos conseils pour la France.",
+      "urlSlug": "trouver-emploi-sans-inscription"
     }
   },
   {
-    "id": "art-salaires-cadres-finance-paris-2026-fourchettes",
+    "id": "art-salaires-cadres-finance-paris-2026",
     "slug": "salaires-cadres-finance-paris-2026",
-    "title": "Salaires cadres finance à Paris en 2026 : fourchettes",
+    "title": "Salaires cadres finance Paris 2026 : fourchettes et repères",
     "category": "Candidat",
     "author": "La Rédaction ZoneTalent",
-    "date": "2026-11-04",
+    "date": "2026-11-05",
     "readTime": "9 min",
-    "excerpt": "Débutant, confirmé, senior : découvrez les fourchettes de salaires des cadres en finance à Paris en 2026, les facteurs qui font varier la rémunération et les pièges à éviter.",
+    "excerpt": "Combien gagne un cadre de la finance à Paris en 2026 ? Médiane, fourchettes par poste, part variable et conseils de négociation, avec les sources à l’appui.",
     "seoMetadata": {
-      "baliseTitle": "Salaires cadres finance à Paris en 2026 : fourchettes",
-      "metaDescription": "Débutant, confirmé, senior : découvrez les fourchettes de salaires des cadres en finance à Paris en 2026, les facteurs qui font varier la rémunération et les pièges à éviter.",
+      "baliseTitle": "Salaires cadres finance Paris 2026 : fourchettes et repères",
+      "metaDescription": "Salaires cadres finance Paris 2026 : médiane, fourchettes par poste, fixe et variable, écart avec la province. Repères pour négocier votre rémunération.",
       "urlSlug": "salaires-cadres-finance-paris-2026"
     }
   },
   {
-    "id": "art-meilleures-plateformes-emploi-cadres-france-2026",
-    "slug": "meilleures-plateformes-emploi-cadres-france",
-    "title": "Meilleures plateformes emploi cadres en France 2026",
+    "id": "art-meilleures-plateformes-emploi-france",
+    "slug": "meilleures-plateformes-emploi-france",
+    "title": "Meilleures plateformes emploi France : comparatif 2026",
     "category": "Candidat",
     "author": "La Rédaction ZoneTalent",
-    "date": "2026-11-04",
+    "date": "2026-11-05",
     "readTime": "9 min",
-    "excerpt": "APEC, Cadremploi, LinkedIn, Indeed : quelles plateformes choisir pour une recherche d’emploi cadre en France en 2026 ? Comparatif, usages et conseils concrets.",
+    "excerpt": "Quelles sont les meilleures plateformes emploi en France ? Comparatif des sites généralistes, cadres et jeunes diplômés, avec nos conseils pour les utiliser efficacement.",
     "seoMetadata": {
-      "baliseTitle": "Meilleures plateformes emploi cadres en France 2026",
-      "metaDescription": "APEC, Cadremploi, LinkedIn, Indeed : quelles plateformes choisir pour une recherche d’emploi cadre en France en 2026 ? Comparatif, usages et conseils concrets.",
-      "urlSlug": "meilleures-plateformes-emploi-cadres-france"
+      "baliseTitle": "Meilleures plateformes emploi France : comparatif 2026",
+      "metaDescription": "Meilleures plateformes emploi France : France Travail, Apec, LinkedIn, Indeed, HelloWork… Comparez leurs atouts et choisissez les sites adaptés à votre profil.",
+      "urlSlug": "meilleures-plateformes-emploi-france"
     }
   },
   {
@@ -617,8 +767,8 @@ export const BLOG_METAS: BlogMeta[] = [
     }
   },
   {
-    "id": "art-meilleures-plateformes-emploi-france-2026",
-    "slug": "meilleures-plateformes-emploi-france-2026",
+    "id": "art-meilleures-plateformes-emploi-france-2026-oct21",
+    "slug": "meilleures-plateformes-emploi-france-2026-oct21",
     "title": "Meilleures plateformes d'emploi en France en 2026 : comparatif",
     "category": "Candidat",
     "author": "La Rédaction ZoneTalent",
@@ -628,7 +778,7 @@ export const BLOG_METAS: BlogMeta[] = [
     "seoMetadata": {
       "baliseTitle": "Meilleures plateformes d'emploi en France en 2026 : comparatif",
       "metaDescription": "Meilleures plateformes d'emploi en France en 2026 : comparatif complet entre France Travail, Indeed, APEC, Welcome to the Jungle et LinkedIn.",
-      "urlSlug": "meilleures-plateformes-emploi-france-2026"
+      "urlSlug": "meilleures-plateformes-emploi-france-2026-oct21"
     }
   },
   {

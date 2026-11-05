@@ -752,8 +752,8 @@ export const SALAIRES_CADRES_FINANCE_PARIS_2026_ARTICLE: BlogArticle = {
 };
 
 export const MEILLEURES_PLATEFORMES_EMPLOI_FRANCE_2026_ARTICLE: BlogArticle = {
-  id: "art-meilleures-plateformes-emploi-france-2026",
-  slug: "meilleures-plateformes-emploi-france-2026",
+  id: "art-meilleures-plateformes-emploi-france-2026-sep",
+  slug: "meilleures-plateformes-emploi-france-2026-sep",
   title: "Meilleures plateformes emploi France : comparatif 2026",
   category: "Candidat",
   excerpt: "Comparez les meilleures plateformes emploi en France en 2026 : France Travail, Indeed, LinkedIn, Apec, HelloWork et ZoneTalent.",
@@ -764,7 +764,7 @@ export const MEILLEURES_PLATEFORMES_EMPLOI_FRANCE_2026_ARTICLE: BlogArticle = {
   seoMetadata: {
     baliseTitle: "Meilleures plateformes emploi France : comparatif 2026",
     metaDescription: "Comparez les meilleures plateformes emploi en France en 2026 : France Travail, Indeed, LinkedIn, Apec, HelloWork et ZoneTalent.",
-    urlSlug: "meilleures-plateformes-emploi-france-2026",
+    urlSlug: "meilleures-plateformes-emploi-france-2026-sep",
     motClePrincipal: "meilleures plateformes emploi france",
     motsClesSecondaires: [
       "comparatif site emploi france",

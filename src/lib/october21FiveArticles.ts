@@ -513,8 +513,8 @@ export const OCTOBER_21_FIVE_ARTICLES: BlogArticle[] = [
   // ARTICLE 5 : MEILLEURES PLATEFORMES D'EMPLOI EN FRANCE EN 2026
   // =========================================================================
   {
-    id: "art-meilleures-plateformes-emploi-france-2026",
-    slug: "meilleures-plateformes-emploi-france-2026",
+    id: "art-meilleures-plateformes-emploi-france-2026-oct21",
+    slug: "meilleures-plateformes-emploi-france-2026-oct21",
     title: "Meilleures plateformes d'emploi en France en 2026 : comparatif",
     category: "Candidat",
     readTime: "8 min",
@@ -525,7 +525,7 @@ export const OCTOBER_21_FIVE_ARTICLES: BlogArticle[] = [
     seoMetadata: {
       baliseTitle: "Meilleures plateformes d'emploi en France en 2026 : comparatif",
       metaDescription: "Meilleures plateformes d'emploi en France en 2026 : comparatif complet entre France Travail, Indeed, APEC, Welcome to the Jungle et LinkedIn.",
-      urlSlug: "meilleures-plateformes-emploi-france-2026",
+      urlSlug: "meilleures-plateformes-emploi-france-2026-oct21",
       motClePrincipal: "Meilleures plateformes emploi france",
       motsClesSecondaires: [
         "Plateforme emploi gratuite france",

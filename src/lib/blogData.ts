@@ -1,3 +1,5 @@
+import { NOVEMBER_5_NEW_ARTICLES } from './november5NewArticles';
+import { NOVEMBER_5_FIVE_ARTICLES } from './november5FiveArticles';
 import { NOVEMBER_4_CADRES_STAGES_ARTICLES } from './november4CadresStagesArticles';
 import { NOVEMBER_4_FIVE_ARTICLES } from './november4FiveArticles';
 import { DIFFERENCE_ALTERNANCE_CONTRAT_ARTICLE } from './differenceAlternanceContratArticle';
@@ -96,6 +98,8 @@ export interface BlogArticle {
 }
 
 export const BLOG_ARTICLES: BlogArticle[] = [
+  ...NOVEMBER_5_NEW_ARTICLES,
+  ...NOVEMBER_5_FIVE_ARTICLES,
   ...NOVEMBER_4_CADRES_STAGES_ARTICLES,
   ...NOVEMBER_4_FIVE_ARTICLES,
   DIFFERENCE_ALTERNANCE_CONTRAT_ARTICLE,
