@@ -904,16 +904,6 @@ export default function CVCheckerView() {
           </p>
         </div>
 
-        {/* MEDIAVINE AD SLOT: CV CHECKER TOP LEADERBOARD */}
-        <div className="py-2">
-          <AdSlot
-            id="mediavine-ad-cvchecker-top"
-            adUnit="zonetalent_cvchecker_top"
-            format="leaderboard"
-            className="max-w-4xl mx-auto"
-          />
-        </div>
-
         {/* Diagnostic Panel Wrapper */}
         <article 
           id="ats-diagnostic-panel" 

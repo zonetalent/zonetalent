@@ -62,7 +62,6 @@ export default function AdSlot({
       const hasSubstantiveChildren = Array.from(el.children).some(
         (child: Element) => 
           !child.classList.contains("sr-only") && 
-          !child.classList.contains("ad-fallback-placeholder") && 
           child.tagName !== "SPAN"
       );
 
@@ -112,20 +111,10 @@ export default function AdSlot({
       data-ad-slot={adSlot || adUnit}
       data-mv-ad={adUnit}
       data-journey-ad={adUnit}
-      style={{ minHeight: heightStyle }}
+      style={isFilled ? { minHeight: heightStyle } : undefined}
       role="region"
       aria-label="Espace publicitaire"
     >
-      {!isFilled && (
-        <div className="ad-fallback-placeholder flex flex-col items-center justify-center text-center p-3 select-none pointer-events-none w-full h-full text-slate-400">
-          <span className="text-[10px] font-bold tracking-widest text-slate-400 uppercase font-mono">
-            Publicité • Espace Annonceur
-          </span>
-          <span className="text-[11px] text-slate-400/80 mt-1">
-            ZoneTalent Partenaires
-          </span>
-        </div>
-      )}
       <span className="sr-only">Espace publicitaire Mediavine</span>
     </div>
   );

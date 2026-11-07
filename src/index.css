@@ -50,6 +50,7 @@ h1, h2, h3, .font-heading {
    - Formats standards Journey by Mediavine & Google Ad Manager
    - Réservation d'espace Anti-CLS pour éviter les décalages visuels
 */
+/* Emplacements publicitaires Journey by Mediavine & Réseau */
 .ad-slot,
 .ad-placeholder,
 .ad-container,
@@ -63,19 +64,20 @@ h1, h2, h3, .font-heading {
   max-width: 100%;
   box-sizing: border-box;
   clear: both;
-  display: flex !important;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  margin-top: 20px !important;
-  margin-bottom: 20px !important;
-  padding: 12px 10px;
-  background-color: #f8fafc;
-  border: 1px dashed #cbd5e1;
-  border-radius: 12px;
+  display: block;
   text-align: center;
-  contain: layout style;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
+  transition: opacity 0.2s ease;
+}
+
+/* Tant qu'aucune annonce n'est injectée, l'emplacement reste discret et transparent (aucun cadre vide ni faux encart) */
+.ad-slot:not(.ad-slot-filled):not(:has(iframe)):not(:has(img)):not(:has([data-mv-rendered])):not(:has(.mv-ad-content)),
+.mediavine-ad:not(.ad-slot-filled):not(:has(iframe)):not(:has(img)):not(:has([data-mv-rendered])):not(:has(.mv-ad-content)) {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  min-height: 0 !important;
+  height: auto !important;
 }
 
 /* Emplacement rempli avec l'annonce active (iframe, image ou tag Mediavine) */
@@ -86,53 +88,50 @@ h1, h2, h3, .font-heading {
 .ad-slot:has(img),
 .ad-slot:has([data-mv-rendered]),
 .ad-slot:has(.mv-ad-content) {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 20px auto !important;
+  padding: 14px 12px;
   background-color: #ffffff !important;
   border: 1px solid #e2e8f0 !important;
   border-radius: 12px;
-  padding: 14px 12px;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
 }
 
-/* Formats spécifiques Anti-CLS */
-/* Leaderboard / Bannières horizontales */
-.ad-slot.ad-slot-leaderboard,
-.ad-slot.ad-slot-banner,
+/* Formats spécifiques Anti-CLS lors du remplissage */
 .ad-slot-filled.ad-slot-leaderboard,
 .ad-slot-filled.ad-slot-banner {
   min-height: 90px !important;
   max-width: 970px;
 }
 
-/* Pavés rectangulaires et annonces in-content */
-.ad-slot.ad-slot-rectangle,
-.ad-slot.ad-slot-incontent,
 .ad-slot-filled.ad-slot-rectangle,
 .ad-slot-filled.ad-slot-incontent {
   min-height: 250px !important;
 }
 
-/* Billboard grand format */
-.ad-slot.ad-slot-billboard,
 .ad-slot-filled.ad-slot-billboard {
   min-height: 250px !important;
   max-width: 970px;
 }
 
 /* Sidebar Ad Slots (Half-Page 300x600 ou MPU 300x250) */
-aside .ad-slot,
-aside .journey-ad,
-aside .mediavine-ad,
-aside .mv-ad-box,
-.sidebar-content .ad-slot,
-.sidebar-content .journey-ad,
-.sidebar-content .mediavine-ad,
-.sidebar-content .mv-ad-box {
+aside .ad-slot.ad-slot-filled,
+aside .journey-ad.ad-slot-filled,
+aside .mediavine-ad.ad-slot-filled,
+aside .mv-ad-box.ad-slot-filled,
+.sidebar-content .ad-slot.ad-slot-filled,
+.sidebar-content .journey-ad.ad-slot-filled,
+.sidebar-content .mediavine-ad.ad-slot-filled,
+.sidebar-content .mv-ad-box.ad-slot-filled {
   min-height: 250px;
   max-width: 336px;
 }
 @media (min-width: 1024px) {
-  aside .ad-slot.ad-slot-halfpage,
-  .sidebar-content .ad-slot.ad-slot-halfpage {
+  aside .ad-slot.ad-slot-filled.ad-slot-halfpage,
+  .sidebar-content .ad-slot.ad-slot-filled.ad-slot-halfpage {
     min-height: 600px !important;
     max-width: 300px;
   }
