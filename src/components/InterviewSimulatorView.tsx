@@ -1544,16 +1544,25 @@ export default function InterviewSimulatorView() {
         )}
       </AnimatePresence>
 
+      {/* MEDIAVINE AD SLOT: INTERVIEW TOP LEADERBOARD */}
+      <div className="py-2 mb-6">
+        <AdSlot
+          id="mediavine-ad-interview-top"
+          adUnit="zonetalent_interview_top"
+          format="leaderboard"
+          className="max-w-6xl mx-auto"
+        />
+      </div>
+
       {/* Main Grid Content Area */}
       <main className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         
-        {/* Left Side Column: Main Interactive Cards - Protégé de toute pub */}
+        {/* Left Side Column: Main Interactive Cards */}
         <article 
-          className="lg:col-span-8 space-y-6 entry-content main-content no-ads mv-no-ads no-ad-zone" 
+          className="lg:col-span-8 space-y-6 entry-content main-content" 
           id="interview-simulator-main-article"
-          data-mv-no-ads="true"
-          data-ad-density="low"
-          data-page-group="group-b"
+          data-ad-density="high"
+          data-page-group="group-a"
         >
           
           {/* COURSE SETUP CARD (visible in course mode if not active yet) */}

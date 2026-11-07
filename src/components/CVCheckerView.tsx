@@ -904,13 +904,22 @@ export default function CVCheckerView() {
           </p>
         </div>
 
-        {/* Diagnostic Panel Wrapper - Outil interactif avec exclusion publicitaire */}
+        {/* MEDIAVINE AD SLOT: CV CHECKER TOP LEADERBOARD */}
+        <div className="py-2">
+          <AdSlot
+            id="mediavine-ad-cvchecker-top"
+            adUnit="zonetalent_cvchecker_top"
+            format="leaderboard"
+            className="max-w-4xl mx-auto"
+          />
+        </div>
+
+        {/* Diagnostic Panel Wrapper */}
         <article 
           id="ats-diagnostic-panel" 
-          className="bg-white rounded-2xl shadow-sm border border-slate-100 p-6 sm:p-8 space-y-6 entry-content main-content no-ads mv-no-ads no-ad-zone"
-          data-mv-no-ads="true"
-          data-ad-density="low"
-          data-page-group="group-b"
+          className="bg-white rounded-2xl shadow-sm border border-slate-100 p-6 sm:p-8 space-y-6 entry-content main-content"
+          data-ad-density="high"
+          data-page-group="group-a"
         >
           <div>
             <div className="flex justify-between items-center mb-3">

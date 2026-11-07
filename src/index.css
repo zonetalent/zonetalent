@@ -47,7 +47,8 @@ h1, h2, h3, .font-heading {
    - Utilise min-height fixe plutôt que height: auto pour garantir un CLS proche de 0 quand l'annonce est présente
    - Espacement minimal de 24px haut et bas pour isoler le bloc du contenu éditorial
    - Habillage visuel neutre (#f8f9fa) et arrondi (rounded-xl) selon la charte du site
-   - COLLAPSE AUTOMATIQUE : si aucune annonce n'est injectée, l'emplacement est masqué pour ne pas afficher de cadre gris vide ou de label "PUBLICITÉ" sans contenu
+   - Formats standards Journey by Mediavine & Google Ad Manager
+   - Réservation d'espace Anti-CLS pour éviter les décalages visuels
 */
 .ad-slot,
 .ad-placeholder,
@@ -62,9 +63,22 @@ h1, h2, h3, .font-heading {
   max-width: 100%;
   box-sizing: border-box;
   clear: both;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+  padding: 12px 10px;
+  background-color: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  text-align: center;
+  contain: layout style;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
-/* Emplacement rempli avec une vraie annonce publicitaire */
+/* Emplacement rempli avec l'annonce active (iframe, image ou tag Mediavine) */
 .ad-slot.ad-slot-filled,
 .mediavine-ad.ad-slot-filled,
 .journey-ad.ad-slot-filled,
@@ -72,89 +86,59 @@ h1, h2, h3, .font-heading {
 .ad-slot:has(img),
 .ad-slot:has([data-mv-rendered]),
 .ad-slot:has(.mv-ad-content) {
-  display: flex !important;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  margin-top: 24px !important;
-  margin-bottom: 24px !important;
-  padding: 14px 12px;
-  background-color: #f8f9fa; /* Fond neutre différencié */
-  border: 1px solid #e2e8f0;
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
   border-radius: 12px;
-  min-height: 250px;
-  contain: layout style;
-  content-visibility: auto;
-  contain-intrinsic-size: auto 250px;
+  padding: 14px 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
 }
 
-/* Emplacement non rempli / vide : masquer totalement pour ne pas laisser de boîte vide ni de texte "PUBLICITÉ" */
-.ad-slot.ad-slot-empty,
-.mediavine-ad.ad-slot-empty,
-.journey-ad.ad-slot-empty,
-.mv-ad-box.ad-slot-empty,
-div#mediavine-ad-sec-2.ad-slot-empty,
-.ad-slot:not(.ad-slot-filled):not(:has(iframe)):not(:has(img)):not(:has([data-mv-rendered])):not(:has(.mv-ad-content)),
-.mediavine-ad:not(.ad-slot-filled):not(:has(iframe)):not(:has(img)):not(:has([data-mv-rendered])):not(:has(.mv-ad-content)) {
-  display: none !important;
-  visibility: hidden !important;
-  height: 0 !important;
-  min-height: 0 !important;
-  max-height: 0 !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border: none !important;
-  background: transparent !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
-}
-
-/* 2. Formats spécifiques Anti-CLS */
-/* Mobile Leaderboard / Banner */
-.ad-slot-filled.ad-slot-mobile-banner,
+/* Formats spécifiques Anti-CLS */
+/* Leaderboard / Bannières horizontales */
+.ad-slot.ad-slot-leaderboard,
+.ad-slot.ad-slot-banner,
+.ad-slot-filled.ad-slot-leaderboard,
 .ad-slot-filled.ad-slot-banner {
-  min-height: 90px;
-  contain-intrinsic-size: auto 90px;
+  min-height: 90px !important;
+  max-width: 970px;
 }
 
-/* Desktop Leaderboard / Billboard */
-@media (min-width: 768px) {
-  .ad-slot-filled.ad-slot-leaderboard {
-    min-height: 90px;
-    contain-intrinsic-size: auto 90px;
-  }
+/* Pavés rectangulaires et annonces in-content */
+.ad-slot.ad-slot-rectangle,
+.ad-slot.ad-slot-incontent,
+.ad-slot-filled.ad-slot-rectangle,
+.ad-slot-filled.ad-slot-incontent {
+  min-height: 250px !important;
 }
-@media (min-width: 1024px) {
-  .ad-slot-filled.ad-slot-billboard {
-    min-height: 250px;
-    contain-intrinsic-size: auto 250px;
-  }
+
+/* Billboard grand format */
+.ad-slot.ad-slot-billboard,
+.ad-slot-filled.ad-slot-billboard {
+  min-height: 250px !important;
+  max-width: 970px;
 }
 
 /* Sidebar Ad Slots (Half-Page 300x600 ou MPU 300x250) */
-aside .ad-slot-filled,
-aside .journey-ad.ad-slot-filled,
-aside .mediavine-ad.ad-slot-filled,
-aside .mv-ad-box.ad-slot-filled,
-.sidebar-content .ad-slot-filled,
-.sidebar-content .journey-ad.ad-slot-filled,
-.sidebar-content .mediavine-ad.ad-slot-filled,
-.sidebar-content .mv-ad-box.ad-slot-filled {
+aside .ad-slot,
+aside .journey-ad,
+aside .mediavine-ad,
+aside .mv-ad-box,
+.sidebar-content .ad-slot,
+.sidebar-content .journey-ad,
+.sidebar-content .mediavine-ad,
+.sidebar-content .mv-ad-box {
   min-height: 250px;
-  contain-intrinsic-size: auto 250px;
+  max-width: 336px;
 }
 @media (min-width: 1024px) {
-  aside .ad-slot-filled.ad-slot-halfpage,
-  .sidebar-content .ad-slot-filled.ad-slot-halfpage {
-    min-height: 600px;
-    contain-intrinsic-size: auto 600px;
+  aside .ad-slot.ad-slot-halfpage,
+  .sidebar-content .ad-slot.ad-slot-halfpage {
+    min-height: 600px !important;
+    max-width: 300px;
   }
 }
 
-/* 3. Habillage Visuel & Label "PUBLICITÉ" discret
-   - Texte discret, uppercase, taille 10px, couleur grise ~#9ca3af, espacement lettrage
-   - Affiché UNIQUEMENT si l'annonce est effectivement remplie
-*/
+/* Label discret "PUBLICITÉ" affiché en haut de l'annonce */
 .ad-label,
 .ad-slot-filled::before,
 .ad-slot:has(iframe)::before,
@@ -167,24 +151,13 @@ aside .mv-ad-box.ad-slot-filled,
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.1em;
-  color: #9ca3af;
+  color: #94a3b8;
   text-transform: uppercase;
   margin-bottom: 8px;
   text-align: center;
   line-height: 1;
   user-select: none;
   pointer-events: none;
-}
-
-/* Masquer le label si l'annonce est vide */
-.ad-slot.ad-slot-empty::before,
-.mediavine-ad.ad-slot-empty::before,
-.journey-ad.ad-slot-empty::before,
-.mv-ad-box.ad-slot-empty::before,
-div#mediavine-ad-sec-2.ad-slot-empty::before,
-.ad-slot:not(.ad-slot-filled):not(:has(iframe)):not(:has(img)):not(:has([data-mv-rendered])):not(:has(.mv-ad-content))::before {
-  display: none !important;
-  content: none !important;
 }
 
 /* Exemption du label haut pour les bannières adhésives sticky footer */

@@ -18,6 +18,7 @@ import {
   Info
 } from "lucide-react";
 import { getLastApplication, ApplicationResult } from "../lib/applicationsService";
+import AdSlot from "./AdSlot";
 
 interface ApplicationConfirmationViewProps {
   offerTitle?: string;
@@ -75,6 +76,16 @@ export default function ApplicationConfirmationView({
           <span>/</span>
           <span className="text-slate-900 font-semibold" aria-current="page">Confirmation de candidature</span>
         </nav>
+
+        {/* MEDIAVINE AD SLOT: CONFIRMATION TOP LEADERBOARD */}
+        <div className="py-2">
+          <AdSlot
+            id="mediavine-ad-confirm-top"
+            adUnit="zonetalent_confirm_top"
+            format="leaderboard"
+            className="max-w-4xl mx-auto"
+          />
+        </div>
 
         {/* 1. CARTE PRINCIPALE : MESSAGE OFFICIEL DE CONFIRMATION */}
         <section
@@ -288,6 +299,16 @@ export default function ApplicationConfirmationView({
             </button>
           </div>
         </section>
+
+        {/* MEDIAVINE AD SLOT: CONFIRMATION BOTTOM INCONTENT */}
+        <div className="py-4">
+          <AdSlot
+            id="mediavine-ad-confirm-bottom"
+            adUnit="zonetalent_confirm_bottom"
+            format="incontent"
+            className="max-w-4xl mx-auto"
+          />
+        </div>
 
         {/* 4. ACTIONS DE NAVIGATION */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">

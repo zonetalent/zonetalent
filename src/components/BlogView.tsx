@@ -1046,6 +1046,16 @@ export default function BlogView({ initialArticleSlug, onSelectArticle, onNaviga
           {/* Return button */}
         </div>
 
+        {/* MEDIAVINE AD SLOT: ARTICLE TOP LEADERBOARD */}
+        <div className="py-2">
+          <AdSlot
+            id="mediavine-ad-blog-article-top"
+            adUnit="zonetalent_blog_article_top"
+            format="leaderboard"
+            className="max-w-4xl mx-auto"
+          />
+        </div>
+
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
           {/* Article detail card */}
           <article 
@@ -1203,12 +1213,10 @@ export default function BlogView({ initialArticleSlug, onSelectArticle, onNaviga
                       {section.paragraphs.map((para, pIdx) => {
                         const content = renderParagraphContent(para, pIdx, false, onNavigateToOffers);
 
-                        // Insertion d'un emplacement publicitaire Mediavine entre les paragraphes
-                        // On insère après le 2e paragraphe d'une section si elle compte au moins 3 paragraphes,
-                        // et on évite les doublons ou conflits avec les bannières d'outils
+                        // Insertion d'un emplacement publicitaire Mediavine régulier et harmonieux
                         const shouldShowInContentAd = 
-                          pIdx === 1 && 
-                          section.paragraphs.length >= 3 && 
+                          ((pIdx === 1 && section.paragraphs.length >= 2) || 
+                           (pIdx === 0 && section.paragraphs.length === 1 && sIdx % 2 === 1)) && 
                           !para.includes("verificateur-cv-ats-gratuit");
 
                         return (
@@ -1584,6 +1592,16 @@ export default function BlogView({ initialArticleSlug, onSelectArticle, onNaviga
               className="sticky top-24"
             />
           </aside>
+        </div>
+
+        {/* MEDIAVINE AD SLOT: ARTICLE BOTTOM LEADERBOARD */}
+        <div className="max-w-4xl mx-auto pt-6">
+          <AdSlot
+            id="mediavine-ad-blog-article-bottom"
+            adUnit="zonetalent_blog_article_bottom"
+            format="leaderboard"
+            className="w-full"
+          />
         </div>
 
         {/* SECTION COMMENTAIRES ET AVIS DES LECTEURS */}

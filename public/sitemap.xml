@@ -127,6 +127,174 @@
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
+  <!-- Guide Conseils : Meilleurs sites emploi jeunes diplômés en France : le guide 2026 -->
+  <url>
+    <loc>https://zonetalent.net/meilleurs-sites-emploi-jeunes-diplomes-france/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Recruteur : Intégration nouveau collaborateur : le guide complet pour réussir -->
+  <url>
+    <loc>https://zonetalent.net/integration-nouveau-collaborateur-guide/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Meilleurs sites emploi pour un recrutement urgent en France -->
+  <url>
+    <loc>https://zonetalent.net/meilleurs-sites-emploi-recrutement-urgent-france/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Rapport de fin de stage : structure, rédaction et conseils -->
+  <url>
+    <loc>https://zonetalent.net/rapport-de-fin-de-stage/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Méthode STAR : réussir son entretien d'embauche -->
+  <url>
+    <loc>https://zonetalent.net/methode-star-reussir-entretien/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Recruteur : Sites emploi France et outils de tri des candidatures -->
+  <url>
+    <loc>https://zonetalent.net/sites-emploi-france-tri-candidatures/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Recruteur : Processus de recrutement STAR : guide pour les RH -->
+  <url>
+    <loc>https://zonetalent.net/processus-recrutement-star/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Question entretien : comment préparer ses réponses ? -->
+  <url>
+    <loc>https://zonetalent.net/question-entretien-reponses/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Questions entretien d'embauche : 25 exemples et réponses -->
+  <url>
+    <loc>https://zonetalent.net/questions-entretien-embauche-exemples/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Meilleurs sites emploi pour les hauts salaires en France -->
+  <url>
+    <loc>https://zonetalent.net/sites-emploi-hauts-salaires-france/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Job Search Strategies : trouver un emploi en France -->
+  <url>
+    <loc>https://zonetalent.net/job-search-strategies-france/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Recruteur : Ressources pour recruter un assistant administratif en France -->
+  <url>
+    <loc>https://zonetalent.net/ressources-recrutement-assistant-administratif/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Trouvez votre prochain emploi ou stage en France avec ZoneTalent -->
+  <url>
+    <loc>https://zonetalent.net/emploi-stage-france-zonetalent/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Questions fréquentes en entretien d'embauche : FAQ -->
+  <url>
+    <loc>https://zonetalent.net/questions-frequentes-entretien-embauche/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Comment savoir si mon CV passe l'ATS ? Guide & Tests -->
+  <url>
+    <loc>https://zonetalent.net/comment-savoir-si-mon-cv-passe-ats/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Question Entretien d'Embauche : Top 20 et Réponses -->
+  <url>
+    <loc>https://zonetalent.net/question-entretien-embauche/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Stage Rémunéré en France : Droits, Montant et Conseils -->
+  <url>
+    <loc>https://zonetalent.net/stage-remunere-france/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Méthode STAR Entretien : Comment Briller Face au Recruteur -->
+  <url>
+    <loc>https://zonetalent.net/methode-star-entretien/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Méthode STAR Recrutement : Évaluer les Candidats Efficacement -->
+  <url>
+    <loc>https://zonetalent.net/methode-star-recrutement/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : La Méthode STAR : Définition, Exemples et Application Pratique -->
+  <url>
+    <loc>https://zonetalent.net/methode-star-definition/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Les 10 Meilleurs Sites Emploi Gratuits pour PME en France -->
+  <url>
+    <loc>https://zonetalent.net/meilleurs-sites-emploi-gratuits-pme-france/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Taux Horaire Stagiaire 2026 : Montant et Calcul de la Gratification -->
+  <url>
+    <loc>https://zonetalent.net/taux-horaire-stagiaire-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Les Meilleurs Sites Emploi pour Salaires Élevés en France -->
+  <url>
+    <loc>https://zonetalent.net/meilleurs-sites-emploi-salaires-eleves-france/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : PFE Définition : Qu'est-ce qu'un Projet de Fin d'Études ? -->
+  <url>
+    <loc>https://zonetalent.net/pfe-definition-projet-fin-etudes/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <!-- Guide Conseils : CDI vs CDD : Que choisir et comment calculer l'indemnité ? -->
   <url>
     <loc>https://zonetalent.net/cdi-vs-cdd-que-choisir-indemnite-fin-contrat/</loc>

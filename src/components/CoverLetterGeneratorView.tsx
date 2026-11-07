@@ -579,10 +579,20 @@ ${displayPrenom} ${displayNom}`;
         </p>
       </header>
 
+      {/* MEDIAVINE AD SLOT: COVER LETTER TOP LEADERBOARD */}
+      <div className="py-2 mb-6">
+        <AdSlot
+          id="mediavine-ad-coverletter-top"
+          adUnit="zonetalent_coverletter_top"
+          format="leaderboard"
+          className="max-w-5xl mx-auto"
+        />
+      </div>
+
       <main className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         
-        {/* Left Column: Form Section - Exclu des pubs pour préserver l'UX de saisie */}
-        <aside className="lg:col-span-5 bg-white border border-slate-200 rounded-2xl shadow-sm p-6 sm:p-8 space-y-6 sidebar-content no-ads mv-no-ads no-ad-zone" data-mv-no-ads="true" id="cover-letter-form-sidebar">
+        {/* Left Column: Form Section */}
+        <aside className="lg:col-span-5 bg-white border border-slate-200 rounded-2xl shadow-sm p-6 sm:p-8 space-y-6 sidebar-content" id="cover-letter-form-sidebar">
           <div className="border-b border-slate-100 pb-4">
             <h2 className="text-lg font-bold text-slate-950 flex items-center space-x-2">
               <FileText className="w-5 h-5 text-orange-500" />
@@ -809,13 +819,12 @@ ${displayPrenom} ${displayNom}`;
           </form>
         </aside>
 
-        {/* Right Column: Display / Result Section - Outil interactif protégé des annonces */}
+        {/* Right Column: Display / Result Section */}
         <article 
-          className="lg:col-span-7 space-y-6 entry-content main-content no-ads mv-no-ads no-ad-zone" 
+          className="lg:col-span-7 space-y-6 entry-content main-content" 
           id="cover-letter-article"
-          data-mv-no-ads="true"
-          data-ad-density="low"
-          data-page-group="group-b"
+          data-ad-density="high"
+          data-page-group="group-a"
         >
           <div className="space-y-5">
             {/* Editable Letter Visual Container (Stationery Paper Style) */}

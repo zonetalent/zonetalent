@@ -204,15 +204,6 @@ Généré gratuitement sur ZoneTalent.net
 
   return (
     <div className="max-w-6xl mx-auto px-4 py-12 space-y-12">
-      {/* Page outil interactif — Mediavine Interstitial désactivé via balise Blacklist pour ne pas interrompre l'usage */}
-      <div 
-        className="mediavine-ad-exclude mv-ad-exclude no-ads mv-no-ads no-ad-zone" 
-        data-mv-blacklist="true" 
-        data-mv-interstitial="disabled" 
-        aria-hidden="true" 
-        style={{ display: "none" }} 
-      />
-
       {/* Hero Banner Section */}
       <div className="text-center max-w-3xl mx-auto space-y-4">
         <div className="inline-flex items-center gap-2 px-3 py-1 bg-orange-100 rounded-full border border-orange-200">
@@ -227,9 +218,19 @@ Généré gratuitement sur ZoneTalent.net
         </p>
       </div>
 
+      {/* MEDIAVINE AD SLOT: SALARY ESTIMATOR TOP LEADERBOARD */}
+      <div className="py-2">
+        <AdSlot
+          id="mediavine-ad-salary-top"
+          adUnit="zonetalent_salary_top"
+          format="leaderboard"
+          className="max-w-4xl mx-auto"
+        />
+      </div>
+
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        {/* Form Column - Exclu de toute pub */}
-        <aside className="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-md space-y-6 sidebar-content no-ads mv-no-ads no-ad-zone" data-mv-no-ads="true" id="salary-form-sidebar">
+        {/* Form Column */}
+        <aside className="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-md space-y-6 sidebar-content" id="salary-form-sidebar">
           <h2 className="text-lg font-bold text-slate-900 border-b border-slate-100 pb-3 flex items-center gap-2">
             <Coins className="w-5 h-5 text-orange-500" />
             Renseignez votre profil
@@ -369,13 +370,12 @@ Généré gratuitement sur ZoneTalent.net
           </form>
         </aside>
 
-        {/* Output Column - Résultat interactif protégé */}
+        {/* Output Column */}
         <article 
-          className="lg:col-span-7 entry-content main-content no-ads mv-no-ads no-ad-zone" 
+          className="lg:col-span-7 entry-content main-content" 
           id="salary-result-article"
-          data-mv-no-ads="true"
-          data-ad-density="low"
-          data-page-group="group-b"
+          data-ad-density="high"
+          data-page-group="group-a"
         >
           <AnimatePresence mode="wait">
             {isLoading && (

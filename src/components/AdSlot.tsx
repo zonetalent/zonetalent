@@ -20,6 +20,36 @@ export default function AdSlot({
   const adRef = useRef<HTMLDivElement>(null);
   const [isFilled, setIsFilled] = useState(false);
 
+  // Trigger Mediavine / Journey rendering when this slot mounts in the SPA DOM
+  useEffect(() => {
+    const notifyAdEngines = () => {
+      const w = window as any;
+      try {
+        if (w.journey && typeof w.journey.renderAds === "function") {
+          w.journey.renderAds();
+        } else if (w.journey && typeof w.journey.refresh === "function") {
+          w.journey.refresh();
+        }
+        if (w.$adManagementConfig && typeof w.$adManagementConfig.refresh === "function") {
+          w.$adManagementConfig.refresh();
+        }
+        if (w.$adManagementConfig?.web && typeof w.$adManagementConfig.web.refresh === "function") {
+          w.$adManagementConfig.web.refresh();
+        }
+      } catch (err) {
+        // Safe silent catch
+      }
+    };
+
+    const t1 = setTimeout(notifyAdEngines, 60);
+    const t2 = setTimeout(notifyAdEngines, 300);
+
+    return () => {
+      clearTimeout(t1);
+      clearTimeout(t2);
+    };
+  }, [id, adUnit]);
+
   useEffect(() => {
     const el = adRef.current;
     if (!el) return;
@@ -30,7 +60,10 @@ export default function AdSlot({
       const hasImg = el.querySelector("img") !== null;
       const hasAdContent = el.querySelector(".mv-ad-content, [data-mv-rendered], [data-ad-rendered]") !== null;
       const hasSubstantiveChildren = Array.from(el.children).some(
-        (child: Element) => !child.classList.contains("sr-only") && child.tagName !== "SPAN"
+        (child: Element) => 
+          !child.classList.contains("sr-only") && 
+          !child.classList.contains("ad-fallback-placeholder") && 
+          child.tagName !== "SPAN"
       );
 
       const filled = Boolean(hasIframe || hasImg || hasAdContent || hasSubstantiveChildren);
@@ -57,22 +90,42 @@ export default function AdSlot({
     incontent: "ad-slot-incontent",
   }[format];
 
-  // If not filled, add ad-slot-empty class to collapse and hide empty borders / labels
-  const fillStateClass = isFilled ? "ad-slot-filled" : "ad-slot-empty";
+  // Default height according to format to prevent CLS
+  const defaultMinHeights: Record<string, number> = {
+    rectangle: 250,
+    incontent: 250,
+    billboard: 250,
+    leaderboard: 90,
+    halfpage: 600,
+  };
+  const resolvedMinHeight = minHeight || defaultMinHeights[format] || 250;
+  const heightStyle = typeof resolvedMinHeight === "number" ? `${resolvedMinHeight}px` : resolvedMinHeight;
+
+  const fillStateClass = isFilled ? "ad-slot-filled" : "ad-slot-pending";
 
   return (
     <div
       ref={adRef}
       id={id}
-      className={`mediavine-ad ad-slot mv-ad-box journey-ad ${formatClasses} ${fillStateClass} ${className}`}
+      className={`mediavine-ad ad-slot mv-ad-box journey-ad content-ad ${formatClasses} ${fillStateClass} ${className}`}
       data-ad-unit={adUnit}
       data-ad-slot={adSlot || adUnit}
       data-mv-ad={adUnit}
-      style={isFilled && minHeight ? { minHeight, containIntrinsicSize: `auto ${minHeight}px` } : undefined}
+      data-journey-ad={adUnit}
+      style={{ minHeight: heightStyle }}
       role="region"
       aria-label="Espace publicitaire"
     >
-      {/* Mediavine script injects dynamic creative here when live */}
+      {!isFilled && (
+        <div className="ad-fallback-placeholder flex flex-col items-center justify-center text-center p-3 select-none pointer-events-none w-full h-full text-slate-400">
+          <span className="text-[10px] font-bold tracking-widest text-slate-400 uppercase font-mono">
+            Publicité • Espace Annonceur
+          </span>
+          <span className="text-[11px] text-slate-400/80 mt-1">
+            ZoneTalent Partenaires
+          </span>
+        </div>
+      )}
       <span className="sr-only">Espace publicitaire Mediavine</span>
     </div>
   );

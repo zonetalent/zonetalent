@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Shield, FileText, Info, HelpCircle, Mail, MapPin, Building, BookOpen, ChevronRight, UserCheck } from "lucide-react";
+import AdSlot from "./AdSlot";
 
 export type LegalTab = "about" | "privacy" | "legal" | "terms";
 
@@ -55,6 +56,16 @@ export default function LegalView({ initialTab = "about" }: LegalViewProps) {
         <p className="text-xs sm:text-sm text-slate-500 max-w-3xl mt-2 leading-relaxed">
           Bienvenue sur le portail d'information de ZoneTalent.net. Retrouvez ici nos engagements en matière de transparence, de respect de la vie privée (RGPD), d'éthique et de rigueur réglementaire.
         </p>
+      </div>
+
+      {/* MEDIAVINE AD SLOT: LEGAL TOP LEADERBOARD */}
+      <div className="py-2 mb-6">
+        <AdSlot
+          id="mediavine-ad-legal-top"
+          adUnit="zonetalent_legal_top"
+          format="leaderboard"
+          className="max-w-4xl mx-auto"
+        />
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10">
@@ -417,6 +428,16 @@ export default function LegalView({ initialTab = "about" }: LegalViewProps) {
           </div>
         </article>
 
+      </div>
+
+      {/* MEDIAVINE AD SLOT: LEGAL BOTTOM LEADERBOARD */}
+      <div className="max-w-4xl mx-auto pt-8">
+        <AdSlot
+          id="mediavine-ad-legal-bottom"
+          adUnit="zonetalent_legal_bottom"
+          format="leaderboard"
+          className="w-full"
+        />
       </div>
 
     </div>

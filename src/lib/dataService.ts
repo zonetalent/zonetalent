@@ -1,4 +1,6 @@
 import { Offre } from '../types';
+import { NOVEMBER_7_BATCH_7_MULTI_SECTOR_OFFRES } from './november7Batch7MultiSectorOffers';
+import { NOVEMBER_7_BATCH_6_MULTI_SECTOR_PFE_OFFRES } from './november7Batch6MultiSectorPfeOffers';
 import { NOVEMBER_3_BATCH_9_PFE_OFFRES } from './november3Batch9PfeOffers';
 import { NOVEMBER_3_BATCH_8_PFE_OFFRES } from './november3Batch8PfeOffers';
 import { NOVEMBER_3_BATCH_7_PFE_OFFRES } from './november3Batch7PfeOffers';
@@ -498,6 +500,8 @@ const NOUVELLE_OFFRE_YALINK: Offre = {
 
 // Combine all job offer arrays including the latest October 17 PFE batches, October 15 offers, October 14 new batch, October 14 offers, October 13 offers, BMO France Travail 2026 offers, RankMath city offers, 40 city offers, Luxembourg, Montpellier, Geneva, October and September offers
 export const ALL_DEFAULT_OFFRES: Offre[] = [
+  ...NOVEMBER_7_BATCH_7_MULTI_SECTOR_OFFRES,
+  ...NOVEMBER_7_BATCH_6_MULTI_SECTOR_PFE_OFFRES,
   ...NOVEMBER_3_BATCH_9_PFE_OFFRES,
   ...NOVEMBER_3_BATCH_8_PFE_OFFRES,
   ...NOVEMBER_3_BATCH_7_PFE_OFFRES,

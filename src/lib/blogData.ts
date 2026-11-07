@@ -1,3 +1,6 @@
+import { NOVEMBER_7_FOUR_ARTICLES } from './november7FourArticles';
+import { NOVEMBER_7_BATCH_TWO_ARTICLES } from './november7BatchTwoArticles';
+import { NOVEMBER_7_TEN_ARTICLES } from './november7TenArticles';
 import { NOVEMBER_5_NEW_ARTICLES } from './november5NewArticles';
 import { NOVEMBER_5_FIVE_ARTICLES } from './november5FiveArticles';
 import { NOVEMBER_4_CADRES_STAGES_ARTICLES } from './november4CadresStagesArticles';
@@ -98,6 +101,9 @@ export interface BlogArticle {
 }
 
 export const BLOG_ARTICLES: BlogArticle[] = [
+  ...NOVEMBER_7_FOUR_ARTICLES,
+  ...NOVEMBER_7_BATCH_TWO_ARTICLES,
+  ...NOVEMBER_7_TEN_ARTICLES,
   ...NOVEMBER_5_NEW_ARTICLES,
   ...NOVEMBER_5_FIVE_ARTICLES,
   ...NOVEMBER_4_CADRES_STAGES_ARTICLES,

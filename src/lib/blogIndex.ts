@@ -17,6 +17,366 @@ export interface BlogMeta {
 
 export const BLOG_METAS: BlogMeta[] = [
   {
+    "id": "art-meilleurs-sites-emploi-jeunes-diplomes-france",
+    "slug": "meilleurs-sites-emploi-jeunes-diplomes-france",
+    "title": "Meilleurs sites emploi jeunes diplômés en France : le guide 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "9 min",
+    "excerpt": "France Travail, APEC, JobTeaser, Indeed, LinkedIn… Chaque plateforme a son rôle. Voici comment les jeunes diplômés peuvent construire une recherche d'emploi efficace sans s'éparpiller.",
+    "seoMetadata": {
+      "baliseTitle": "Meilleurs sites emploi jeunes diplômés en France : le guide 2026",
+      "metaDescription": "Vous cherchez votre premier emploi ? Découvrez les meilleurs sites emploi pour jeunes diplômés en France, leurs forces et comment les combiner efficacement.",
+      "urlSlug": "meilleurs-sites-emploi-jeunes-diplomes-france"
+    }
+  },
+  {
+    "id": "art-integration-nouveau-collaborateur-guide",
+    "slug": "integration-nouveau-collaborateur-guide",
+    "title": "Intégration nouveau collaborateur : le guide complet pour réussir",
+    "category": "Employeur",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "9 min",
+    "excerpt": "Du préboarding au suivi à 12 mois, l'intégration d'un nouveau collaborateur est un levier de performance et de fidélisation. Voici la méthode étape par étape pour ne pas rater les premiers jours.",
+    "seoMetadata": {
+      "baliseTitle": "Intégration nouveau collaborateur : le guide complet pour réussir",
+      "metaDescription": "Réussir l'intégration d'un nouveau collaborateur ne s'improvise pas. Découvrez les étapes, les bonnes pratiques et les erreurs à éviter pour fidéliser vos talents.",
+      "urlSlug": "integration-nouveau-collaborateur-guide"
+    }
+  },
+  {
+    "id": "art-meilleurs-sites-emploi-recrutement-urgent-france",
+    "slug": "meilleurs-sites-emploi-recrutement-urgent-france",
+    "title": "Meilleurs sites emploi pour un recrutement urgent en France",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "8 min",
+    "excerpt": "Quand le temps manque, tous les sites d'emploi ne se valent pas. Intérim digital, alertes instantanées, France Travail, Indeed : voici les plateformes les plus réactives pour un recrutement urgent en France.",
+    "seoMetadata": {
+      "baliseTitle": "Meilleurs sites emploi pour un recrutement urgent en France",
+      "metaDescription": "Besoin d'un emploi rapidement ? Comparez les meilleurs sites emploi pour le recrutement urgent en France : intérim, CDD court, offres immédiates et plateformes réactives.",
+      "urlSlug": "meilleurs-sites-emploi-recrutement-urgent-france"
+    }
+  },
+  {
+    "id": "art-rapport-de-fin-de-stage",
+    "slug": "rapport-de-fin-de-stage",
+    "title": "Rapport de fin de stage : structure, rédaction et conseils",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "9 min",
+    "excerpt": "Le rapport de fin de stage n'est pas une simple formalité : c'est un exercice professionnel qui valorise votre expérience. Voici la structure attendue, les erreurs à éviter et une méthode étape par étape pour le réussir.",
+    "seoMetadata": {
+      "baliseTitle": "Rapport de fin de stage : structure, rédaction et conseils",
+      "metaDescription": "Page de garde, introduction, conclusion, remerciements : découvrez la structure complète d'un rapport de fin de stage et les conseils pour le rédiger efficacement.",
+      "urlSlug": "rapport-de-fin-de-stage"
+    }
+  },
+  {
+    "id": "art-methode-star-reussir-entretien",
+    "slug": "methode-star-reussir-entretien",
+    "title": "Méthode STAR : réussir son entretien d'embauche",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "9 min",
+    "excerpt": "Maîtrisez la méthode STAR pour réussir votre entretien d'embauche. Exemples concrets, questions pièges et conseils pratiques pour structurer vos réponses.",
+    "seoMetadata": {
+      "baliseTitle": "Méthode STAR : réussir son entretien d'embauche",
+      "metaDescription": "Maîtrisez la méthode STAR pour réussir votre entretien d'embauche. Exemples concrets, questions pièges et conseils pratiques pour structurer vos réponses.",
+      "urlSlug": "methode-star-reussir-entretien"
+    }
+  },
+  {
+    "id": "art-sites-emploi-france-tri-candidatures",
+    "slug": "sites-emploi-france-tri-candidatures",
+    "title": "Sites emploi France et outils de tri des candidatures",
+    "category": "Employeur",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "9 min",
+    "excerpt": "Découvrez les meilleurs sites emploi en France et les outils de tri des candidatures pour optimiser vos recrutements et traiter les CV efficacement.",
+    "seoMetadata": {
+      "baliseTitle": "Sites emploi France et outils de tri des candidatures",
+      "metaDescription": "Découvrez les meilleurs sites emploi en France et les outils de tri des candidatures pour optimiser vos recrutements et traiter les CV efficacement.",
+      "urlSlug": "sites-emploi-france-tri-candidatures"
+    }
+  },
+  {
+    "id": "art-processus-recrutement-star",
+    "slug": "processus-recrutement-star",
+    "title": "Processus de recrutement STAR : guide pour les RH",
+    "category": "Employeur",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "9 min",
+    "excerpt": "Optimisez votre processus de recrutement grâce à la méthode STAR. Grille d'évaluation, questions types et bonnes pratiques pour les professionnels RH.",
+    "seoMetadata": {
+      "baliseTitle": "Processus de recrutement STAR : guide pour les RH",
+      "metaDescription": "Optimisez votre processus de recrutement grâce à la méthode STAR. Grille d'évaluation, questions types et bonnes pratiques pour les professionnels RH.",
+      "urlSlug": "processus-recrutement-star"
+    }
+  },
+  {
+    "id": "art-question-entretien-reponses",
+    "slug": "question-entretien-reponses",
+    "title": "Question entretien : comment préparer ses réponses ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "8 min",
+    "excerpt": "Préparez chaque question d'entretien d'embauche avec méthode. Conseils, exemples de réponses et erreurs à éviter pour faire la différence le jour J.",
+    "seoMetadata": {
+      "baliseTitle": "Question entretien : comment préparer ses réponses ?",
+      "metaDescription": "Préparez chaque question d'entretien d'embauche avec méthode. Conseils, exemples de réponses et erreurs à éviter pour faire la différence le jour J.",
+      "urlSlug": "question-entretien-reponses"
+    }
+  },
+  {
+    "id": "art-questions-entretien-embauche-25",
+    "slug": "questions-entretien-embauche-exemples",
+    "title": "Questions entretien d'embauche : 25 exemples et réponses",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "11 min",
+    "excerpt": "Découvrez les 25 questions d'entretien d'embauche les plus fréquentes avec des exemples de réponses concrets et les conseils pour convaincre le recruteur.",
+    "seoMetadata": {
+      "baliseTitle": "Questions entretien d'embauche : 25 exemples et réponses",
+      "metaDescription": "Découvrez les 25 questions d'entretien d'embauche les plus fréquentes avec des exemples de réponses concrets et les conseils pour convaincre le recruteur.",
+      "urlSlug": "questions-entretien-embauche-exemples"
+    }
+  },
+  {
+    "id": "art-sites-emploi-hauts-salaires-france",
+    "slug": "sites-emploi-hauts-salaires-france",
+    "title": "Meilleurs sites emploi pour les hauts salaires en France",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "9 min",
+    "excerpt": "Où trouver les offres à haut revenu en France ? Découvrez les meilleurs sites emploi et plateformes spécialisées pour cadres dirigeants et experts.",
+    "seoMetadata": {
+      "baliseTitle": "Meilleurs sites emploi pour les hauts salaires en France",
+      "metaDescription": "Où trouver les offres à haut revenu en France ? Découvrez les meilleurs sites emploi et plateformes spécialisées pour cadres dirigeants et experts.",
+      "urlSlug": "sites-emploi-hauts-salaires-france"
+    }
+  },
+  {
+    "id": "art-job-search-strategies-france",
+    "slug": "job-search-strategies-france",
+    "title": "Job Search Strategies : trouver un emploi en France",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "9 min",
+    "excerpt": "Explorez les meilleures job search strategies adaptées au marché de l'emploi en France : réseau, marché caché, candidatures ciblées et outils digitaux.",
+    "seoMetadata": {
+      "baliseTitle": "Job Search Strategies : trouver un emploi en France",
+      "metaDescription": "Explorez les meilleures job search strategies adaptées au marché de l'emploi en France : réseau, marché caché, candidatures ciblées et outils digitaux.",
+      "urlSlug": "job-search-strategies-france"
+    }
+  },
+  {
+    "id": "art-ressources-recrutement-assistant-administratif",
+    "slug": "ressources-recrutement-assistant-administratif",
+    "title": "Ressources pour recruter un assistant administratif en France",
+    "category": "Employeur",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "9 min",
+    "excerpt": "Guide complet pour recruter un assistant administratif en France : canaux de sourcing, tests de compétences, fourchettes de rémunération et bonnes pratiques.",
+    "seoMetadata": {
+      "baliseTitle": "Ressources pour recruter un assistant administratif en France",
+      "metaDescription": "Guide complet pour recruter un assistant administratif en France : canaux de sourcing, tests de compétences, fourchettes de rémunération et bonnes pratiques.",
+      "urlSlug": "ressources-recrutement-assistant-administratif"
+    }
+  },
+  {
+    "id": "art-emploi-stage-france-zonetalent",
+    "slug": "emploi-stage-france-zonetalent",
+    "title": "Trouvez votre prochain emploi ou stage en France avec ZoneTalent",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "8 min",
+    "excerpt": "Trouvez votre prochain emploi ou stage en France sur ZoneTalent.net. Des milliers d'offres actualisées, CDI, CDD, alternances et stages dans toute la France.",
+    "seoMetadata": {
+      "baliseTitle": "Trouvez votre prochain emploi ou stage en France avec ZoneTalent",
+      "metaDescription": "Trouvez votre prochain emploi ou stage en France sur ZoneTalent.net. Des milliers d'offres actualisées, CDI, CDD, alternances et stages dans toute la France.",
+      "urlSlug": "emploi-stage-france-zonetalent"
+    }
+  },
+  {
+    "id": "art-questions-frequentes-entretien-embauche",
+    "slug": "questions-frequentes-entretien-embauche",
+    "title": "Questions fréquentes en entretien d'embauche : FAQ",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "9 min",
+    "excerpt": "Toutes les réponses aux questions fréquentes en entretien d'embauche : préparation, posture, questions déstabilisantes et questions à poser au recruteur.",
+    "seoMetadata": {
+      "baliseTitle": "Questions fréquentes en entretien d'embauche : FAQ",
+      "metaDescription": "Toutes les réponses aux questions fréquentes en entretien d'embauche : préparation, posture, questions déstabilisantes et questions à poser au recruteur.",
+      "urlSlug": "questions-frequentes-entretien-embauche"
+    }
+  },
+  {
+    "id": "art-comment-savoir-si-mon-cv-passe-ats",
+    "slug": "comment-savoir-si-mon-cv-passe-ats",
+    "title": "Comment savoir si mon CV passe l'ATS ? Guide & Tests",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "8 min",
+    "excerpt": "Plus de 70% des CV sont rejetés par des robots avant même d'être lus. Découvrez les astuces et outils pour vérifier si votre CV est compatible ATS.",
+    "seoMetadata": {
+      "baliseTitle": "Comment savoir si mon CV passe l'ATS ? Guide & Tests",
+      "metaDescription": "Vous postulez sans retour ? Découvrez comment savoir si mon CV passe l'ATS, les erreurs à éviter et les techniques pour franchir les filtres de recrutement.",
+      "urlSlug": "comment-savoir-si-mon-cv-passe-ats"
+    }
+  },
+  {
+    "id": "art-question-entretien-embauche",
+    "slug": "question-entretien-embauche",
+    "title": "Question Entretien d'Embauche : Top 20 et Réponses",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "9 min",
+    "excerpt": "Anticipez votre prochaine interview professionnelle en découvrant les questions d'entretien d'embauche incontournables et les méthodes pour y répondre brillamment.",
+    "seoMetadata": {
+      "baliseTitle": "Question Entretien d'Embauche : Top 20 et Réponses",
+      "metaDescription": "Comment répondre à la fameuse question entretien d'embauche ? Découvrez les questions les plus fréquentes, les pièges à éviter et nos exemples de réponses.",
+      "urlSlug": "question-entretien-embauche"
+    }
+  },
+  {
+    "id": "art-stage-remunere-france",
+    "slug": "stage-remunere-france",
+    "title": "Stage Rémunéré en France : Droits, Montant et Conseils",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "8 min",
+    "excerpt": "Vous cherchez un stage ? Découvrez les règles légales concernant la gratification des stagiaires en France, le montant minimum et nos conseils pour décrocher une mission bien payée.",
+    "seoMetadata": {
+      "baliseTitle": "Stage Rémunéré en France : Droits, Montant et Conseils",
+      "metaDescription": "Tout savoir sur le stage rémunéré en France : quelle est la gratification minimale légale, quels sont vos droits, et comment trouver les meilleures offres.",
+      "urlSlug": "stage-remunere-france"
+    }
+  },
+  {
+    "id": "art-methode-star-entretien",
+    "slug": "methode-star-entretien",
+    "title": "Méthode STAR Entretien : Comment Briller Face au Recruteur",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "8 min",
+    "excerpt": "Apprenez à structurer vos réponses lors de vos interviews grâce à la méthode STAR. Une technique redoutable pour valoriser vos expériences et convaincre les recruteurs.",
+    "seoMetadata": {
+      "baliseTitle": "Méthode STAR Entretien : Comment Briller Face au Recruteur",
+      "metaDescription": "La méthode STAR entretien est votre meilleure alliée pour réussir. Découvrez comment utiliser la technique Situation, Tâche, Action, Résultat avec des exemples.",
+      "urlSlug": "methode-star-entretien"
+    }
+  },
+  {
+    "id": "art-methode-star-recrutement",
+    "slug": "methode-star-recrutement",
+    "title": "Méthode STAR Recrutement : Évaluer les Candidats Efficacement",
+    "category": "Employeur",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "8 min",
+    "excerpt": "Comment s'assurer qu'un candidat possède réellement les compétences qu'il revendique ? La méthode STAR recrutement est l'outil d'évaluation comportementale par excellence pour les RH.",
+    "seoMetadata": {
+      "baliseTitle": "Méthode STAR Recrutement : Évaluer les Candidats Efficacement",
+      "metaDescription": "Recruteurs, découvrez la méthode STAR recrutement pour mener des entretiens structurés, identifier les vraies compétences et éviter les erreurs de casting.",
+      "urlSlug": "methode-star-recrutement"
+    }
+  },
+  {
+    "id": "art-methode-star-definition",
+    "slug": "methode-star-definition",
+    "title": "La Méthode STAR : Définition, Exemples et Application Pratique",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "8 min",
+    "excerpt": "Que ce soit pour un entretien d'embauche, une évaluation annuelle ou la rédaction d'un CV, la méthode STAR est l'outil ultime pour valoriser vos réussites avec clarté.",
+    "seoMetadata": {
+      "baliseTitle": "La Méthode STAR : Définition, Exemples et Application Pratique",
+      "metaDescription": "Tout comprendre sur la méthode STAR : définition, avantages, et comment l'utiliser pour structurer votre discours en entretien, en réunion ou sur votre CV.",
+      "urlSlug": "methode-star-definition"
+    }
+  },
+  {
+    "id": "art-meilleurs-sites-emploi-gratuits-pme-france",
+    "slug": "meilleurs-sites-emploi-gratuits-pme-france",
+    "title": "Les 10 Meilleurs Sites Emploi Gratuits pour PME en France",
+    "category": "Employeur",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "9 min",
+    "excerpt": "Recruter de nouveaux talents coûte cher. Heureusement, il existe d'excellentes plateformes permettant aux PME françaises de diffuser leurs offres d'emploi gratuitement. Voici le top des jobboards gratuits.",
+    "seoMetadata": {
+      "baliseTitle": "Les 10 Meilleurs Sites Emploi Gratuits pour PME en France",
+      "metaDescription": "Comment recruter sans exploser son budget ? Découvrez notre sélection des meilleurs sites emploi gratuits PME France pour diffuser vos offres efficacement.",
+      "urlSlug": "meilleurs-sites-emploi-gratuits-pme-france"
+    }
+  },
+  {
+    "id": "art-taux-horaire-stagiaire-2026",
+    "slug": "taux-horaire-stagiaire-2026",
+    "title": "Taux Horaire Stagiaire 2026 : Montant et Calcul de la Gratification",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "8 min",
+    "excerpt": "Chaque année, le montant de la gratification minimale des stagiaires évolue. Voici tout ce que vous devez savoir sur le taux horaire stagiaire légal en vigueur pour l'année 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Taux Horaire Stagiaire 2026 : Montant et Calcul de la Gratification",
+      "metaDescription": "Quel est le taux horaire stagiaire 2026 ? Découvrez le montant minimum légal de la gratification de stage en France et comment la calculer facilement.",
+      "urlSlug": "taux-horaire-stagiaire-2026"
+    }
+  },
+  {
+    "id": "art-meilleurs-sites-emploi-salaires-eleves-france",
+    "slug": "meilleurs-sites-emploi-salaires-eleves-france",
+    "title": "Les Meilleurs Sites Emploi pour Salaires Élevés en France",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "9 min",
+    "excerpt": "Atteindre un niveau de rémunération supérieur nécessite de chercher au bon endroit. Explorez les plateformes de recrutement spécialisées dans le placement de cadres et de dirigeants à hauts revenus en France.",
+    "seoMetadata": {
+      "baliseTitle": "Les Meilleurs Sites Emploi pour Salaires Élevés en France",
+      "metaDescription": "Vous visez une rémunération de plus de 60K€ ou 100K€ ? Découvrez la liste des meilleurs sites emploi salaires élevés France dédiés aux cadres et dirigeants.",
+      "urlSlug": "meilleurs-sites-emploi-salaires-eleves-france"
+    }
+  },
+  {
+    "id": "art-pfe-definition-projet-fin-etudes",
+    "slug": "pfe-definition-projet-fin-etudes",
+    "title": "PFE Définition : Qu'est-ce qu'un Projet de Fin d'Études ?",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-07",
+    "readTime": "8 min",
+    "excerpt": "Acronyme redouté et attendu par de nombreux étudiants, le PFE marque la transition entre l'école et l'entreprise. Voici la définition complète du Projet de Fin d'Études.",
+    "seoMetadata": {
+      "baliseTitle": "PFE Définition : Qu'est-ce qu'un Projet de Fin d'Études ?",
+      "metaDescription": "Quelle est la PFE definition exacte ? Découvrez ce qu'est un Projet de Fin d'Études, ses objectifs, comment le réussir et le transformer en premier emploi.",
+      "urlSlug": "pfe-definition-projet-fin-etudes"
+    }
+  },
+  {
     "id": "art-cdi-vs-cdd-que-choisir-indemnite-fin-contrat",
     "slug": "cdi-vs-cdd-que-choisir-indemnite-fin-contrat",
     "title": "CDI vs CDD : Que choisir et comment calculer l'indemnité ?",

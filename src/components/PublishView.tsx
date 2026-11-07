@@ -279,15 +279,7 @@ export default function PublishView({ onAddOffer, onNavigateToDetail }: PublishV
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8" id="publish-view">
-      
-      {/* Exclusion publicité pour confort de saisie */}
-      <div 
-        className="mediavine-ad-exclude mv-ad-exclude no-ads mv-no-ads no-ad-zone" 
-        data-mv-blacklist="true" 
-        data-mv-interstitial="disabled" 
-        aria-hidden="true" 
-        style={{ display: "none" }} 
-      />
+
 
       {isSuccess && submittedData ? (
         // ÉCRAN DE CONFIRMATION SUCCÈS

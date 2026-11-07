@@ -1549,23 +1549,15 @@ export default function App() {
       });
     }
 
-    // Mediavine / Journey by Mediavine: Définition de la densité et de l'adhesion par groupe de page
-    const isGroupA = currentView === "home" || currentView === "offers" || currentView === "detail" || currentView === "blog";
-    const isGroupB = currentView === "cv-ats" || currentView === "salary-estimator" || currentView === "cover-letter-generator" || currentView === "interview-simulator";
-    const pageGroupVal = isGroupA ? "group-a" : isGroupB ? "group-b" : "group-c";
-    const adDensityVal = isGroupA ? "high" : isGroupB ? "low" : "none";
-    const adhesionVal = isGroupA ? "enabled" : "disabled";
+    // Mediavine / Journey by Mediavine: Définition de la densité et de l'adhesion
+    // Actif sur TOUTES les pages : Accueil, Offres, Fiches, Blog, Outils IA, Postuler, Confirmation
+    const isExcluded = currentView === "admin";
+    const pageGroupVal = "group-a";
+    const adDensityVal = isExcluded ? "none" : "high";
+    const adhesionVal = isExcluded ? "disabled" : "enabled";
 
-    // Exclusion explicite des interstitiels pour les pages transactionnelles, formulaires et outils
-    const isInterstitialExcluded =
-      currentView === "cv-ats" ||
-      currentView === "salary-estimator" ||
-      currentView === "cover-letter-generator" ||
-      currentView === "interview-simulator" ||
-      currentView === "publish" ||
-      currentView === "apply" ||
-      currentView === "confirmation-candidature" ||
-      currentView === "admin";
+    // Exclusion des interstitiels uniquement pour l'espace d'administration
+    const isInterstitialExcluded = isExcluded;
     const interstitialVal = isInterstitialExcluded ? "disabled" : "enabled";
 
     document.body.dataset.pageGroup = pageGroupVal;
@@ -1573,14 +1565,13 @@ export default function App() {
     document.body.dataset.adhesion = adhesionVal;
     document.body.dataset.interstitial = interstitialVal;
 
-    // Gestion dynamique de la balise Blacklist Mediavine globale au niveau du body
+    // Gestion de la balise Interstitial Mediavine
     let blacklistEl = document.getElementById("mediavine-interstitial-blacklist");
     if (isInterstitialExcluded) {
       if (!blacklistEl) {
         blacklistEl = document.createElement("div");
         blacklistEl.setAttribute("id", "mediavine-interstitial-blacklist");
-        blacklistEl.className = "mediavine-ad-exclude mv-ad-exclude no-ads mv-no-ads no-ad-zone";
-        blacklistEl.setAttribute("data-mv-blacklist", "true");
+        blacklistEl.className = "mediavine-interstitial-exclude";
         blacklistEl.setAttribute("data-mv-interstitial", "disabled");
         blacklistEl.setAttribute("aria-hidden", "true");
         blacklistEl.style.display = "none";
@@ -1591,24 +1582,42 @@ export default function App() {
         blacklistEl.remove();
       }
     }
+
+    // Notification Mediavine / Journey SPA : Déclenche le rendu des nouvelles annonces lors des navigations virtuelles
+    const triggerMediavineSPARefresh = () => {
+      const w = window as any;
+      try {
+        if (w.journey && typeof w.journey.renderAds === "function") {
+          w.journey.renderAds();
+        } else if (w.journey && typeof w.journey.refresh === "function") {
+          w.journey.refresh();
+        }
+        if (w.$adManagementConfig && typeof w.$adManagementConfig.refresh === "function") {
+          w.$adManagementConfig.refresh();
+        }
+        if (w.$adManagementConfig?.web && typeof w.$adManagementConfig.web.refresh === "function") {
+          w.$adManagementConfig.web.refresh();
+        }
+        window.dispatchEvent(new Event("resize"));
+      } catch (err) {
+        // Safe silent catch
+      }
+    };
+
+    const spaAdTimer1 = setTimeout(triggerMediavineSPARefresh, 80);
+    const spaAdTimer2 = setTimeout(triggerMediavineSPARefresh, 400);
+
+    return () => {
+      clearTimeout(spaAdTimer1);
+      clearTimeout(spaAdTimer2);
+    };
   }, [currentView, activeOffer, legalTab, selectedArticleSlug, searchPreset.contrat]);
 
   // Détermination synchronisée pour le layout JSX
-  const isGroupA = currentView === "home" || currentView === "offers" || currentView === "detail" || currentView === "blog";
-  const isGroupB = currentView === "cv-ats" || currentView === "salary-estimator" || currentView === "cover-letter-generator" || currentView === "interview-simulator" || currentView === "apply";
-  const pageGroup = isGroupA ? "group-a" : isGroupB ? "group-b" : "group-c";
-  const adDensity = (currentView === "confirmation-candidature" || currentView === "admin") ? "none" : (isGroupA ? "high" : isGroupB ? "low" : "none");
-  const adhesion = (currentView === "confirmation-candidature" || currentView === "admin") ? "disabled" : (isGroupA ? "enabled" : "disabled");
-  const isInterstitialExcluded =
-    currentView === "cv-ats" ||
-    currentView === "salary-estimator" ||
-    currentView === "cover-letter-generator" ||
-    currentView === "interview-simulator" ||
-    currentView === "publish" ||
-    currentView === "apply" ||
-    currentView === "confirmation-candidature" ||
-    currentView === "admin";
-  const interstitial = isInterstitialExcluded ? "disabled" : "enabled";
+  const pageGroup = currentView === "admin" ? "group-c" : "group-a";
+  const adDensity = currentView === "admin" ? "none" : "high";
+  const adhesion = currentView === "admin" ? "disabled" : "enabled";
+  const interstitial = currentView === "admin" ? "disabled" : "enabled";
 
   return (
     <div 
@@ -1624,7 +1633,8 @@ export default function App() {
 
       {/* 2. Primary layout with animation routing */}
       <main 
-        className="flex-grow p-0"
+        id="main-content-wrapper"
+        className="flex-grow p-0 entry-content main-content"
         data-page-group={pageGroup}
         data-ad-density={adDensity}
         data-adhesion={adhesion}

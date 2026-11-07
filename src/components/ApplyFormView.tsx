@@ -26,6 +26,7 @@ import {
 import { Offre } from "../types";
 import { getOfferSlug } from "../lib/dataService";
 import { submitApplication, ApplicationResult } from "../lib/applicationsService";
+import AdSlot from "./AdSlot";
 
 interface ApplyFormViewProps {
   offre: Offre;
@@ -247,6 +248,16 @@ export default function ApplyFormView({
             <ArrowLeft className="w-4 h-4" />
             <span>Retour à l'offre complète chez {offre.entreprise}</span>
           </button>
+        </div>
+
+        {/* MEDIAVINE AD SLOT: APPLY TOP LEADERBOARD */}
+        <div className="py-2">
+          <AdSlot
+            id="mediavine-ad-apply-top"
+            adUnit="zonetalent_apply_top"
+            format="leaderboard"
+            className="max-w-4xl mx-auto"
+          />
         </div>
 
         {/* En-tête H1 et récapitulatif du poste pour le score Rank Math 100/100 */}
@@ -758,6 +769,16 @@ export default function ApplyFormView({
             </div>
           </div>
         </section>
+
+        {/* MEDIAVINE AD SLOT: APPLY BOTTOM INCONTENT */}
+        <div className="py-4">
+          <AdSlot
+            id="mediavine-ad-apply-bottom"
+            adUnit="zonetalent_apply_bottom"
+            format="incontent"
+            className="max-w-4xl mx-auto"
+          />
+        </div>
 
       </div>
     </div>

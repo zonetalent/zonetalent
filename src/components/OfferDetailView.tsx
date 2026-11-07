@@ -213,6 +213,16 @@ export default function OfferDetailView({
         </button>
       </div>
 
+      {/* MEDIAVINE AD SLOT: DETAIL TOP LEADERBOARD */}
+      <div className="py-2">
+        <AdSlot
+          id="mediavine-ad-detail-top"
+          adUnit="zonetalent_detail_top"
+          format="leaderboard"
+          className="max-w-4xl mx-auto"
+        />
+      </div>
+
       {/* HEADER JOB PROFILE PANEL */}
       <section className="bg-white border border-slate-100 rounded-3xl p-6 sm:p-8 md:p-10 shadow-sm relative overflow-hidden flex flex-col md:flex-row justify-between items-start md:items-center gap-6" id="job-detail-header-card">
         {/* Decorative corner tag */}
