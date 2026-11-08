@@ -127,6 +127,76 @@
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
+  <!-- Guide Conseils : Télétravail France 2026 : réglementation et vos droits -->
+  <url>
+    <loc>https://zonetalent.net/teletravail-france-2026-reglementation/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Reconversion professionnelle 2026 France : le guide complet -->
+  <url>
+    <loc>https://zonetalent.net/reconversion-professionnelle-2026-france/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Entretien d’embauche à distance : conseils pour réussir -->
+  <url>
+    <loc>https://zonetalent.net/entretien-embauche-distance-conseils/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Assurance chômage droits 2026 : conditions et durée -->
+  <url>
+    <loc>https://zonetalent.net/assurance-chomage-droits-2026/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : RH recrutement digital : tendances 2026 à connaître -->
+  <url>
+    <loc>https://zonetalent.net/rh-recrutement-digital-tendances-2026/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Portage salarial : fonctionnement et frais en France -->
+  <url>
+    <loc>https://zonetalent.net/portage-salarial-fonctionnement-france/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Freelance vs salarié en France : le comparatif 2026 -->
+  <url>
+    <loc>https://zonetalent.net/freelance-vs-salarie-france-2026/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Freelance et auto-entrepreneur : la différence en 2026 -->
+  <url>
+    <loc>https://zonetalent.net/freelance-auto-entrepreneur-difference/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Emploi senior en France : retraite progressive 2026 -->
+  <url>
+    <loc>https://zonetalent.net/emploi-senior-retraite-progressive-france-2026/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Négocier son salaire en entretien : le guide 2026 -->
+  <url>
+    <loc>https://zonetalent.net/negocier-salaire-entretien-embauche/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <!-- Guide Conseils : Meilleurs sites emploi jeunes diplômés en France : le guide 2026 -->
   <url>
     <loc>https://zonetalent.net/meilleurs-sites-emploi-jeunes-diplomes-france/</loc>
@@ -134,7 +204,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- Guide Recruteur : Intégration nouveau collaborateur : le guide complet pour réussir -->
+  <!-- Guide Conseils : Intégration nouveau collaborateur : le guide complet pour réussir -->
   <url>
     <loc>https://zonetalent.net/integration-nouveau-collaborateur-guide/</loc>
     <lastmod>2026-11-07</lastmod>
@@ -162,14 +232,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- Guide Recruteur : Sites emploi France et outils de tri des candidatures -->
+  <!-- Guide Conseils : Sites emploi France et outils de tri des candidatures -->
   <url>
     <loc>https://zonetalent.net/sites-emploi-france-tri-candidatures/</loc>
     <lastmod>2026-11-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- Guide Recruteur : Processus de recrutement STAR : guide pour les RH -->
+  <!-- Guide Conseils : Processus de recrutement STAR : guide pour les RH -->
   <url>
     <loc>https://zonetalent.net/processus-recrutement-star/</loc>
     <lastmod>2026-11-07</lastmod>
@@ -204,7 +274,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- Guide Recruteur : Ressources pour recruter un assistant administratif en France -->
+  <!-- Guide Conseils : Ressources pour recruter un assistant administratif en France -->
   <url>
     <loc>https://zonetalent.net/ressources-recrutement-assistant-administratif/</loc>
     <lastmod>2026-11-07</lastmod>
@@ -379,14 +449,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- Guide Conseils : Trouver un emploi sans inscription : méthodes rapides 2026 -->
+  <!-- Guide Conseils : Trouver un emploi sans inscription : méthodes qui marchent -->
   <url>
     <loc>https://zonetalent.net/trouver-emploi-sans-inscription/</loc>
     <lastmod>2026-11-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- Guide Conseils : Salaires cadres finance à Paris en 2026 : fourchettes -->
+  <!-- Guide Conseils : Salaires cadres finance Paris 2026 : fourchettes et repères -->
   <url>
     <loc>https://zonetalent.net/salaires-cadres-finance-paris-2026/</loc>
     <lastmod>2026-11-05</lastmod>
@@ -400,28 +470,28 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- Guide Conseils : Portage salarial : fonctionnement en France (guide 2026) -->
+  <!-- Guide Conseils : Portage salarial fonctionnement France : guide du CDI -->
   <url>
     <loc>https://zonetalent.net/portage-salarial-fonctionnement-france/</loc>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- Guide Conseils : Freelance vs salarié en France : le comparatif 2026 -->
+  <!-- Guide Conseils : Freelance vs salarié France 2026 : quel statut choisir ? -->
   <url>
     <loc>https://zonetalent.net/freelance-vs-salarie-france-2026/</loc>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- Guide Conseils : Emploi senior en France : conseils CV après 50 ans -->
+  <!-- Guide Conseils : Emploi senior plus de 50 ans France : nos conseils -->
   <url>
     <loc>https://zonetalent.net/emploi-senior-plus-de-50-ans-france/</loc>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- Guide Conseils : Négocier son salaire en entretien d’embauche (guide 2026) -->
+  <!-- Guide Conseils : Négocier son salaire entretien embauche : 8 conseils -->
   <url>
     <loc>https://zonetalent.net/negocier-salaire-entretien-embauche/</loc>
     <lastmod>2026-11-04</lastmod>
@@ -435,7 +505,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- Guide Conseils : Différence alternance contrat : apprentissage ou pro (2026) -->
+  <!-- Guide Conseils : Différence alternance contrat : apprentissage ou professionnalisation, lequel choisir ? -->
   <url>
     <loc>https://zonetalent.net/difference-alternance-contrat/</loc>
     <lastmod>2026-11-04</lastmod>
@@ -645,7 +715,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- Guide Conseils : Meilleures plateformes d'emploi en France en 2026 : comparatif (Octobre) -->
+  <!-- Guide Conseils : Meilleures plateformes d'emploi en France en 2026 : comparatif -->
   <url>
     <loc>https://zonetalent.net/meilleures-plateformes-emploi-france-2026-oct21/</loc>
     <lastmod>2026-10-21</lastmod>
@@ -2031,6 +2101,2050 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- Offre d'emploi : PFE – Conduite de travaux Génie Civil (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/pfe-conduite-de-travaux-vinci-gtm-ouest-brest/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage – Ingénieur Développement Assistant IA (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-ingenieur-developpement-assistant-ia-thales-bordeaux/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Développeur Java Full Stack & Cloud AWS (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-developpeur-java-full-stack-cloud-thales-grenoble/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE – Assistant conducteur de travaux (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-assistant-conducteur-travaux-groupe-marraud-boe/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE – Assistant Chef de projets RSE & Construction (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/pfe-assistant-chef-de-projets-rse-groupe-marraud-boe/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Bac+5 – Microstructure & Endommagement Aciers Blindage (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-microstructure-endommagement-aciers-blindage-arquus/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Bac+5 – Géométries perforées & Tenue balistique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-geometries-perforees-tenue-balistique-arquus-satory/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Développeur Java – Stage de fin d'études (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-developpeur-java-fin-etudes-capgemini-valbonne/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Développeur Full Stack – Stage de fin d'études (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-developpeur-full-stack-capgemini-sogeti-bourogne/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Ingénieur Supply Chain Aéronautique (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-ingenieur-supply-chain-safran-data-systems-les-ulis/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stagiaire PFE – Assistant Conducteur de Travaux (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-assistant-conducteur-travaux-vinci-chevilly-larue/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Data Scientist / LLM Proxy (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-data-scientist-llm-proxy-orange-rennes/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stagiaire Ingénieur Énergie Électrique & Réseaux (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-energie-electrique-reseaux-naval-group-brest/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Consultant Performance Environnementale & Décarbonation (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-consultant-performance-environnementale-decarbonation-leyton-lyon/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stagiaire PFE Chargé de Projet Amélioration Processus (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-charge-projet-amelioration-processus-caterpillar-echirolles/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Mécanique & Mobilité Durable (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-mecanique-mobilite-durable-alstom-semeac/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Fin d'Études – Responsable Administratif et Financier Junior (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-responsable-administratif-financier-junior-vinci-reims/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Géomètre / SIG (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-geometre-sig-geofit-schiltigheim/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Affaires Réseaux Mobiles Privés (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-affaires-reseaux-mobiles-axians-nantes/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Chiffreur & Conception Photovoltaïque (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-chiffreur-conception-photovoltaique-eiffage-montpellier/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur BIM & Modélisation du Bâtiment (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-bim-modelisation-batiment-eiffage-velizy/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Analyste Fonctionnel SAP / ERP (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-analyste-fonctionnel-sap-erp-vinci-la-defense/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Algorithmes Détection & Traitement de Signal (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-algorithmes-detection-traitement-signal-safran-eragny/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Automaticien – Modernisation Outils de Code (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-automaticien-modernisation-outils-code-actemium-lyon/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Génie Industriel & Production Pales Éoliennes (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-genie-industriel-pales-eoliennes-siemens-gamesa-le-havre/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stagiaire Ingénieur Rénovation Énergétique Globale (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-ingenieur-renovation-energetique-globale-manergy-creteil/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Chargé(e) de Mission QSE Chantier (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-charge-mission-qse-chantier-nge-compiegne/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Optimisation des Flux Supply Chain (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-optimisation-flux-supply-chain-stef-isere/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Analyste SOC & Threat Intelligence (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-analyste-soc-threat-intelligence-thales-elancourt/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur d'Études Structure Béton & Métal (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-etudes-structure-beton-metal-odetec-rennes/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Lead Performance Marketing & Acquisition (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-lead-performance-marketing-acquisition-iliad-paris/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur R&D Dispositifs Médicaux (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-rd-dispositifs-medicaux-essilorluxottica-creteil/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Qualité & R&D Alimentaire (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-qualite-rd-alimentaire-danone-palaiseau/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Recherche Matériaux Bas Carbone (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-recherche-materiaux-bas-carbone-saint-gobain/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Systèmes de Batterie / EV (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-systemes-batterie-ev-renault-technocentre/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Architecture Navale & Hydrodynamique AUV (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-architecture-navale-hydrodynamique-auv-d2m-var/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Acheteur & Chef de Produit Junior (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-acheteur-chef-de-produit-junior-carrefour-massy/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Analyste Quantitatif Modélisation des Risques (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-analyste-quantitatif-modelisation-risques-bnp-paribas-cib-paris/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Juriste d'Entreprise / Droit des Contrats (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-juriste-entreprise-droit-contrats-engie-courbevoie/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Développement Produit Modulaire (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-developpement-produit-modulaire-cougnaud-vendee/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE - Optimisation logistique : Outil gestion de flotte (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/pfe-optimisation-logistique-flotte-livraisons-vinci-idf/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stagiaire Analyste Retail Europe (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-analyste-retail-europe-givenchy-paris/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Préparateur logistique (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/offre-preparateur-logistique-synergie-cergy-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ouvrier polyvalent du second œuvre (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/offre-ouvrier-polyvalent-second-oeuvre-rs-deco-saint-maur-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Formateur / Formatrice FLE (Français Langue Étrangère) -->
+  <url>
+    <loc>https://zonetalent.net/offre-formateur-fle-ifdev-mantes-la-jolie-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Employé(e) polyvalent(e) de restauration -->
+  <url>
+    <loc>https://zonetalent.net/offre-employe-polyvalent-restauration-gares-paris-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Agent administratif (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/offre-agent-administratif-randstad-montigny-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Vendeur / Vendeuse en épicerie fine -->
+  <url>
+    <loc>https://zonetalent.net/offre-vendeur-epicerie-fine-mariage-freres-paris-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Conducteur / Conductrice de train - Sud Ouest Île-de-France -->
+  <url>
+    <loc>https://zonetalent.net/offre-conducteur-train-sncf-voyageurs-yvelines-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chargé(e) de gestion locative -->
+  <url>
+    <loc>https://zonetalent.net/offre-charge-gestion-locative-adoma-nanterre-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Adjoint(e) de Cantine -->
+  <url>
+    <loc>https://zonetalent.net/offre-adjoint-cantine-elior-reau-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Hôte / Hôtesse de caisse -->
+  <url>
+    <loc>https://zonetalent.net/offre-hote-caisse-adequat-saint-denis-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Conseiller-vendeur / Conseillère-vendeuse en bricolage -->
+  <url>
+    <loc>https://zonetalent.net/offre-conseiller-vendeur-bricolage-adequat-sainte-marie-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Boucher / Charcutier (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/offre-boucher-charcutier-adequat-saint-denis-reunion-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Conducteur Poids Lourd (PL) Frigorifique (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/offre-conducteur-pl-frigorifique-vision-interim-wissous-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Mécanicien / Mécanicienne Automobile -->
+  <url>
+    <loc>https://zonetalent.net/offre-mecanicien-automobile-claudette-interim-lanouaille-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Soudeur / Soudeuse Inox -->
+  <url>
+    <loc>https://zonetalent.net/offre-soudeur-inox-ici-interim-lamballe-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Infirmier / Infirmière Diplômé(e) d'État (IDE) -->
+  <url>
+    <loc>https://zonetalent.net/offre-infirmier-ide-chu-bordeaux-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Développeur / Développeuse Web Full-Stack -->
+  <url>
+    <loc>https://zonetalent.net/offre-developpeur-web-fullstack-esn-tech-lyon-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ouvrier / Ouvrière Viticole -->
+  <url>
+    <loc>https://zonetalent.net/offre-ouvrier-viticole-domaine-vignes-beaune-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Technicien / Technicienne de maintenance nucléaire -->
+  <url>
+    <loc>https://zonetalent.net/offre-technicien-maintenance-nucleaire-edf-flamanville-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Aide à domicile / Auxiliaire de vie (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/offre-aide-a-domicile-admr-toulouse-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Agent(e) de sécurité incendie SSIAP 1 -->
+  <url>
+    <loc>https://zonetalent.net/offre-agent-securite-incendie-ssiap1-securitas-marseille-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Conseiller / Conseillère clientèle particuliers -->
+  <url>
+    <loc>https://zonetalent.net/offre-conseiller-clientele-bnp-paribas-lille-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Esthéticienne / Conseillère de vente (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/offre-estheticienne-conseillere-yves-rocher-strasbourg-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Réceptionniste d'hôtel -->
+  <url>
+    <loc>https://zonetalent.net/offre-receptionniste-hotel-mercure-accor-nice-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef de projet digital -->
+  <url>
+    <loc>https://zonetalent.net/offre-chef-de-projet-digital-agence-com-paris-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Agent(e) de tri des déchets -->
+  <url>
+    <loc>https://zonetalent.net/offre-agent-tri-dechets-veolia-nantes-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Opérateur / Opératrice de production pharmaceutique -->
+  <url>
+    <loc>https://zonetalent.net/offre-operateur-production-sanofi-rouen-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Vendeur / Vendeuse en boutique de prêt-à-porter -->
+  <url>
+    <loc>https://zonetalent.net/offre-vendeur-pret-a-porter-adequat-saint-leu-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ajusteur-monteur / Ajusteuse-monteuse aéronautique -->
+  <url>
+    <loc>https://zonetalent.net/offre-ajusteur-monteur-aeronautique-airbus-blagnac-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Assistant(e) juridique -->
+  <url>
+    <loc>https://zonetalent.net/offre-assistant-juridique-cabinet-lex-montpellier-7-novembre-2026/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Auditeur Financier (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-auditeur-financier-lyon/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Contrôleur de Gestion Industriel (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-controleur-de-gestion-industriel-le-mans/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Responsable Marketing Digital et Growth (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-marketing-digital-growth-nantes/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Analyste RH et People Analytics (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-analyste-rh-people-analytics-toulouse/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Juriste en Droit Social (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-juriste-droit-social-paris/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Analyste Conformité Bancaire - LCB-FT (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-conformite-bancaire-lcb-ft-la-defense/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Chargé de Communication Corporate (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-charge-communication-corporate-rennes/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Journaliste de Données / Data Journaliste (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-journaliste-donnees-lille/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Designer UX/UI (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-designer-ux-ui-bordeaux/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Product Manager / Chef de Produit SaaS (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-product-manager-montpellier/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Business Developer B2B (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-business-developer-b2b-metz/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Acheteur Stratégique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-acheteur-strategique-clermont-ferrand/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Chargé de Développement Export (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-developpement-export-marseille/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Analyste Gestion de Patrimoine (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-gestion-de-patrimoine-nice/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Asset Manager Immobilier (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-asset-manager-immobilier-boulogne/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Revenue Manager Hôtelier (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-revenue-manager-hotelier-biarritz/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Chargé de Recherche Clinique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-recherche-clinique-dijon/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Pédagogique Numérique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-pedagogique-numerique-poitiers/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Chargé de Projets Internationaux (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-projets-internationaux-paris/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Chargé d'Affaires Publiques Européennes (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-affaires-publiques-europeennes-strasbourg/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Consultant Transformation des Systèmes d'Information (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-consultant-systemes-information-issy/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Risk Manager Assurance d'Entreprise (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-risk-manager-assurance-paris/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Analyste Marchés de l'Énergie (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-analyste-marches-energie-courbevoie/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Assistant Conseil en Propriété Intellectuelle (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-propriete-intellectuelle-grenoble/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Responsable Opérations E-commerce (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-operations-ecommerce-roubaix/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Économiste Statisticien (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-economiste-statisticien-orleans/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Chargé d'Études en Santé Publique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-sante-publique-tours/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ergonome / Facteurs Humains (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ergonome-nancy/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Analyste en Intelligence Économique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-intelligence-economique-angers/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Écologue / Chargé d'Études Biodiversité (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ecologue-la-rochelle/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Consultant(e) IA & Process Reinvention – Stage PFE (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-consultant-ia-process-reinvention-saegus-paris/</loc>
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage : IA diagnostic pannes réseaux télécoms (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-ia-diagnostic-pannes-reseaux-orange-lannion/</loc>
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Innovation Cybersécurité & Cryptographie Avancée (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-innovation-cybersecurite-cryptographie-astek-rennes/</loc>
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : STAGE Chargé d'études et conception électrotechnique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-charge-etudes-conception-electrotechnique-grenoble/</loc>
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage 6 mois – Chargé(e) de projet automatisation IA RH (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-charge-projet-automatisation-ia-rh-lesaffre-lille/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage : Modélisation des processus hospitaliers par LLM (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-modelisation-processus-hospitaliers-llm-mines-telecom/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : STAGE Médiateur scientifique et concepteur de projets (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-mediateur-scientifique-concepteur-projets-reseau-tee-lyon/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Adjoint Comptable (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-adjoint-comptable-vinci-sbfs/</loc>
+    <lastmod>2026-11-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE : Conducteur de travaux Travaux Publics (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/pfe-conducteur-de-travaux-tp-vinci-bordeaux/</loc>
+    <lastmod>2026-11-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Consultant(e) Sécurité des SI & GRC (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-consultant-securite-si-grc-assurance-paris/</loc>
+    <lastmod>2026-11-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Concepteur Développeur d'Applications Réseau Électrique (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-concepteur-developpeur-applications-rte-nancy/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage - Ingénieur Fiabilité Ventilation et Confinement Nucléaire (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-ingenieur-fiabilite-ventilation-confinement-edf-ajoux/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE - Ingénieur Travaux & Méthodes - Projet Ligne 15 Grand Paris Express (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/pfe-ingenieur-travaux-methodes-ligne-15-eiffage-perreux/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage - Ingénieur Matériaux & Procédés – Composites Oxydes Spatiaux (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-ingenieur-materiaux-procedes-composites-arianegroup-haillan/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage - Ingénieur Développement Logiciel & IA pour le Contrôle Qualité Aéronautique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-ingenieur-logiciel-ia-controle-qualite-safran-fougeres/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Amélioration Continue Procédés Pharmaceutiques & Vaccins (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-amelioration-continue-sanofi-marcy-etoile/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Analyse Quantitative & Risques Marchés Dérivés (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-analyse-quantitative-bnp-paribas-paris/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Logistique & Supply Chain Grands Projets d'Infrastructures (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-logistique-supply-chain-nge-guyancourt/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Modélisation Numérique Adhérence Mouillée du Pneumatique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-modelisation-adherence-mouillee-michelin-clermont/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stagiaire Ingénieur Performance Environnementale & Décarbonation Chantiers (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stagiaire-ingenieur-performance-environnementale-decarbonation-epi-bry/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Déploiement & Optimisation Radio Réseaux 5G/6G (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-deploiement-reseaux-5g-6g-orange-rennes/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Analyste SOC & Détection Cybermenaces (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-analyste-soc-thales-elancourt/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur IA Générative & Transformation des Métiers (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-ia-transformation-metiers-vinci-energies-janze/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Système de Combat pour Navire de Surface (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-systeme-combat-naval-group-lorient/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Génie des Procédés Polymères Haute Performance (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-procedes-polymeres-arkema-serquigny/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur R&D Élaboration de Nouveaux Verres Bas Carbone (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-rd-elaboration-verres-saint-gobain-aubervilliers/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Conception & Calcul Mécanique dans le Nucléaire (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-conception-calcul-mecanique-nucleaire-assystem-venelles/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Production & Amélioration Continue Lignes Agroalimentaires (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-production-amelioration-continue-danone-bailleul/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Projet Engins Ferroviaires & Rénovation Flotte (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-projet-engins-ferroviaires-tso-chelles/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Robotique Mobile & Algorithmes de Navigation Autonome (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-robotique-mobile-navigation-exotec-croix/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE 2027 - Ingénieur Optimisation des Consommations d'Eau & Sobriété Hydrique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-optimisation-eau-vinci-construction-merignac/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur BIM Modélisation & Synthèse Technique Multidisciplinaire (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-bim-synthese-mbacity-nantes/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Conception Électronique Analogique & Power Management (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-conception-analogique-stmicroelectronics-grenoble/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Consultant Ingénieur Transformation Digitale Industrie 4.0 (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-consultant-ingenieur-transformation-digitale-capgemini-paris/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stagiaire Ingénieur Chargé d'Affaires Énergies Renouvelables Solaires & Biomasse (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-ingenieur-charge-affaires-energies-renouvelables-manergy-la-roche/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Qualité Systèmes Informatisés Pharmaceutiques (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-qualite-systemes-informatises-servier-orleans/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Data Science Optimisation Énergétique Flotte Maritime (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-data-science-maritime-cma-cgm-marseille/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur R&D Photonique & Conception Optique Avancée (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-rd-photonique-optique-essilorluxottica-creteil/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Développement Packaging Cosmétique Durable (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-packaging-durable-loreal-clichy/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Ingénieur Géologie Côtière & Dynamique Littorale par Géoradar (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-geologie-coitiere-georadar-brgm-orleans/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Éolien Offshore – Dynamique des Fondations Flottantes (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-eolien-offshore-oceanbreeze-cherbourg/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Géothermie & Modélisation de Réservoir (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-geothermie-geoenergy-orleans/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Robotique Mobile & Navigation Autonome AMR (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-robotique-mobile-robonav-poitiers/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Procédés Microélectronique – Gravure & Lithographie (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-procedes-microelectronique-silicotech-crolles/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Photonique & Optique Intégrée sur Silicium (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-photonique-lumina-palaiseau/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Dispositifs Médicaux & Biomécanique des Implants (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-dispositifs-medicaux-orthomed-lyon/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Imagerie Médicale & Traitement du Signal par IA (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-imagerie-medicale-medscan-rennes/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Acoustique Industrielle & Vibrations (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-acoustique-vibrations-vibroacoustics-le-mans/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Ouvrages d'Art – Calcul & Réhabilitation de Ponts (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-ouvrages-art-ponts-structures-nantes/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Géotechnique & Interaction Sol-Structure (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-geotechnique-geosol-toulouse/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Travaux Souterrains & Creusement de Tunnels (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-tunnels-souterrains-souterrain-alpine-chambery/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Routes & Matériaux de Chaussées Décarbonés (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-routes-chaussees-infraroute-clermont-ferrand/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Systèmes de Transport Vertical & Électromécanique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-transport-vertical-vertigo-rouen/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Sidérurgie & Décarbonation par l'Hydrogène (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-siderurgie-decarbonation-green-steel-dunkerque/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Matériaux Verriers & Couches Minces Fonctionnelles (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-materiaux-verriers-glasstech-aubervilliers/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Textiles Techniques & Renforts Composites 3D (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-textiles-techniques-roanne/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Agriculture de Précision & Agro-Équipements Communicants (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-agriculture-precision-agrisens-reims/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Procédés de Distillation & Efficacité Énergétique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-procedes-distillation-charente-cognac/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Carrières & Optimisation du Traitement des Granulats (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-carrieres-granulats-saint-etienne/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Raffinage & Intégration de Bio-Carburants HVO (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-raffinage-biocarburants-petroclean-fos/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Recyclage & Tri Optique des Polymères Complexes (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-recyclage-tri-optique-metz/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Systèmes de Défense – Matériaux Composites Thermostructuraux (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-systemes-defense-propulsion-saint-medard/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Réalité Virtuelle & Jumeau Numérique Industriel (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-realite-virtuelle-laval-virtual-tech/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Calcul Haute Performance (HPC) & Accélération GPU (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-hpc-supercomputing-bordeaux/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Santé Numérique & Interopérabilité FHIR (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-sante-numerique-careconnect-caen/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Actuariat & Modélisation des Risques Climatiques (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-actuariat-risques-climatiques-lille/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Observation de la Terre & Télédétection Satellitaire (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-observation-terre-terrasat-montpellier/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Mobilité Urbaine & Régulation de Trafic Smart City (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-mobilite-urbaine-smart-city-nice/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Fusion Nucléaire & Stabilité MHD des Plasmas (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-fusion-nucleaire-fusiontech-cadarache/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Maintenance Aéronautique & Predictive Health Monitoring (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-maintenance-aeronautique-aerocentre-chateauroux/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Systèmes Embarqués et IA (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-systemes-embarques-ia-thales-velizy-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Modélisation des Réseaux Électriques (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-modelisation-reseaux-electriques-rte-defense-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur R&D en Deep Learning (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-rd-deep-learning-framatome-lyon-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Cybersécurité & DevSecOps (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-cybersecurite-devsecops-safran-bordes-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Études de Prix Bâtiment (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-etudes-prix-batiment-gse-olivet-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Automatisation et Robotique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-automatisation-robotique-saint-gobain-compiegne-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Génie des Procédés (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-genie-procedes-air-liquide-grenoble-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Conception Mécanique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-conception-mecanique-pellenc-st-pertuis-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Data Scientist pour la Finance (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-data-scientist-finance-qonto-paris-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur R&D en Dispositifs Médicaux (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-rd-dispositifs-medicaux-sanofi-montpellier-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Études Techniques Eau (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-etudes-techniques-eau-sogea-vinci-nanterre-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Optimisation des Réseaux 5G (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-optimisation-reseaux-5g-nokia-nozay-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Consultant Junior en Ingénierie (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-consultant-junior-ingenierie-egis-paris-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Signalisation Ferroviaire (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-signalisation-ferroviaire-alstom-villeurbanne-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Bioprocédés (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-bioprocedes-biomerieux-marcy-etoile-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Risk Management (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-risk-management-bnp-paribas-paris-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Matériaux Composites (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-materiaux-composites-arkema-serquigny-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Génie Alimentaire (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-genie-alimentaire-danone-evry-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Efficacité Énergétique du Bâtiment (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-efficacite-energetique-bouygues-immo-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Architecture Navale (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-architecture-navale-naval-group-lorient-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Calcul de Structure (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-calcul-structure-dassault-argenteuil-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Cloud & DevOps (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-cloud-devops-capgemini-toulouse-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Process Hydrogène (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-process-hydrogene-totalenergies-pau-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en AgriTech & Vision par Ordinateur (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-agritech-vision-pellenc-pertuis-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Front-End & UX (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-front-end-ux-ubisoft-montreuil-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Optimisation Logistique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-optimisation-logistique-amazon-lille-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Planification de Mobilité Douce (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-planification-mobilite-douce-idfm-paris-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Développement d'Outils Pédagogiques (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-developpement-outils-pedagogiques-openclassrooms-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Chercheur en Physique Appliquée (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-chercheur-physique-appliquee-cea-saclay-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Travaux Publics & Ouvrages d'Art (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-travaux-publics-eiffage-lyon-2026/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) PFE Modélisation Propulsion Hybride (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-modelisation-propulsion-hybride-aerosky-toulouse-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Développement Batterie Solide pour Véhicules Électriques (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-developpement-batterie-solide-ve-emouv-guyancourt-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) Sûreté Nucléaire et Radioprotection (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-surete-nucleaire-atomenergy-cherbourg-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) PFE - Optimisation de Parc Éolien Offshore (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-optimisation-parc-eolien-offshore-oceanvent-nantes-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Ingénieur(e) Machine Learning & NLP (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-machine-learning-nlp-semantix-paris-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Analyste SOC / Ingénieur(e) PFE Threat Intelligence (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-analyste-soc-threat-intelligence-cybershield-rennes-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Développeur(se) Full-Stack Cloud Natif (PFE) (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-developpeur-full-stack-cloud-natif-cloudinnov-lyon-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) Travaux PFE – Méthodes Constructives bas carbone (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-travaux-bas-carbone-batiravenir-lille-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Modélisation Dynamique Ferroviaire (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-modelisation-dynamique-ferroviaire-traintech-valenciennes-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) PFE – Conception Opto-Mécanique Spatiale (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-conception-opto-mecanique-spatiale-cannes-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) Assurance Qualité / Validation de Procédés Pharmaceutiques (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-assurance-qualite-validation-procedes-biopharma-strasbourg-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) PFE R&D – Nouvelles Protéines Végétales (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-rd-proteines-vegetales-nutrifuture-dijon-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) Procédés – Chimie Verte et Recyclage des Plastiques (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-procedes-chimie-verte-chemcycle-lyon-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) PFE – Systèmes Sonars et Acoustique Sous-Marine (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-systemes-sonars-acoustique-navaldefense-brest-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Optimisation et Déploiement des Réseaux 6G (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-optimisation-reseaux-6g-telecomconnect-lannion-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Quant Analyst PFE – Modélisation des Risques Climatiques (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-quant-analyst-risques-climatiques-greencapital-courbevoie-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) PFE Amélioration Continue & Logistique Omnicanale (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-amelioration-continue-logistique-logimax-marseille-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) PFE Traitement et Réutilisation des Eaux Usées (REUT) (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-traitement-reutilisation-eaux-reut-aquaclear-montpellier-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) R&D Dispositifs Médicaux Connectés (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-rd-dispositifs-medicaux-connectes-medtech-grenoble-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) PFE Programmation Robotique et Vision Industrielle (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-programmation-robotique-vision-robofactory-annecy-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) Matériaux – Composites Biosourcés (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-materiaux-composites-biosources-clermont-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Développement de Logiciel Embarqué Critique (DO-178C) (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-logiciel-embarque-critique-do178c-embedsys-sophia-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) PFE Réalité Virtuelle pour la Formation Médicale (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-realite-virtuelle-formation-medicale-laval-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Architecte IoT – Réseaux Basse Consommation (LoRaWAN) (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-architecte-iot-reseaux-lorawan-smartconnect-bordeaux-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Data Scientist PFE – Maintenance Prédictive (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-data-scientist-maintenance-predictive-dataindustrie-rouen-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) Développement Packaging Éco-responsable (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-developpement-packaging-eco-responsable-luxecosmetics-orleans-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) PFE Études Hydrodynamiques Navales (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-etudes-hydrodynamiques-navales-saint-nazaire-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) Amélioration Continue – Haut-Fourneau Bas Carbone (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-haut-fourneau-bas-carbone-steelgreen-dunkerque-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Ingénieur(e) PFE R&D Laser femtoseconde et Photonique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-rd-laser-femtoseconde-photonique-optotech-palaiseau-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Urbaniste / Ingénieur(e) Smart Grid pour la Ville de Demain (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-smart-grid-ville-de-demain-citysmart-nice-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Systèmes Embarqués et IA (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-systemes-embarques-ia-thales-velizy-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Modélisation des Réseaux Électriques (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-modelisation-reseaux-electriques-rte-la-defense-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Études de Prix Bâtiment (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-etudes-de-prix-batiment-gse-olivet-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur R&D en Deep Learning pour le Diagnostic (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-rd-deep-learning-diagnostic-framatome-lyon-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Automatisation et Robotique Industrielle (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-automatisation-robotique-saint-gobain-compiegne-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Génie des Procédés – Captage de Carbone (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-genie-des-procedes-captage-carbone-air-liquide-grenoble-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Conception Mécanique – Véhicule Agricole (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-conception-mecanique-pellenc-st-pertuis-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Data Scientist pour la Finance et la Détection de Fraude (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-data-scientist-finance-fraude-qonto-paris-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur R&D en Dispositifs Médicaux (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-rd-dispositifs-medicaux-sanofi-montpellier-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Études Techniques Eau et Assainissement (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-etudes-eau-assainissement-vinci-nanterre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Optimisation des Réseaux 5G / 6G (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-optimisation-reseaux-5g-6g-nokia-nozay-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Consultant Junior en Ingénierie des Transports (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-consultant-ingenierie-transports-egis-paris-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Signalisation Ferroviaire (CBTC) (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-signalisation-ferroviaire-alstom-villeurbanne-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Mécanique Spatiale et Trajectographie (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-mecanique-spatiale-airbus-defence-toulouse-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Bioprocédés et Culture Cellulaire (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-bioprocedes-culture-cellulaire-biomerieux-marcy-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Risk Management et Modélisation Climat (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-risk-management-climat-bnp-paribas-paris-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Cybersécurité des Systèmes Industriels (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-cybersecurite-industrielle-safran-massy-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur R&D en Matériaux Composites Biosourcés (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-rd-composites-biosources-arkema-serquigny-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Performance Industrielle Agroalimentaire (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-performance-industrielle-danone-evry-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Efficacité Énergétique du Bâtiment (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-efficacite-energetique-bouygues-issy-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Hydrodynamique et Architecture Navale (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-hydrodynamique-navale-naval-group-lorient-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Calcul de Structure Aérospatiale (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-calcul-structure-dassault-argenteuil-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Cloud & DevOps (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-cloud-devops-capgemini-toulouse-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Procédés – Production d'Hydrogène Vert (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-procedes-hydrogene-totalenergies-pau-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Robotique Agricole et Vision par Ordinateur (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-robotique-agricole-pellenc-pertuis-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Développeur Front-End & Ergonomie 3D (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-front-end-ergonomie-3d-ubisoft-montreuil-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Optimisation des Opérations et Supply Chain (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-optimisation-operations-supply-chain-amazon-lille-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Planification de Mobilité Douce (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-planification-mobilite-douce-idfm-paris-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur en Développement d'Outils Pédagogiques et IA (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-outils-pedagogiques-ia-openclassrooms-paris-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE – Ingénieur Chercheur en Physique Appliquée – Fusion (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-chercheur-fusion-magnetique-cea-saclay-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Aérodynamique – Simulation CFD & Soufflerie (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-aerodynamique-airbus-toulouse-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Chaîne de Traction Électrique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-chaine-traction-electrique-stellantis-sochaux-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Batteries & Stockage d'Énergie (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-batteries-stockage-energie-acc-douai-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Réseaux Électriques Intelligents – Smart Grids (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-reseaux-electriques-smart-grids-rte-lyon-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Thermohydraulique Nucléaire (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-thermohydraulique-nucleaire-framatome-chalon-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Structures Béton Armé – Eurocodes (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-structures-beton-arme-bouygues-rennes-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Fluides, CVC & Plomberie – RE2020 & BIM (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-fluides-cvc-plomberie-setec-paris-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Sécurité Incendie & Désenfumage – Simulation CFD (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-securite-incendie-desenfumage-socotec-lille-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Matériaux de Construction Bas Carbone (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-materiaux-construction-bas-carbone-vicat-grenoble-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Développement Logiciel – Microservices & Cloud (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-developpement-logiciel-sopra-steria-nantes-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Cybersécurité – Audit & Tests d'Intrusion (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-cybersecurite-pentest-thales-rennes-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur IA & Vision par Ordinateur – Edge Computing (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-ia-vision-ordinateur-cea-list-saclay-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Data Science & Statistiques Prédictives (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-data-statistiques-betclic-bordeaux-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Réseaux Télécoms – 5G Privée Industrielle & Briques 6G (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-reseaux-telecoms-5g-nokia-lannion-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Électronique Embarquée & Firmware IoT (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-electronique-embarquee-iot-thales-valence-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Amélioration Continue & Lean Manufacturing (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-amelioration-continue-lean-michelin-cholet-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Maintenance Industrielle & Fiabilité des Équipements (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-maintenance-fiabilite-totalenergies-le-havre-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Qualité Agroalimentaire – Sécurité Sanitaire & IFS/BRC (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-qualite-agroalimentaire-lactalis-angers-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Procédés Pharmaceutiques – BPF & Lyophilisation (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-procedes-pharmaceutiques-sanofi-tours-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Biotechnologies – Culture Cellulaire & Bioréacteurs (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-biotechnologies-bioreacteurs-transgene-strasbourg-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Chimie des Matériaux & Polymères Biosourcés (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-chimie-materiaux-polymeres-arkema-lacq-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Plasturgie & Recyclage des Polymères (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-plasturgie-recyclage-opmobility-oyonnax-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Environnement – Bilan Carbone & Trajectoire Net-Zéro (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-environnement-bilan-carbone-veolia-marseille-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Traitement de l'Eau & Modélisation Procédés Biologiques (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-traitement-eau-assainissement-suez-montpellier-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Systèmes Ferroviaires & Signalisation ERTMS/CBTC (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-systemes-ferroviaires-alstom-valenciennes-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Systèmes Spatiaux & Charge Utile Satellite (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-systemes-spatiaux-thales-alenia-cannes-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Architecture Navale & Hydrodynamique – Propulsion Vélique (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-architecture-navale-chantiers-atlantique-saint-nazaire-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Supply Chain – Optimisation de Flux & Entrepôt Mécanisé (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-supply-chain-id-logistics-saint-quentin-fallavier-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Financier – Analyste Quantitatif / Pricing Dérivés (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-financier-quant-bnp-paribas-paris-la-defense-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Ingénieur Agronome – Agriculture de Précision & Télédétection (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-agronome-agriculture-precision-dijon-cereales-novembre-2026/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
   <!-- Offre d'emploi : Stage PFE Bioinformaticien – Génomique & Pipelines Nextflow (F/H) -->
   <url>
     <loc>https://zonetalent.net/offre-stage-pfe-bioinformaticien-genopole-evry-31-octobre-2026/</loc>
@@ -2238,6 +4352,69 @@
   <url>
     <loc>https://zonetalent.net/offre-alternance-technicien-paysagiste-ville-nimes-31-octobre-2026/</loc>
     <lastmod>2026-10-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stagiaire PFE - E-learning (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-e-learning-vinci-france/</loc>
+    <lastmod>2026-10-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage - Analyste Financier & Data Participations (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-analyste-financier-data-participations-orange-issy/</loc>
+    <lastmod>2026-10-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE : Ingénieur structures – Développement Process IA (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-ingenieur-structures-process-ia-vinci-nantes/</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Assistant Responsable d'Affaires Performance Énergétique (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-assistant-responsable-affaires-performance-energetique-vinci-lyon/</loc>
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Chef de Projets Signalisation Ferroviaire (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-chef-de-projets-signalisation-ferroviaire-vinci-jonage/</loc>
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE - Stratégie, marketing et Développement (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-strategie-marketing-developpement-vinci-energies-caen/</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : PFE Ingénieur mécanique - Réduction consommations électriques (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/pfe-ingenieur-mecanique-consommations-electriques-vinci-lyon/</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE Revenue Manager Junior (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-revenue-manager-junior-accor-nice/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Chef de Projet Média & Audience Data – Stage PFE (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-chef-de-projet-media-audience-data-issy/</loc>
+    <lastmod>2026-10-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -5328,6 +7505,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
+  <!-- Offre d'emploi : Stage Ingénieur conception neutronique réacteur RNR-Na (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-ingenieur-neutronique-reacteur-rnr-na-edf-lyon/</loc>
+    <lastmod>2026-10-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
   <!-- Offre d'emploi : PFE – Stage Ingénieur Efficacité Énergétique H/F -->
   <url>
     <loc>https://zonetalent.net/offre-emploi-stage-pfe-ingenieur-efficacite-energetique-eiffage-grenoble-17-octobre-2026/</loc>
@@ -5640,6 +7824,13 @@
   <url>
     <loc>https://zonetalent.net/offre-emploi-educateur-specialise-cdi-metz-2026/</loc>
     <lastmod>2026-10-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage - Chargé d'Études de Projets Innovants Navals (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-charge-etudes-projets-innovants-naval-group-cherbourg/</loc>
+    <lastmod>2026-10-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -6420,6 +8611,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
+  <!-- Offre d'emploi : Stage Ingénieur Data Science et Intelligence Artificielle (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-ingenieur-data-science-ia-vinci-ubbak-78/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
   <!-- Offre d'emploi : Valorisation d'un nouvel indicateur du diabète non diagnostiqué, stratégie institutionnelle et appui à la décision publique dans le cadre de l'action conjointe européenne JACARDI -->
   <url>
     <loc>https://zonetalent.net/offre-emploi-stage-diabete-jacardi-sante-publique-france-saint-maurice-17-octobre-2026/</loc>
@@ -6980,6 +9178,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
+  <!-- Offre d'emploi : Stagiaire R&D - Innovation enzymes & Fromages de chèvre (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-rd-innovation-enzymes-fromages-agrial-rennes/</loc>
+    <lastmod>2026-10-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
   <!-- Offre d'emploi : Alternance Chef de Projet Relations Presse F/H -->
   <url>
     <loc>https://zonetalent.net/alternance-chef-de-projet-relations-presse-choose-paris-region/</loc>
@@ -7001,6 +9206,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
+  <!-- Offre d'emploi : Stage PFE/TFE - Résilience environnementale des sites (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-resilience-environnementale-sites-climat-merignac/</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
   <!-- Offre d'emploi : Alternance Journaliste Enquêteur·rice (H/F) — Brut -->
   <url>
     <loc>https://zonetalent.net/alternance-journaliste-enqueteur-paris-brut/</loc>
@@ -7019,6 +9231,13 @@
   <url>
     <loc>https://zonetalent.net/alternance-journaliste-reporter-avignon-sih-solutions/</loc>
     <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage Ingénieur simulation motorisations hybrides/électriques (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-ingenieur-simulation-motorisations-hybrides-stellantis-78/</loc>
+    <lastmod>2026-09-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -7449,6 +9668,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
+  <!-- Offre d'emploi : Stage BAC+5 - Exploitation des transports urbains (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-bac-5-etudes-exploitation-transports-egis-lyon/</loc>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
   <!-- Offre d'emploi : Directeur / Directrice de Restaurant — Marseille -->
   <url>
     <loc>https://zonetalent.net/directeur-de-restaurant-marseille-vieux-port-cdi/</loc>
@@ -7764,6 +9990,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
+  <!-- Offre d'emploi : STAGE - Conception mécanique balance aérodynamique (F/H) -->
+  <url>
+    <loc>https://zonetalent.net/stage-conception-mecanique-balance-aerodynamique-safran-77/</loc>
+    <lastmod>2026-09-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
   <!-- Offre d'emploi : Infirmier(e) Diplômé(e) d'État (IDE) — CDI — France entière -->
   <url>
     <loc>https://zonetalent.net/infirmier-e-diplome-e-d-etat-ide-cdi-france-entiere-centre-hospitalier-cliniques-de-france/</loc>
@@ -7964,6 +10197,13 @@
   <url>
     <loc>https://zonetalent.net/technicien-ne-de-maintenance-industrielle-mission-manpower-france/</loc>
     <lastmod>2026-09-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <!-- Offre d'emploi : Stage PFE - Assistant Chef de Projet AMO Immobilier (H/F) -->
+  <url>
+    <loc>https://zonetalent.net/stage-pfe-assistant-chef-de-projet-amo-immobilier-egis-montreuil/</loc>
+    <lastmod>2026-09-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
