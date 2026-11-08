@@ -17,6 +17,156 @@ export interface BlogMeta {
 
 export const BLOG_METAS: BlogMeta[] = [
   {
+    "id": "art-teletravail-france-2026-reglementation",
+    "slug": "teletravail-france-2026-reglementation",
+    "title": "Télétravail France 2026 : réglementation et vos droits",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-08",
+    "readTime": "9 min",
+    "excerpt": "Le télétravail est-il un droit ? Faut-il un accord ? Que faire en cas de refus ? Tour d’horizon de la réglementation du télétravail en France en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Télétravail France 2026 : réglementation et vos droits",
+      "metaDescription": "Télétravail France 2026 : réglementation, accord ou charte, refus, frais et accident du travail. Le guide clair pour salariés et recruteurs.",
+      "urlSlug": "teletravail-france-2026-reglementation"
+    }
+  },
+  {
+    "id": "art-reconversion-professionnelle-2026-france",
+    "slug": "reconversion-professionnelle-2026-france",
+    "title": "Reconversion professionnelle 2026 France : le guide complet",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-08",
+    "readTime": "10 min",
+    "excerpt": "Changer de métier en 2026 : étapes clés, financements possibles, formations pour adultes et pièges à éviter pour réussir votre reconversion professionnelle en France.",
+    "seoMetadata": {
+      "baliseTitle": "Reconversion professionnelle 2026 France : le guide complet",
+      "metaDescription": "Reconversion professionnelle 2026 en France : étapes, financements (CPF, Transitions Pro), formation adulte et erreurs à éviter pour changer de métier.",
+      "urlSlug": "reconversion-professionnelle-2026-france"
+    }
+  },
+  {
+    "id": "art-entretien-embauche-distance-conseils",
+    "slug": "entretien-embauche-distance-conseils",
+    "title": "Entretien d’embauche à distance : conseils pour réussir",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-08",
+    "readTime": "9 min",
+    "excerpt": "Visio, entretien différé, test technique : nos conseils concrets pour réussir un entretien d’embauche à distance et vous démarquer face au recruteur.",
+    "seoMetadata": {
+      "baliseTitle": "Entretien d’embauche à distance : conseils pour réussir",
+      "metaDescription": "Entretien d’embauche à distance : conseils pour réussir en visio, gérer le test technique, soigner votre image et éviter les erreurs classiques.",
+      "urlSlug": "entretien-embauche-distance-conseils"
+    }
+  },
+  {
+    "id": "art-assurance-chomage-droits-2026",
+    "slug": "assurance-chomage-droits-2026",
+    "title": "Assurance chômage droits 2026 : conditions et durée",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-08",
+    "readTime": "10 min",
+    "excerpt": "Qui a droit au chômage en 2026 ? Conditions d’affiliation, durée d’indemnisation, cas du CDD et démarches : les règles essentielles de l’assurance chômage.",
+    "seoMetadata": {
+      "baliseTitle": "Assurance chômage droits 2026 : conditions et durée",
+      "metaDescription": "Assurance chômage droits 2026 : conditions d’affiliation, durée, ARE, droits après un CDD et démarches France Travail expliqués simplement.",
+      "urlSlug": "assurance-chomage-droits-2026"
+    }
+  },
+  {
+    "id": "art-rh-recrutement-digital-tendances-2026",
+    "slug": "rh-recrutement-digital-tendances-2026",
+    "title": "RH recrutement digital : tendances 2026 à connaître",
+    "category": "Employeur",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-08",
+    "readTime": "9 min",
+    "excerpt": "Sourcing sur LinkedIn, ATS, IA, marque employeur : quelles sont les tendances RH du recrutement digital en 2026 et comment s’y adapter, côté recruteur comme candidat ?",
+    "seoMetadata": {
+      "baliseTitle": "RH recrutement digital : tendances 2026 à connaître",
+      "metaDescription": "RH recrutement digital tendances 2026 : sourcing LinkedIn, IA, ATS, marque employeur et RGPD. Les pratiques clés pour recruteurs et candidats.",
+      "urlSlug": "rh-recrutement-digital-tendances-2026"
+    }
+  },
+  {
+    "id": "art-portage-salarial-fonctionnement-france",
+    "slug": "portage-salarial-fonctionnement-france",
+    "title": "Portage salarial : fonctionnement et frais en France",
+    "category": "Freelance",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-08",
+    "readTime": "10 min",
+    "excerpt": "Le portage salarial séduit de plus en plus de freelances en France. Mais entre les frais de gestion, les charges sociales et la rémunération nette, difficile d'y voir clair. Voici le fonctionnement réel, chiffres à l'appui, pour 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Portage salarial : fonctionnement et frais en France",
+      "metaDescription": "Découvrez le fonctionnement du portage salarial en France, les frais de gestion pratiqués en 2026 et comment calculer votre rémunération nette avant de vous lancer.",
+      "urlSlug": "portage-salarial-fonctionnement-france"
+    }
+  },
+  {
+    "id": "art-freelance-vs-salarie-france-2026",
+    "slug": "freelance-vs-salarie-france-2026",
+    "title": "Freelance vs salarié en France : le comparatif 2026",
+    "category": "Freelance",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-08",
+    "readTime": "11 min",
+    "excerpt": "Faut-il quitter son CDI pour se lancer en freelance ou privilégier la sécurité du salariat en France en 2026 ? Analyse comparative détaillée des revenus, charges, protection sociale et rythme de vie.",
+    "seoMetadata": {
+      "baliseTitle": "Freelance vs salarié en France : le grand comparatif 2026",
+      "metaDescription": "Hésitez-vous entre le statut de freelance et le salariat en 2026 ? Analyse complète des revenus, de la fiscalité, de la protection sociale et de la liberté professionnelle.",
+      "urlSlug": "freelance-vs-salarie-france-2026"
+    }
+  },
+  {
+    "id": "art-freelance-auto-entrepreneur-difference",
+    "slug": "freelance-auto-entrepreneur-difference",
+    "title": "Freelance et auto-entrepreneur : la différence en 2026",
+    "category": "Freelance",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-08",
+    "readTime": "9 min",
+    "excerpt": "Beaucoup confondent encore être freelance et être auto-entrepreneur. L'un est une manière d'exercer son métier, l'autre une forme juridique simplifiée. Voici comment bien choisir votre cadre en 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Freelance et auto-entrepreneur : quelle différence en 2026 ?",
+      "metaDescription": "Comprendre enfin la distinction entre le métier de freelance (mode de travail) et le statut juridique d'auto-entrepreneur (micro-entreprise) en France en 2026.",
+      "urlSlug": "freelance-auto-entrepreneur-difference"
+    }
+  },
+  {
+    "id": "art-emploi-senior-retraite-progressive-france-2026",
+    "slug": "emploi-senior-retraite-progressive-france-2026",
+    "title": "Emploi senior en France : retraite progressive 2026",
+    "category": "Réglementation",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-08",
+    "readTime": "10 min",
+    "excerpt": "La retraite progressive permet aux salariés seniors de réduire leur temps de travail tout en percevant une partie de leur pension de retraite. Voici les règles actualisées pour 2026.",
+    "seoMetadata": {
+      "baliseTitle": "Emploi senior en France : retraite progressive et fin de carrière en 2026",
+      "metaDescription": "Tout savoir sur la retraite progressive en France en 2026 : conditions d'accès, calcul des revenus, droits des seniors et démarches pour concilier temps partiel et pension.",
+      "urlSlug": "emploi-senior-retraite-progressive-france-2026"
+    }
+  },
+  {
+    "id": "art-negocier-salaire-entretien-embauche",
+    "slug": "negocier-salaire-entretien-embauche",
+    "title": "Négocier son salaire en entretien : le guide 2026",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-08",
+    "readTime": "10 min",
+    "excerpt": "Quel montant demander ? Quand aborder la question du salaire ? Comment réagir face à l'offre du recruteur ? Découvrez la méthode pas-à-pas pour négocier sereinement votre rémunération.",
+    "seoMetadata": {
+      "baliseTitle": "Négocier son salaire en entretien d'embauche : le guide complet 2026",
+      "metaDescription": "Comment aborder la question de la rémunération en entretien d'embauche sans stress ? Méthode, arguments imparables, fourchettes salariales et simulation en 2026.",
+      "urlSlug": "negocier-salaire-entretien-embauche"
+    }
+  },
+  {
     "id": "art-meilleurs-sites-emploi-jeunes-diplomes-france",
     "slug": "meilleurs-sites-emploi-jeunes-diplomes-france",
     "title": "Meilleurs sites emploi jeunes diplômés en France : le guide 2026",
