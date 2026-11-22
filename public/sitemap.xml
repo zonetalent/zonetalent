@@ -127,6 +127,20 @@
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
+  <!-- Guide Conseils : Postuler emploi sans compte : 5 méthodes qui marchent -->
+  <url>
+    <loc>https://zonetalent.net/postuler-emploi-sans-compte/</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Guide Conseils : Lettre de motivation efficace : guide complet + exemple -->
+  <url>
+    <loc>https://zonetalent.net/lettre-motivation-efficace/</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <!-- Guide Conseils : Télétravail France 2026 : réglementation et vos droits -->
   <url>
     <loc>https://zonetalent.net/teletravail-france-2026-reglementation/</loc>

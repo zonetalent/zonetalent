@@ -17,6 +17,36 @@ export interface BlogMeta {
 
 export const BLOG_METAS: BlogMeta[] = [
   {
+    "id": "art-postuler-emploi-sans-compte",
+    "slug": "postuler-emploi-sans-compte",
+    "title": "Postuler emploi sans compte : 5 méthodes qui marchent",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-22",
+    "readTime": "8 min",
+    "excerpt": "Postuler à un emploi sans créer de compte est parfois possible. Voici les méthodes fiables, un modèle de mail de candidature et les précautions à prendre.",
+    "seoMetadata": {
+      "baliseTitle": "Postuler emploi sans compte : 5 méthodes qui marchent",
+      "metaDescription": "Postuler emploi sans compte, c'est possible : e-mail, candidature spontanée, site employeur… Découvrez les méthodes, un modèle de mail et les pièges à éviter.",
+      "urlSlug": "postuler-emploi-sans-compte"
+    }
+  },
+  {
+    "id": "art-lettre-motivation-efficace",
+    "slug": "lettre-motivation-efficace",
+    "title": "Lettre de motivation efficace : guide complet + exemple",
+    "category": "Candidat",
+    "author": "La Rédaction ZoneTalent",
+    "date": "2026-11-22",
+    "readTime": "9 min",
+    "excerpt": "Comment rédiger une lettre de motivation efficace ? Structure en 4 paragraphes, exemple d'accroche, erreurs à éviter et modèle à personnaliser pour convaincre un recruteur.",
+    "seoMetadata": {
+      "baliseTitle": "Lettre de motivation efficace : guide complet + exemple",
+      "metaDescription": "Lettre de motivation efficace : structure, conseils, erreurs à éviter et modèle à adapter pour convaincre les recruteurs et décrocher un entretien en France.",
+      "urlSlug": "lettre-motivation-efficace"
+    }
+  },
+  {
     "id": "art-teletravail-france-2026-reglementation",
     "slug": "teletravail-france-2026-reglementation",
     "title": "Télétravail France 2026 : réglementation et vos droits",
