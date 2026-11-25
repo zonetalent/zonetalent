@@ -7,6 +7,29 @@ import { BLOG_ARTICLES } from "./src/lib/blogData";
 import nodemailer from "nodemailer";
 import crypto from "crypto";
 
+function escapeHtml(value: unknown): string {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function sanitizeHttpUrl(value: unknown): string {
+  const raw = String(value ?? "").trim();
+  if (!raw) return "";
+  try {
+    const parsed = new URL(raw);
+    if (parsed.protocol === "http:" || parsed.protocol === "https:") {
+      return parsed.toString();
+    }
+  } catch {
+    // Invalid URL
+  }
+  return "";
+}
+
 // Lazy-initialization function for Google GenAI client
 let aiClient: GoogleGenAI | null = null;
 function getAiClient(): GoogleGenAI {
@@ -94,7 +117,8 @@ async function startServer() {
     next();
   });
 
-  app.use(express.json());
+  app.use(express.json({ limit: "10mb" }));
+  app.use(express.urlencoded({ limit: "10mb", extended: true }));
 
   // Cache directory
   const cacheDir = path.join(process.cwd(), "public", "data", "seo-cache");
@@ -847,7 +871,7 @@ Voici le profil professionnel à analyser pour estimer la rémunération brute a
         <p>Une nouvelle offre d'emploi a été proposée par un recruteur sur ZoneTalent. Veuillez l'examiner ci-dessous, contacter le recruteur pour le règlement et décider de la publier ou non.</p>
 
         <div style="background: #fef3c7; border: 1px solid #fde68a; padding: 14px; border-radius: 8px; font-size: 13px; color: #92400e; margin-bottom: 20px;">
-          💡 <strong>Action requise :</strong> Recontactez ce recruteur par email (<a href="mailto:${job.recruiter_email || adminEmail}" style="font-weight: bold; color: #b45309;">${job.recruiter_email || "Email non précisé"}</a>) pour lui envoyer les modalités de règlement pour le tarif <strong>${job.tarif_pack || "Standard"}</strong>. Dès paiement reçu, cliquez sur le bouton vert ci-dessous pour mettre son offre en ligne !
+          💡 <strong>Action requise :</strong> Recontactez ce recruteur par email (<a href="mailto:${escapeHtml(job.recruiter_email || adminEmail)}" style="font-weight: bold; color: #b45309;">${escapeHtml(job.recruiter_email || "Email non précisé")}</a>) pour lui envoyer les modalités de règlement pour le tarif <strong>${escapeHtml(job.tarif_pack || "Standard")}</strong>. Dès paiement reçu, cliquez sur le bouton vert ci-dessous pour mettre son offre en ligne !
         </div>
 
         <div style="background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin-bottom: 24px;">
@@ -855,43 +879,43 @@ Voici le profil professionnel à analyser pour estimer la rémunération brute a
           <table style="width: 100%; border-collapse: collapse; font-size: 14px;">
             <tr>
               <td style="padding: 6px 0; font-weight: bold; width: 140px; color: #475569;">Formule / Tarif :</td>
-              <td style="padding: 6px 0; color: #059669; font-weight: bold; font-size: 15px;">${job.tarif_pack || "Non spécifié"}</td>
+              <td style="padding: 6px 0; color: #059669; font-weight: bold; font-size: 15px;">${escapeHtml(job.tarif_pack || "Non spécifié")}</td>
             </tr>
             <tr>
               <td style="padding: 6px 0; font-weight: bold; color: #475569;">Contact Recruteur :</td>
-              <td style="padding: 6px 0; color: #0f172a; font-weight: 600;">${job.recruiter_name || "Non spécifié"}</td>
+              <td style="padding: 6px 0; color: #0f172a; font-weight: 600;">${escapeHtml(job.recruiter_name || "Non spécifié")}</td>
             </tr>
             <tr>
               <td style="padding: 6px 0; font-weight: bold; color: #475569;">Email du Recruteur :</td>
-              <td style="padding: 6px 0; color: #2563eb; font-weight: bold;"><a href="mailto:${job.recruiter_email}">${job.recruiter_email || "Non communiqué"}</a></td>
+              <td style="padding: 6px 0; color: #2563eb; font-weight: bold;"><a href="mailto:${escapeHtml(job.recruiter_email)}">${escapeHtml(job.recruiter_email || "Non communiqué")}</a></td>
             </tr>
             <tr>
               <td style="padding: 6px 0; font-weight: bold; color: #475569;">Téléphone :</td>
-              <td style="padding: 6px 0; color: #0f172a;">${job.recruiter_phone || "Non communiqué"}</td>
+              <td style="padding: 6px 0; color: #0f172a;">${escapeHtml(job.recruiter_phone || "Non communiqué")}</td>
             </tr>
             <tr>
               <td style="padding: 6px 0; font-weight: bold; color: #475569;">Poste proposé :</td>
-              <td style="padding: 6px 0; color: #0f172a; font-weight: bold;">${job.titre}</td>
+              <td style="padding: 6px 0; color: #0f172a; font-weight: bold;">${escapeHtml(job.titre)}</td>
             </tr>
             <tr>
               <td style="padding: 6px 0; font-weight: bold; color: #475569;">Entreprise :</td>
-              <td style="padding: 6px 0; color: #0f172a;">${job.entreprise}</td>
+              <td style="padding: 6px 0; color: #0f172a;">${escapeHtml(job.entreprise)}</td>
             </tr>
             <tr>
               <td style="padding: 6px 0; font-weight: bold; color: #475569;">Secteur :</td>
-              <td style="padding: 6px 0; color: #0f172a;">${job.secteur}</td>
+              <td style="padding: 6px 0; color: #0f172a;">${escapeHtml(job.secteur)}</td>
             </tr>
             <tr>
               <td style="padding: 6px 0; font-weight: bold; color: #475569;">Contrat :</td>
-              <td style="padding: 6px 0; color: #0f172a;"><span style="background-color: #ffedd5; color: #ea580c; padding: 2px 8px; border-radius: 4px; font-weight: bold; font-size: 12px;">${job.type_contrat}</span></td>
+              <td style="padding: 6px 0; color: #0f172a;"><span style="background-color: #ffedd5; color: #ea580c; padding: 2px 8px; border-radius: 4px; font-weight: bold; font-size: 12px;">${escapeHtml(job.type_contrat)}</span></td>
             </tr>
             <tr>
               <td style="padding: 6px 0; font-weight: bold; color: #475569;">Ville :</td>
-              <td style="padding: 6px 0; color: #0f172a;">${job.ville}</td>
+              <td style="padding: 6px 0; color: #0f172a;">${escapeHtml(job.ville)}</td>
             </tr>
             <tr>
               <td style="padding: 6px 0; font-weight: bold; color: #475569;">Salaire :</td>
-              <td style="padding: 6px 0; color: #0f172a;">${job.salaire}</td>
+              <td style="padding: 6px 0; color: #0f172a;">${escapeHtml(job.salaire)}</td>
             </tr>
             <tr>
               <td style="padding: 6px 0; font-weight: bold; color: #475569;">Télétravail :</td>
@@ -899,23 +923,23 @@ Voici le profil professionnel à analyser pour estimer la rémunération brute a
             </tr>
             <tr>
               <td style="padding: 6px 0; font-weight: bold; color: #475569;">Date limite :</td>
-              <td style="padding: 6px 0; color: #0f172a;">${job.date_limite}</td>
+              <td style="padding: 6px 0; color: #0f172a;">${escapeHtml(job.date_limite)}</td>
             </tr>
             <tr>
               <td style="padding: 6px 0; font-weight: bold; color: #475569;">Compétences :</td>
-              <td style="padding: 6px 0; color: #0f172a;">${(job.competences || []).join(", ")}</td>
+              <td style="padding: 6px 0; color: #0f172a;">${escapeHtml((job.competences || []).join(", "))}</td>
             </tr>
           </table>
 
           <h4 style="margin: 16px 0 6px 0; color: #475569; font-size: 13px;">Description du poste :</h4>
           <div style="background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px; font-size: 13px; color: #334155; white-space: pre-wrap; max-height: 200px; overflow-y: auto;">
-            ${job.description}
+            ${escapeHtml(job.description)}
           </div>
         </div>
 
         <div style="text-align: center; margin: 32px 0 16px 0;">
-          <a href="${approveUrl}" style="background-color: #10b981; color: #ffffff; text-decoration: none; padding: 12px 24px; border-radius: 8px; font-weight: bold; font-size: 14px; display: inline-block; margin-right: 12px;">✓ APPROUVER ET PUBLIER</a>
-          <a href="${rejectUrl}" style="background-color: #ef4444; color: #ffffff; text-decoration: none; padding: 12px 24px; border-radius: 8px; font-weight: bold; font-size: 14px; display: inline-block;">✗ REJETER / SUPPRIMER</a>
+          <a href="${escapeHtml(approveUrl)}" style="background-color: #10b981; color: #ffffff; text-decoration: none; padding: 12px 24px; border-radius: 8px; font-weight: bold; font-size: 14px; display: inline-block; margin-right: 12px;">✓ APPROUVER ET PUBLIER</a>
+          <a href="${escapeHtml(rejectUrl)}" style="background-color: #ef4444; color: #ffffff; text-decoration: none; padding: 12px 24px; border-radius: 8px; font-weight: bold; font-size: 14px; display: inline-block;">✗ REJETER / SUPPRIMER</a>
         </div>
 
         <div style="border-top: 1px solid #e2e8f0; padding-top: 16px; margin-top: 32px; font-size: 11px; color: #94a3b8; text-align: center;">
@@ -968,39 +992,42 @@ Voici le profil professionnel à analyser pour estimer la rémunération brute a
       auth: { user: smtpUser, pass: smtpPass },
     });
 
+    const safeLinkedin = sanitizeHttpUrl(application.linkedinUrl);
+    const safePortfolio = sanitizeHttpUrl(application.portfolioUrl);
+
     // 1. Email RH
     const hrHtml = `
       <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px;">
         <h2 style="color: #ea580c; margin-top: 0;">Nouvelle candidature reçue sur ZoneTalent</h2>
-        <p>Une nouvelle candidature a été soumise pour le poste de <strong>${application.offre_titre}</strong> (${application.entreprise || "Entreprise partenaire"}).</p>
+        <p>Une nouvelle candidature a été soumise pour le poste de <strong>${escapeHtml(application.offre_titre)}</strong> (${escapeHtml(application.entreprise || "Entreprise partenaire")}).</p>
         <table style="width: 100%; border-collapse: collapse; font-size: 14px; margin: 16px 0;">
-          <tr><td style="padding: 6px 0; font-weight: bold; width: 140px;">Référence :</td><td>${application.reference}</td></tr>
-          <tr><td style="padding: 6px 0; font-weight: bold;">Candidat :</td><td>${application.prenom} ${application.nom}</td></tr>
-          <tr><td style="padding: 6px 0; font-weight: bold;">Email :</td><td><a href="mailto:${application.email}">${application.email}</a></td></tr>
-          <tr><td style="padding: 6px 0; font-weight: bold;">Téléphone :</td><td>${application.telephone}</td></tr>
-          <tr><td style="padding: 6px 0; font-weight: bold;">Localisation :</td><td>${application.ville}, ${application.pays}</td></tr>
-          <tr><td style="padding: 6px 0; font-weight: bold;">Disponibilité :</td><td>${application.disponibilite || "Immédiate"}</td></tr>
-          ${application.linkedinUrl ? `<tr><td style="padding: 6px 0; font-weight: bold;">LinkedIn :</td><td><a href="${application.linkedinUrl}">${application.linkedinUrl}</a></td></tr>` : ""}
-          ${application.portfolioUrl ? `<tr><td style="padding: 6px 0; font-weight: bold;">Portfolio :</td><td><a href="${application.portfolioUrl}">${application.portfolioUrl}</a></td></tr>` : ""}
+          <tr><td style="padding: 6px 0; font-weight: bold; width: 140px;">Référence :</td><td>${escapeHtml(application.reference)}</td></tr>
+          <tr><td style="padding: 6px 0; font-weight: bold;">Candidat :</td><td>${escapeHtml(application.prenom)} ${escapeHtml(application.nom)}</td></tr>
+          <tr><td style="padding: 6px 0; font-weight: bold;">Email :</td><td><a href="mailto:${escapeHtml(application.email)}">${escapeHtml(application.email)}</a></td></tr>
+          <tr><td style="padding: 6px 0; font-weight: bold;">Téléphone :</td><td>${escapeHtml(application.telephone)}</td></tr>
+          <tr><td style="padding: 6px 0; font-weight: bold;">Localisation :</td><td>${escapeHtml(application.ville)}, ${escapeHtml(application.pays)}</td></tr>
+          <tr><td style="padding: 6px 0; font-weight: bold;">Disponibilité :</td><td>${escapeHtml(application.disponibilite || "Immédiate")}</td></tr>
+          ${safeLinkedin ? `<tr><td style="padding: 6px 0; font-weight: bold;">LinkedIn :</td><td><a href="${escapeHtml(safeLinkedin)}">${escapeHtml(safeLinkedin)}</a></td></tr>` : ""}
+          ${safePortfolio ? `<tr><td style="padding: 6px 0; font-weight: bold;">Portfolio :</td><td><a href="${escapeHtml(safePortfolio)}">${escapeHtml(safePortfolio)}</a></td></tr>` : ""}
         </table>
-        ${application.lettreMotivation ? `<h3 style="font-size: 14px;">Lettre de motivation :</h3><p style="background: #f8fafc; padding: 12px; border-radius: 8px; font-size: 13px;">${application.lettreMotivation}</p>` : ""}
-        ${application.message ? `<h3 style="font-size: 14px;">Message complémentaire :</h3><p style="background: #f8fafc; padding: 12px; border-radius: 8px; font-size: 13px;">${application.message}</p>` : ""}
-        <p style="font-size: 12px; color: #64748b;">CV joint : ${application.cvFileName || "cv.pdf"}</p>
+        ${application.lettreMotivation ? `<h3 style="font-size: 14px;">Lettre de motivation :</h3><p style="background: #f8fafc; padding: 12px; border-radius: 8px; font-size: 13px;">${escapeHtml(application.lettreMotivation)}</p>` : ""}
+        ${application.message ? `<h3 style="font-size: 14px;">Message complémentaire :</h3><p style="background: #f8fafc; padding: 12px; border-radius: 8px; font-size: 13px;">${escapeHtml(application.message)}</p>` : ""}
+        <p style="font-size: 12px; color: #64748b;">CV joint : ${escapeHtml(application.cvFileName || "cv.pdf")}</p>
       </div>
     `;
 
     // 2. Email Candidat
     const candidateHtml = `
       <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px;">
-        <h2 style="color: #059669; margin-top: 0;">Votre candidature a bien été reçue — ${application.offre_titre}</h2>
-        <p>Bonjour ${application.prenom},</p>
+        <h2 style="color: #059669; margin-top: 0;">Votre candidature a bien été reçue — ${escapeHtml(application.offre_titre)}</h2>
+        <p>Bonjour ${escapeHtml(application.prenom)},</p>
         <p>Votre candidature a bien été validée et transmise à l'équipe RH.</p>
         <p style="background: #ecfdf5; border: 1px solid #a7f3d0; padding: 12px; border-radius: 8px; font-weight: bold; color: #065f46;">
           Si votre profil est accepté pour cette offre, vous recevrez un email sous 30 jours.
         </p>
         <p style="font-size: 13px; color: #64748b;">
-          <strong>Référence de votre dossier :</strong> ${application.reference}<br />
-          <strong>Poste ciblé :</strong> ${application.offre_titre}
+          <strong>Référence de votre dossier :</strong> ${escapeHtml(application.reference)}<br />
+          <strong>Poste ciblé :</strong> ${escapeHtml(application.offre_titre)}
         </p>
         <p style="font-size: 12px; color: #94a3b8; margin-top: 24px; border-top: 1px solid #e2e8f0; padding-top: 12px;">
           L'équipe ZoneTalent — Plateforme de recrutement et d'opportunités en France.
@@ -1187,10 +1214,10 @@ Voici le profil professionnel à analyser pour estimer la rémunération brute a
           <div style="font-family: Arial, sans-serif; text-align: center; padding: 50px; max-width: 600px; margin: 0 auto; border: 1px solid #e2e8f0; border-radius: 12px; margin-top: 50px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
             <div style="color: #10b981; font-size: 60px; margin-bottom: 20px;">✓</div>
             <h1 style="color: #0f172a; margin-top: 0; font-size: 24px;">Annonce approuvée avec succès !</h1>
-            <p style="color: #475569; line-height: 1.6; font-size: 15px;">L'annonce pour le poste de <strong>${pendingItem.job.titre}</strong> chez <strong>${pendingItem.job.entreprise}</strong> a été validée.</p>
+            <p style="color: #475569; line-height: 1.6; font-size: 15px;">L'annonce pour le poste de <strong>${escapeHtml(pendingItem.job.titre)}</strong> chez <strong>${escapeHtml(pendingItem.job.entreprise)}</strong> a été validée.</p>
             <p style="color: #64748b; font-size: 13px;">Elle est désormais immédiatement visible en ligne pour tous les candidats de ZoneTalent en France.</p>
             <div style="margin-top: 30px;">
-              <a href="/offre/${pendingItem.job.id}" style="display: inline-block; background-color: #f97316; color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: bold; margin-right: 12px; font-size: 14px;">Consulter l'offre</a>
+              <a href="/offre/${encodeURIComponent(String(pendingItem.job.id))}" style="display: inline-block; background-color: #f97316; color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: bold; margin-right: 12px; font-size: 14px;">Consulter l'offre</a>
               <a href="/" style="display: inline-block; background-color: #f1f5f9; color: #334155; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px;">Aller à l'accueil</a>
             </div>
           </div>
@@ -1204,7 +1231,7 @@ Voici le profil professionnel à analyser pour estimer la rémunération brute a
           <div style="font-family: Arial, sans-serif; text-align: center; padding: 50px; max-width: 600px; margin: 0 auto; border: 1px solid #e2e8f0; border-radius: 12px; margin-top: 50px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
             <div style="color: #ef4444; font-size: 60px; margin-bottom: 20px;">✗</div>
             <h1 style="color: #0f172a; margin-top: 0; font-size: 24px;">Annonce rejetée</h1>
-            <p style="color: #475569; line-height: 1.6; font-size: 15px;">L'annonce pour le poste de <strong>${pendingItem.job.titre}</strong> chez <strong>${pendingItem.job.entreprise}</strong> a été rejetée et supprimée définitivement.</p>
+            <p style="color: #475569; line-height: 1.6; font-size: 15px;">L'annonce pour le poste de <strong>${escapeHtml(pendingItem.job.titre)}</strong> chez <strong>${escapeHtml(pendingItem.job.entreprise)}</strong> a été rejetée et supprimée définitivement.</p>
             <div style="margin-top: 30px;">
               <a href="/" style="display: inline-block; background-color: #f97316; color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px;">Retourner à l'accueil</a>
             </div>
@@ -1373,6 +1400,18 @@ Voici le profil professionnel à analyser pour estimer la rémunération brute a
       res.sendFile(path.join(distPath, "index.html"));
     });
   }
+
+  app.use((err: any, req: express.Request, res: express.Response, next: express.NextFunction) => {
+    if (err && (err.type === "entity.too.large" || err.name === "PayloadTooLargeError" || err.status === 413)) {
+      return res.status(413).json({
+        error: "La requête ou le fichier envoyé est trop volumineux (taille maximale autorisée : 5 Mo pour le CV).",
+      });
+    }
+    if (err && (err.type === "entity.parse.failed" || err instanceof SyntaxError)) {
+      return res.status(400).json({ error: "Format JSON invalide." });
+    }
+    return next(err);
+  });
 
   app.listen(PORT, "0.0.0.0", () => {
     console.log(`Serveur ZoneTalent actif sur http://0.0.0.0:${PORT}`);

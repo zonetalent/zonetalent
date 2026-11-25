@@ -130,7 +130,7 @@ export async function submitApplication(data: ApplicationSubmission): Promise<Ap
       cvFileName: payload.cvFileName,
       cvFileType: payload.cvFileType,
       cvFileSize: payload.cvFileSize,
-      cvBase64: payload.cvBase64 ? payload.cvBase64.substring(0, 1048576) : null, // Limit stored base64 size in firestore to 1MB
+      cvBase64: payload.cvBase64 && payload.cvBase64.length <= 750000 ? payload.cvBase64 : null, // Keep full document well within Firestore 1 MiB limit
       linkedinUrl: payload.linkedinUrl ? payload.linkedinUrl.trim() : null,
       portfolioUrl: payload.portfolioUrl ? payload.portfolioUrl.trim() : null,
       lettreMotivation: payload.lettreMotivation ? payload.lettreMotivation.trim() : null,
